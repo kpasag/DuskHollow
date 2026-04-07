@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="30" height="20" tilewidth="16" tileheight="16" infinite="0" nextlayerid="5" nextobjectid="4">
+ <tileset firstgid="1" source="tileset.tsx"/>
+ <tileset firstgid="541" source="tileset3.tsx"/>
+ <tileset firstgid="805" source="objects.tsx"/>
+ <tileset firstgid="811" source="tiles_water.tsx"/>
+ <tileset firstgid="1195" source="tileset4.tsx"/>
+ <tileset firstgid="1451" source="tileset_water.tsx"/>
+ <tileset firstgid="2219" source="tileset_spring_cliff.tsx"/>
+ <layer id="1" name="ground" width="30" height="20">
+  <data encoding="base64" compression="zlib">
+   eJwLZmRgCB7Fo3gUj+JRPIoHEOuy0t9OHVb62zuBBYFH7R1e9iLbCcIAQ13Ieg==
+  </data>
+ </layer>
+ <layer id="2" name="background" width="30" height="20">
+  <data encoding="base64" compression="zlib">
+   eJxjYBgFo2BogGom2pltSwOzJzBhZw8EGGj7YWDJIHHHSANqVAp3dRrF31Z2BoYX7LQxGxcI5GRgeAW0U4eVNH2VFIaBNtA+XVbS7aUUaEPt1KWTvaDwzQBib6B9PkDsSyd7w4B2TgTibKB9OUCcS0d7J7AwMHQD7esB4l4gBgBS8g7i
+  </data>
+ </layer>
+ <objectgroup id="4" name="object">
+  <object id="1" name="Player" gid="810" x="236.5" y="225.5" width="32" height="32"/>
+  <object id="2" gid="808" x="312" y="190" width="32" height="48"/>
+  <object id="3" gid="806" x="153" y="108" width="128" height="112"/>
+ </objectgroup>
+ <layer id="3" name="foreground" width="30" height="20">
+  <data encoding="base64" compression="zlib">
+   eJztwTEBAAAAwqD1T20JT6AAAHgaCWAAAQ==
+  </data>
+ </layer>
+</map>
