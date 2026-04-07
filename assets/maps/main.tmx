@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="30" height="20" tilewidth="16" tileheight="16" infinite="0" nextlayerid="5" nextobjectid="3">
+ <tileset firstgid="1" source="tileset.tsx"/>
+ <tileset firstgid="241" source="ALL props seasons.tsx"/>
+ <tileset firstgid="505" source="House.tsx"/>
+ <tileset firstgid="511" source="Tileset Grass Spring.tsx"/>
+ <tileset firstgid="1471" source="Spring Waterfall.tsx"/>
+ <layer id="1" name="ground" width="30" height="20">
+  <data encoding="base64" compression="zlib">
+   eJx7wsLA8GQUj+JRPIpH8SgexaN4FFMNAwCpFx/f
+  </data>
+ </layer>
+ <layer id="2" name="background" width="30" height="20">
+  <data encoding="base64" compression="zlib">
+   eJxjYBgFo4D+YDIzA8NUNDyNmfb2rsZix7FhbO9toB130PA9Otg70MCOcaBdMLSBPRsDgwMQOwKxExth9SnMxGN8IB5oVwIQJwJxEhH2sgDNkyEC1xCwtx5oVwMQNwJxExH2ylEpD80H2rUAiBcC8SIi7B0FQwsAAKrnGYs=
+  </data>
+ </layer>
+ <objectgroup id="4" name="objects">
+  <object id="1" gid="505" x="312.667" y="204" width="128" height="112"/>
+  <object id="2" gid="506" x="200.667" y="190.667" width="32" height="48"/>
+ </objectgroup>
+ <layer id="3" name="foreground" width="30" height="20">
+  <data encoding="base64" compression="zlib">
+   eJztwTEBAAAAwqD1T20JT6AAAHgaCWAAAQ==
+  </data>
+ </layer>
+</map>
