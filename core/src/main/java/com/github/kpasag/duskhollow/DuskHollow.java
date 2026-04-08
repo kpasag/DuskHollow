@@ -19,7 +19,13 @@ import com.github.kpasag.duskhollow.asset.AssetService;
 import java.util.HashMap;
 import java.util.Map;
 
-/** {@link com.badlogic.gdx.ApplicationListener} implementation shared by all platforms. */
+/**
+ * Initializes and handles the main game loop.
+ *
+ * @author Kyle Pasag
+ * @author Cedrik Melendez
+ * @version 1.0
+ */
 public class DuskHollow extends Game {
 
 
@@ -36,8 +42,9 @@ public class DuskHollow extends Game {
     public static final float WORLD_HEIGHT = 9f;
     public static final float UNIT_SCALE = 1f / 16f;
 
-
-
+    /**
+     * Creates a new batch, camera, viewport, assetService, profiler, fps logger, and screen.
+     */
     @Override
     public void create() {
         Gdx.app.setLogLevel(Application.LOG_DEBUG);
@@ -56,12 +63,21 @@ public class DuskHollow extends Game {
 
     }
 
+    /**
+     * Resizes the viewport
+     *
+     * @param width the new width in pixels
+     * @param height the new height in pixels
+     */
     @Override
     public void resize(int width, int height) {
         viewport.update(width, height, true);
         super.resize(width, height);
     }
 
+    /**
+     * Renders the graphics.
+     */
     @Override
     public void render() {
         glProfiler.reset();
@@ -70,10 +86,14 @@ public class DuskHollow extends Game {
         Gdx.gl.glClear(GL20.GL_COLOR_BUFFER_BIT);
 
         super.render();
-        Gdx.graphics.setTitle("Dusk Hollow - Draw Calls: "+ glProfiler.getDrawCalls());
+        Gdx.graphics.setTitle("Dusk Hollow - Draw Calls: " + glProfiler.getDrawCalls());
         fpsLogger.log();
     }
 
+
+    /**
+     * Disposes the screen, batch, and assets.
+     */
     @Override
     public void dispose() {
         screenCache.values().forEach(Screen::dispose);
@@ -86,10 +106,20 @@ public class DuskHollow extends Game {
         super.dispose();
     }
 
+    /**
+     * Adds a screen.
+     *
+     * @param screen the screen to add
+     */
     public void addScreen(Screen screen) {
         screenCache.put(screen.getClass(), screen);
     }
 
+    /**
+     * Sets the current screen of the game.
+     *
+     * @param screenClass the screen to set
+     */
     public void setScreen(Class<? extends Screen> screenClass) {
         Screen screen = screenCache.get(screenClass);
         if (screen == null) {
@@ -100,18 +130,38 @@ public class DuskHollow extends Game {
     }
 
 
+    /**
+     * Gets the assetService.
+     *
+     * @return the assetService
+     */
     public AssetService getAssetService() {
         return assetService;
     }
 
+    /**
+     * Gets the viewport.
+     *
+     * @return the viewport
+     */
     public Viewport getViewport() {
         return viewport;
     }
 
+    /**
+     * Gets the camera.
+     *
+     * @return the camera
+     */
     public OrthographicCamera getCamera() {
         return camera;
     }
 
+    /**
+     * Gets the batch.
+     *
+     * @return the batch
+     */
     public Batch getBatch() {
         return batch;
     }
