@@ -2,6 +2,7 @@ package com.github.kpasag.duskhollow;
 
 import com.badlogic.gdx.Game;
 import com.badlogic.gdx.Screen;
+import com.badlogic.gdx.assets.loaders.resolvers.InternalFileHandleResolver;
 import com.badlogic.gdx.graphics.OrthographicCamera;
 import com.badlogic.gdx.graphics.g2d.Batch;
 import com.badlogic.gdx.graphics.g2d.SpriteBatch;
@@ -35,6 +36,7 @@ public class DuskHollow extends Game {
         this.batch = new SpriteBatch(); // Graphics
         this.camera = new OrthographicCamera();
         this.viewport = new FitViewport(WORLD_WIDTH, WORLD_HEIGHT, camera);
+        this.assetService = new AssetService(new InternalFileHandleResolver());
 
         addScreen(new GameScreen(this));
         setScreen(GameScreen.class);
@@ -59,6 +61,8 @@ public class DuskHollow extends Game {
         screenCache.clear();
 
         this.batch.dispose();
+        this.assetService.debugDiagnostics();
+        this.assetService.dispose();
 
         super.dispose();
     }

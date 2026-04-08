@@ -3,7 +3,7 @@
         "height": 4300,
         "width": 2
     },
-    "activeFile": "tileset_cliff.tsx",
+    "activeFile": "tileset_spring_cliff.tsx",
     "expandedProjectPaths": [
         "."
     ],
@@ -13,11 +13,11 @@
             "scaleInEditor": 3
         },
         "main.tmx": {
-            "scale": 2,
+            "scale": 1.5,
             "selectedLayer": 0,
             "viewCenter": {
-                "x": 211,
-                "y": 195.5
+                "x": 238.66666666666666,
+                "y": 169.99999999999997
             }
         },
         "objects.tsx": {
@@ -27,6 +27,7 @@
         },
         "props_tileset.tsx": {
             "dynamicWrapping": false,
+            "scaleInDock": 1,
             "scaleInEditor": 1.5
         },
         "tiles_water.tsx": {
@@ -37,13 +38,14 @@
         "tileset.tsx": {
             "dynamicWrapping": false,
             "scaleInDock": 1,
-            "scaleInEditor": 1
+            "scaleInEditor": 1.5
         },
         "tileset2.tsx": {
             "scaleInDock": 1,
             "scaleInEditor": 1
         },
         "tileset3.tsx": {
+            "dynamicWrapping": false,
             "scaleInDock": 1,
             "scaleInEditor": 1
         },
@@ -60,11 +62,15 @@
         "tileset_spring_cliff.tsx": {
             "dynamicWrapping": false,
             "scaleInDock": 1,
-            "scaleInEditor": 1
+            "scaleInEditor": 1.5
         },
         "tileset_water.tsx": {
             "dynamicWrapping": false,
             "scaleInDock": 2,
+            "scaleInEditor": 2
+        },
+        "waterfall_tile.tsx": {
+            "scaleInDock": 1,
             "scaleInEditor": 1
         }
     },
@@ -76,30 +82,29 @@
     "map.tileWidth": 16,
     "openFiles": [
         "main.tmx",
-        "tileset.tsx",
         "tileset2.tsx",
         "tileset3.tsx",
-        "tileset4.tsx",
         "objects.tsx",
         "tileset_water.tsx",
         "tiles_water.tsx",
-        "tileset_cliff.tsx",
+        "tileset.tsx",
+        "waterfall_tile.tsx",
         "tileset_spring_cliff.tsx"
     ],
     "project": "tiled.tiled-project",
     "recentFiles": [
-        "props_tileset.tsx",
-        "Bridge.tsx",
-        "tileset4.tsx",
-        "tileset.tsx",
-        "tileset_cliff.tsx",
-        "tileset_spring_cliff.tsx",
         "main.tmx",
         "tileset2.tsx",
         "tileset3.tsx",
         "objects.tsx",
         "tileset_water.tsx",
-        "tiles_water.tsx"
+        "tiles_water.tsx",
+        "tileset.tsx",
+        "waterfall_tile.tsx",
+        "tileset_spring_cliff.tsx",
+        "props_tileset.tsx",
+        "Bridge.tsx",
+        "tileset4.tsx"
     ],
     "tileset.lastUsedFormat": "tsx",
     "tileset.tileSize": {
