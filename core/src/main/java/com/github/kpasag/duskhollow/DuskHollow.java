@@ -71,6 +71,7 @@ public class DuskHollow extends Game {
 
         super.render();
         Gdx.graphics.setTitle("Dusk Hollow - Draw Calls: "+ glProfiler.getDrawCalls());
+        fpsLogger.log();
     }
 
     @Override
