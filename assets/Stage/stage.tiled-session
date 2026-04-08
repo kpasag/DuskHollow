@@ -1,0 +1,108 @@
+{
+    "activeFile": "Map.tmx",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "fileStates": {
+        "": {
+            "scaleInDock": 1
+        },
+        "C:/Users/cedri/PycharmProjects/COMP-2522-202610-Term-Project-DuskHollow/assets/maps/ced map/Tileset Grass Summer.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Cave Water Ground animations tiles.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Houses.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Idle.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Map.tmx": {
+            "scale": 1.59125,
+            "selectedLayer": 3,
+            "viewCenter": {
+                "x": 240.06284367635507,
+                "y": 159.93715632364493
+            }
+        },
+        "Objects.tsx": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "PineTree.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Spring Waterfall.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Structures.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Summer Waterfall.tsx": {
+            "dynamicWrapping": false
+        },
+        "Temp.tmx": {
+            "scale": 1.5,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 467.99999999999994,
+                "y": 93.66666666666666
+            }
+        },
+        "Tileset Grass Deep Forest.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Water Ground animations tiles.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "newObjects.tsx": {
+            "dynamicWrapping": true
+        }
+    },
+    "frame.defaultDuration": 180,
+    "last.imagePath": "C:/Users/cedri/PycharmProjects/COMP-2522-202610-Term-Project-DuskHollow/assets/tiles",
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "openFiles": [
+        "Map.tmx",
+        "C:/Users/cedri/PycharmProjects/COMP-2522-202610-Term-Project-DuskHollow/assets/maps/ced map/Tileset Grass Summer.tsx",
+        "Spring Waterfall.tsx",
+        "Water Ground animations tiles.tsx"
+    ],
+    "project": "stage.tiled-project",
+    "recentFiles": [
+        "Spring Waterfall.tsx",
+        "Water Ground animations tiles.tsx",
+        "C:/Users/cedri/PycharmProjects/COMP-2522-202610-Term-Project-DuskHollow/assets/maps/ced map/Tileset Grass Summer.tsx",
+        "Map.tmx",
+        "Houses.tsx",
+        "Tileset Grass Deep Forest.tsx",
+        "Temp.tmx",
+        "PineTree.tsx",
+        "Idle.tsx",
+        "Structures.tsx",
+        "Cave Water Ground animations tiles.tsx",
+        "Objects.tsx"
+    ],
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 16,
+        "width": 16
+    },
+    "tileset.type": 0
+}
