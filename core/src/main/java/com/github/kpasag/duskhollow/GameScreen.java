@@ -1,45 +1,56 @@
 package com.github.kpasag.duskhollow;
 
 import com.badlogic.gdx.Screen;
+import com.badlogic.gdx.ScreenAdapter;
+import com.badlogic.gdx.graphics.Color;
+import com.badlogic.gdx.graphics.OrthographicCamera;
+import com.badlogic.gdx.graphics.g2d.Batch;
+import com.badlogic.gdx.maps.tiled.TiledMap;
+import com.badlogic.gdx.maps.tiled.renderers.OrthogonalTiledMapRenderer;
+import com.badlogic.gdx.utils.viewport.Viewport;
+import com.github.kpasag.duskhollow.asset.AssetService;
+import com.github.kpasag.duskhollow.asset.MapAssets;
 
-/** First screen of the application. Displayed after the application is created. */
-public class GameScreen implements Screen {
-    @Override
+import static com.github.kpasag.duskhollow.DuskHollow.UNIT_SCALE;
+
+
+public class GameScreen extends ScreenAdapter {
+   private final DuskHollow game;
+   private final Batch batch;
+   private final AssetService assetService;
+   private final Viewport viewport;
+   private final OrthographicCamera camera;
+
+   private final OrthogonalTiledMapRenderer mapRenderer;
+
+   public GameScreen(DuskHollow game) {
+       this.game = game;
+       this.assetService = game.getAssetService();
+       this.viewport = game.getViewport();
+       this.camera = game.getCamera();
+       this.batch = game.getBatch();
+       this.mapRenderer = new OrthogonalTiledMapRenderer(null, UNIT_SCALE, this.batch);
+   }
+
+   @Override
     public void show() {
-        // Prepare your screen here.
-    }
+       this.assetService.load(MapAssets.MAIN);
+       this.mapRenderer.setMap(this.assetService.get(MapAssets.MAIN));
+   }
+
 
     @Override
     public void render(float delta) {
-        // Draw your screen here. "delta" is the time since last render in seconds.
-    }
+       this.viewport.apply();
+       this.batch.setColor(Color.WHITE);
+       this.mapRenderer.setView(this.camera);
+       this.mapRenderer.render();
+   }
 
-    @Override
-    public void resize(int width, int height) {
-        // If the window is minimized on a desktop (LWJGL3) platform, width and height are 0, which causes problems.
-        // In that case, we don't resize anything, and wait for the window to be a normal size before updating.
-        if(width <= 0 || height <= 0) return;
-
-        // Resize your screen here. The parameters represent the new window size.
-    }
-
-    @Override
-    public void pause() {
-        // Invoked when your application is paused.
-    }
-
-    @Override
-    public void resume() {
-        // Invoked when your application is resumed after pause.
-    }
-
-    @Override
-    public void hide() {
-        // This method is called when another screen replaces this one.
-    }
-
-    @Override
+   @Override
     public void dispose() {
-        // Destroy screen's assets here.
-    }
+       this.mapRenderer.dispose();
+   }
+
+
 }
