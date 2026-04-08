@@ -1,28 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="30" height="20" tilewidth="16" tileheight="16" infinite="0" nextlayerid="5" nextobjectid="4">
- <tileset firstgid="1" source="tileset.tsx"/>
- <tileset firstgid="541" source="tileset3.tsx"/>
- <tileset firstgid="805" source="objects.tsx"/>
- <tileset firstgid="811" source="tiles_water.tsx"/>
- <tileset firstgid="1195" source="tileset4.tsx"/>
- <tileset firstgid="1451" source="tileset_water.tsx"/>
- <tileset firstgid="2219" source="tileset_spring_cliff.tsx"/>
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="30" height="20" tilewidth="16" tileheight="16" infinite="0" nextlayerid="5" nextobjectid="9">
+ <tileset firstgid="1" source="objects.tsx"/>
+ <tileset firstgid="9" source="tiles_water.tsx"/>
+ <tileset firstgid="393" source="tileset_water.tsx"/>
+ <tileset firstgid="1161" source="tileset_spring_cliff.tsx"/>
+ <tileset firstgid="1401" source="tileset.tsx"/>
+ <tileset firstgid="2361" source="waterfall_tile.tsx"/>
+ <tileset firstgid="2617" source="props_tileset.tsx"/>
  <layer id="1" name="ground" width="30" height="20">
   <data encoding="base64" compression="zlib">
-   eJwLZmRgCB7Fo3gUj+JRPIoHEOuy0t9OHVb62zuBBYFH7R1e9iLbCcIAQ13Ieg==
+   eJwzYmVgMCICx3FQjvMYEZgYO0ftHRn27mOFYHra68vGwHAIiO8B8WEgDmCjzO/E2psKtfMekt3+FGBy7aUUD3Z7pwLVTqMipmc+IiddjcRyY9TeUXux2YEND5S9AC7S5d8=
   </data>
  </layer>
- <layer id="2" name="background" width="30" height="20">
+ <layer id="2" name="background" width="30" height="20" visible="0">
   <data encoding="base64" compression="zlib">
-   eJxjYBgFo2BogGom2pltSwOzJzBhZw8EGGj7YWDJIHHHSANqVAp3dRrF31Z2BoYX7LQxGxcI5GRgeAW0U4eVNH2VFIaBNtA+XVbS7aUUaEPt1KWTvaDwzQBib6B9PkDsSyd7w4B2TgTibKB9OUCcS0d7J7AwMHQD7esB4l4gBgBS8g7i
+   eJxjYKAfmMHMwLCLk4FhNyeqeAzXwNhLa4BubxGN/YnLXnqBgbI3GWivORSPAvoDFzql6+EAnAdBWOFyw2Rg/jkGxfhAFIl+IORnapcbEWj2heOwn9r2IvtzKh4/NzBD7NxF5XISn50gsJOTdP/WkhjX+qwMDG5o+CbQvltAfJuG9YIJ0J58NPwTaN8vIP5NY3uRQR4jA4MkMMykgFgaiAHb1CXD
   </data>
  </layer>
- <objectgroup id="4" name="object">
-  <object id="1" name="Player" gid="810" x="236.5" y="225.5" width="32" height="32"/>
-  <object id="2" gid="808" x="312" y="190" width="32" height="48"/>
-  <object id="3" gid="806" x="153" y="108" width="128" height="112"/>
+ <objectgroup id="4" name="object" visible="0">
+  <object id="1" name="Player" gid="6" x="236.5" y="225.5" width="32" height="32"/>
+  <object id="2" gid="4" x="312" y="190" width="32" height="48"/>
+  <object id="3" gid="2" x="153" y="108" width="128" height="112"/>
+  <object id="4" gid="3" x="69.3333" y="153.333" width="32" height="48"/>
+  <object id="5" gid="4" x="366" y="56.6667" width="32" height="48"/>
+  <object id="6" gid="4" x="237.333" y="287.333" width="32" height="48"/>
+  <object id="7" gid="8" x="74" y="272" width="32" height="48"/>
+  <object id="8" gid="8" x="131.333" y="270.667" width="32" height="48"/>
  </objectgroup>
- <layer id="3" name="foreground" width="30" height="20">
+ <layer id="3" name="foreground" width="30" height="20" visible="0">
   <data encoding="base64" compression="zlib">
    eJztwTEBAAAAwqD1T20JT6AAAHgaCWAAAQ==
   </data>
