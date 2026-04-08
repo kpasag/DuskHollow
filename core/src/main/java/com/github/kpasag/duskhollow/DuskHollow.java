@@ -40,7 +40,7 @@ public class DuskHollow extends Game {
 
     @Override
     public void create() {
-//        Gdx.app.setLogLevel(Application.LOG_DEBUG);
+        Gdx.app.setLogLevel(Application.LOG_DEBUG);
 
         this.batch = new SpriteBatch(); // Graphics
         this.camera = new OrthographicCamera();
@@ -48,7 +48,7 @@ public class DuskHollow extends Game {
         this.assetService = new AssetService(new InternalFileHandleResolver());
         this.glProfiler = new GLProfiler(Gdx.graphics);
         this.glProfiler.enable();
-//        this.fpsLogger.log();
+        this.fpsLogger = new FPSLogger();
 
         addScreen(new GameScreen(this));
         setScreen(GameScreen.class);
