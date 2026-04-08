@@ -8,6 +8,10 @@
         "."
     ],
     "fileStates": {
+        "Bridge.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 3
+        },
         "main.tmx": {
             "scale": 2,
             "selectedLayer": 0,
@@ -21,7 +25,12 @@
             "scaleInDock": 1,
             "scaleInEditor": 1
         },
+        "props_tileset.tsx": {
+            "dynamicWrapping": false,
+            "scaleInEditor": 1.5
+        },
         "tiles_water.tsx": {
+            "dynamicWrapping": false,
             "scaleInDock": 1,
             "scaleInEditor": 1
         },
@@ -46,9 +55,10 @@
         "tileset_cliff.tsx": {
             "dynamicWrapping": false,
             "scaleInDock": 1,
-            "scaleInEditor": 1.5
+            "scaleInEditor": 1
         },
         "tileset_spring_cliff.tsx": {
+            "dynamicWrapping": false,
             "scaleInDock": 1,
             "scaleInEditor": 1
         },
@@ -58,7 +68,8 @@
             "scaleInEditor": 1
         }
     },
-    "last.imagePath": "C:/Users/kyled/Documents/CST_WINTER_2026/COMP-2522-OOP/Project/DuskHollow/assets_raw/tiles",
+    "frame.defaultDuration": 100,
+    "last.imagePath": "C:/Users/kyled/Documents/CST_WINTER_2026/COMP-2522-OOP/Project/DuskHollow/assets_raw/trees/MapleTree",
     "map.lastUsedFormat": "tmx",
     "map.layerDataFormat": "3",
     "map.tileHeight": 16,
@@ -77,16 +88,18 @@
     ],
     "project": "tiled.tiled-project",
     "recentFiles": [
-        "main.tmx",
+        "props_tileset.tsx",
+        "Bridge.tsx",
+        "tileset4.tsx",
         "tileset.tsx",
+        "tileset_cliff.tsx",
+        "tileset_spring_cliff.tsx",
+        "main.tmx",
         "tileset2.tsx",
         "tileset3.tsx",
-        "tileset4.tsx",
         "objects.tsx",
         "tileset_water.tsx",
-        "tiles_water.tsx",
-        "tileset_spring_cliff.tsx",
-        "tileset_cliff.tsx"
+        "tiles_water.tsx"
     ],
     "tileset.lastUsedFormat": "tsx",
     "tileset.tileSize": {
