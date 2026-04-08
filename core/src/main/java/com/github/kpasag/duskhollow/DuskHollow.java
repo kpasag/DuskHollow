@@ -1,11 +1,74 @@
 package com.github.kpasag.duskhollow;
 
 import com.badlogic.gdx.Game;
+import com.badlogic.gdx.Screen;
+import com.badlogic.gdx.graphics.OrthographicCamera;
+import com.badlogic.gdx.graphics.g2d.Batch;
+import com.badlogic.gdx.graphics.g2d.SpriteBatch;
+import com.badlogic.gdx.utils.GdxRuntimeException;
+import com.badlogic.gdx.utils.viewport.FitViewport;
+import com.badlogic.gdx.utils.viewport.Viewport;
+
+import java.util.HashMap;
+import java.util.Map;
 
 /** {@link com.badlogic.gdx.ApplicationListener} implementation shared by all platforms. */
 public class DuskHollow extends Game {
+
+
+    private Batch batch;
+    private OrthographicCamera camera;
+    private Viewport viewport;
+
+    private final Map<Class<? extends Screen>, Screen> screenCache = new HashMap<>();
+    public static final float WORLD_WIDTH = 16f;
+    public static final float WORLD_HEIGHT = 9f;
+
+
     @Override
     public void create() {
-        setScreen(new FirstScreen());
+        this.batch = new SpriteBatch(); // Graphics
+        this.camera = new OrthographicCamera();
+        this.viewport = new FitViewport(WORLD_WIDTH, WORLD_HEIGHT, camera);
+
+        addScreen(new GameScreen(this));
+        setScreen(GameScreen.class);
+
+
     }
+
+    @Override
+    public void resize(int width, int height) {
+        viewport.update(width, height, true);
+        super.resize(width, height);
+    }
+
+    @Override
+    public void render() {
+        super.render();
+    }
+
+    @Override
+    public void dispose() {
+        screenCache.values().forEach(Screen::dispose);
+        screenCache.clear();
+
+        this.batch.dispose();
+
+        super.dispose();
+    }
+
+    public void addScreen(Screen screen) {
+        screenCache.put(screen.getClass(), screen);
+    }
+
+    public void setScreen(Class<? extends Screen> screenClass) {
+        Screen screen = screenCache.get(screenClass);
+        if (screen == null) {
+            throw new GdxRuntimeException("Screen " +
+                screenClass.getSimpleName() + " not found in cache");
+        }
+        super.setScreen(screen);
+    }
+
 }
