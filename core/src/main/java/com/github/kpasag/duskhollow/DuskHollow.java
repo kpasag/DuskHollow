@@ -8,6 +8,7 @@ import com.badlogic.gdx.graphics.g2d.SpriteBatch;
 import com.badlogic.gdx.utils.GdxRuntimeException;
 import com.badlogic.gdx.utils.viewport.FitViewport;
 import com.badlogic.gdx.utils.viewport.Viewport;
+import com.github.kpasag.duskhollow.asset.AssetService;
 
 import java.util.HashMap;
 import java.util.Map;
@@ -17,12 +18,16 @@ public class DuskHollow extends Game {
 
 
     private Batch batch;
+    private AssetService assetService;
     private OrthographicCamera camera;
     private Viewport viewport;
+
 
     private final Map<Class<? extends Screen>, Screen> screenCache = new HashMap<>();
     public static final float WORLD_WIDTH = 16f;
     public static final float WORLD_HEIGHT = 9f;
+    public static final float UNIT_SCALE = 1f / 16f;
+
 
 
     @Override
@@ -71,4 +76,20 @@ public class DuskHollow extends Game {
         super.setScreen(screen);
     }
 
+
+    public AssetService getAssetService() {
+        return assetService;
+    }
+
+    public Viewport getViewport() {
+        return viewport;
+    }
+
+    public OrthographicCamera getCamera() {
+        return camera;
+    }
+
+    public Batch getBatch() {
+        return batch;
+    }
 }
