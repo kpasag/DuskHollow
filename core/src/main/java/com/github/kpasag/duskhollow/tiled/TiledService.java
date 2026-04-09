@@ -25,32 +25,42 @@ public class TiledService {
         this.currentMap = null;
     }
 
-    public TiledMap loadMap(MapAssets mapAssets){
+    public TiledMap loadMap(MapAssets mapAssets) {
         TiledMap tiledMap = this.assetService.load(mapAssets);
         tiledMap.getProperties().put("mapAsset", mapAssets);
         return tiledMap;
     }
 
-    public void setMap(TiledMap map){
-        if(this.currentMap != null) {
+    public void setMap(TiledMap map) {
+        if (this.currentMap != null) {
             this.assetService.unload(this.currentMap.getProperties().get("mapAsset", MapAssets.class));
         }
 
         this.currentMap = map;
         loadMapObjects(map);
-        if(this.mapChangeConsumer != null){
+        if (this.mapChangeConsumer != null) {
             this.mapChangeConsumer.accept(map);
         }
     }
 
-    public void loadMapObjects(TiledMap tiledMap){
+    /**
+     * Loads map objects from the objects layer in the given tiled map.
+     *
+     * @param tiledMap the tiled map
+     */
+    public void loadMapObjects(TiledMap tiledMap) {
         for (MapLayer layer : tiledMap.getLayers()) {
-            if("objects".equals(layer.getName())) {
+            if ("objects".equals(layer.getName())) {
                 loadObjectLayer(layer);
             }
         }
     }
 
+    /**
+     * Loads the object layer of the given object layer.
+     *
+     * @param objectLayer the object layer
+     */
     public void loadObjectLayer(MapLayer objectLayer) {
         if (loadObjectConsumer == null) {
             return;

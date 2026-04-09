@@ -29,7 +29,7 @@ public class TiledAshleyConfigurator {
 
         entity.add(new Graphic(Color.WHITE.cpy(), textureRegion));
         addEntityTransform(
-            tileMapObject.getX(), tileMapObject.getY(), z ,
+            tileMapObject.getX(), tileMapObject.getY(), z,
             textureRegion.getRegionWidth(), textureRegion.getRegionHeight(),
             tileMapObject.getScaleX(), tileMapObject.getScaleY(),
             entity);
@@ -40,7 +40,7 @@ public class TiledAshleyConfigurator {
 
     private void addEntityTransform(float x, float y, int z, float w, float h,
                                     float scaleX, float scaleY, Entity entity) {
-        Vector2 position = new Vector2(x,y);
+        Vector2 position = new Vector2(x, y);
         Vector2 size = new Vector2(w, h);
         Vector2 scaling = new Vector2(scaleX, scaleY);
 
