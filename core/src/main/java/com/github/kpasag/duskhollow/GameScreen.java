@@ -2,23 +2,19 @@ package com.github.kpasag.duskhollow;
 
 import com.badlogic.ashley.core.Engine;
 import com.badlogic.ashley.core.EntitySystem;
-import com.badlogic.gdx.Screen;
 import com.badlogic.gdx.ScreenAdapter;
-import com.badlogic.gdx.graphics.Color;
 import com.badlogic.gdx.graphics.OrthographicCamera;
 import com.badlogic.gdx.graphics.g2d.Batch;
 import com.badlogic.gdx.maps.tiled.TiledMap;
-import com.badlogic.gdx.maps.tiled.renderers.OrthogonalTiledMapRenderer;
 import com.badlogic.gdx.utils.Disposable;
 import com.badlogic.gdx.utils.viewport.Viewport;
 import com.github.kpasag.duskhollow.asset.AssetService;
 import com.github.kpasag.duskhollow.asset.MapAssets;
 import com.github.kpasag.duskhollow.system.RenderSystem;
+import com.github.kpasag.duskhollow.tiled.TiledAshleyConfigurator;
 import com.github.kpasag.duskhollow.tiled.TiledService;
 
 import java.util.function.Consumer;
-
-import static com.github.kpasag.duskhollow.DuskHollow.UNIT_SCALE;
 
 
 public class GameScreen extends ScreenAdapter {
@@ -28,6 +24,7 @@ public class GameScreen extends ScreenAdapter {
     private final Viewport viewport;
     private final OrthographicCamera camera;
     private final TiledService tiledService;
+    private final TiledAshleyConfigurator tiledAshleyConfigurator;
 
     /*
     Responsible for keeping track Entities
@@ -42,6 +39,7 @@ public class GameScreen extends ScreenAdapter {
         this.batch = game.getBatch();
         this.tiledService = new TiledService(this.assetService);
         this.engine = new Engine();
+        this.tiledAshleyConfigurator = new TiledAshleyConfigurator(this.engine, this.assetService);
 
         this.engine.addSystem(new RenderSystem(this.batch, this.viewport, this.camera));
 
@@ -51,6 +49,7 @@ public class GameScreen extends ScreenAdapter {
     public void show() {
         Consumer<TiledMap> renderConsumer = this.engine.getSystem(RenderSystem.class)::setMap;
         this.tiledService.setMapChangeConsumer(renderConsumer);
+        this.tiledService.setLoadObjectConsumer(this.tiledAshleyConfigurator::onLoadObject);
 
         TiledMap tiledMap = this.tiledService.loadMap(MapAssets.MAIN);
         this.tiledService.setMap(tiledMap);

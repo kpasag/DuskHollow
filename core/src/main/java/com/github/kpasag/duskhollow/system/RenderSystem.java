@@ -40,7 +40,9 @@ public class RenderSystem extends SortedIteratingSystem implements Disposable {
         this.mapRenderer.render();
 
         forceSort();
+        batch.begin();
         super.update(deltaTime);
+        batch.end();
     }
 
     @Override
