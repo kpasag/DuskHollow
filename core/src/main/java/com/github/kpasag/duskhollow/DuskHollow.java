@@ -15,6 +15,8 @@ import com.badlogic.gdx.utils.GdxRuntimeException;
 import com.badlogic.gdx.utils.viewport.FitViewport;
 import com.badlogic.gdx.utils.viewport.Viewport;
 import com.github.kpasag.duskhollow.asset.AssetService;
+import com.github.kpasag.duskhollow.screen.GameScreen;
+import com.github.kpasag.duskhollow.screen.LoadingScreen;
 
 import java.util.HashMap;
 import java.util.Map;
@@ -57,8 +59,8 @@ public class DuskHollow extends Game {
         this.glProfiler.enable();
         this.fpsLogger = new FPSLogger();
 
-        addScreen(new GameScreen(this));
-        setScreen(GameScreen.class);
+        addScreen(new LoadingScreen(this, assetService));
+        setScreen(LoadingScreen.class);
 
 
     }
@@ -115,6 +117,9 @@ public class DuskHollow extends Game {
         screenCache.put(screen.getClass(), screen);
     }
 
+    public void removeScreen(Screen screen) {
+        screenCache.remove(screen.getClass());
+    }
     /**
      * Sets the current screen of the game.
      *
@@ -165,4 +170,5 @@ public class DuskHollow extends Game {
     public Batch getBatch() {
         return batch;
     }
+
 }
