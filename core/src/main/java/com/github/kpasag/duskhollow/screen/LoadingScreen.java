@@ -4,7 +4,7 @@ import com.badlogic.gdx.Gdx;
 import com.badlogic.gdx.ScreenAdapter;
 import com.github.kpasag.duskhollow.DuskHollow;
 import com.github.kpasag.duskhollow.asset.AssetService;
-import com.github.kpasag.duskhollow.asset.AtlusAsset;
+import com.github.kpasag.duskhollow.asset.AtlasAsset;
 
 public class LoadingScreen extends ScreenAdapter {
 
@@ -18,7 +18,7 @@ public class LoadingScreen extends ScreenAdapter {
 
     @Override
     public void show() {
-        for (AtlusAsset atlas : AtlusAsset.values()) {
+        for (AtlasAsset atlas : AtlasAsset.values()) {
             assetService.queue(atlas);
         }
     }
