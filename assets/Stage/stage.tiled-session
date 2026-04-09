@@ -8,6 +8,7 @@
             "scaleInDock": 1
         },
         "C:/Users/cedri/PycharmProjects/COMP-2522-202610-Term-Project-DuskHollow/assets/maps/ced map/Tileset Grass Summer.tsx": {
+            "dynamicWrapping": false,
             "scaleInDock": 1,
             "scaleInEditor": 1
         },
@@ -61,6 +62,9 @@
                 "y": 93.66666666666666
             }
         },
+        "Tileset Grass Cliff Tileset Summer.tsx": {
+            "dynamicWrapping": false
+        },
         "Tileset Grass Deep Forest.tsx": {
             "scaleInDock": 1,
             "scaleInEditor": 1
@@ -68,6 +72,9 @@
         "Water Ground animations tiles.tsx": {
             "scaleInDock": 1,
             "scaleInEditor": 1
+        },
+        "bonfire.tsx": {
+            "dynamicWrapping": false
         },
         "newObjects.tsx": {
             "dynamicWrapping": true
