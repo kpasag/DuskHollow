@@ -43,6 +43,11 @@ public class TiledService {
         }
     }
 
+    /**
+     * Loads map objects from the objects layer in the given tiled map.
+     *
+     * @param tiledMap the tiled map
+     */
     public void loadMapObjects(TiledMap tiledMap) {
         for (MapLayer layer : tiledMap.getLayers()) {
             if ("objects".equals(layer.getName())) {
@@ -51,6 +56,11 @@ public class TiledService {
         }
     }
 
+    /**
+     * Loads the object layer of the given object layer.
+     *
+     * @param objectLayer the object layer
+     */
     public void loadObjectLayer(MapLayer objectLayer) {
         if (loadObjectConsumer == null) {
             return;
