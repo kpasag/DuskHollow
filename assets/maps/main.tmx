@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="30" height="20" tilewidth="16" tileheight="16" infinite="0" nextlayerid="5" nextobjectid="11">
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="30" height="20" tilewidth="16" tileheight="16" infinite="0" nextlayerid="5" nextobjectid="14">
  <tileset firstgid="1" source="objects.tsx"/>
  <tileset firstgid="13" source="tiles_water.tsx"/>
  <tileset firstgid="397" source="tileset_water.tsx"/>
@@ -7,6 +7,7 @@
  <tileset firstgid="1405" source="tileset.tsx"/>
  <tileset firstgid="2365" source="waterfall_tile.tsx"/>
  <tileset firstgid="2621" source="props_tileset.tsx"/>
+ <tileset firstgid="2885" source="tileset2.tsx"/>
  <layer id="1" name="ground" width="30" height="20">
   <data encoding="base64" compression="zlib">
    eJwzY2VgMKMTLmJEYHrZOWrv4Lf3EBTT095ANgaGY0D8CIiPA3EIG2V+D2YjDqdB7XyEZDexerHhJhLwIyrigbJ31gBhYtNBEgd1MT3tJScfjdo7au9gsBfZDmx4oOwFAHuo5XQ=
@@ -14,12 +15,12 @@
  </layer>
  <layer id="2" name="background" width="30" height="20">
   <data encoding="base64" compression="zlib">
-   eJxjYKAfmMPMwLCPk4FhPyeqeALXwNhLa4BubxmN/YnLXnqBgbI3HWivNRSPglEwmIE7ncoActwwHZh/TkExPhBHoh8I+Zna5UYMmn3ROOyntr3I/pyJx88tzBA791G5nMRnJwjs5STdv40kxrUxKwODFxq+C7TvHhDfp2G9YAG0pxgN/wXa9w+I/9PYXmRQxMjAIAsMMzkglgdiAObkJn0=
+   eJxjYKAfmMPMwLCPk4FhPyeqeAIXfe2djcc+Jyq5BWQOur1lVDAbn/tg/sIVzsh68YUBuQCXvdQCuNyfDrTXGopHwSgYzMCdxmUdJW6YDsw/p6AYn7o4Ev1AyM/ULjdi0OyLxmE/MeUkNnAUhzyyP2fiMaOFGWLnPgL+LSYxnPHZCQJ7OTH968bNwFAHxQFAfAhqxmEo3UiiG4xZGRi80PBdoH33gPg+kr11SPZmcFNe71oA7SlGw3+B9v0D4v9AfBBqfhmSvTO4KbMTZi8yKGJkYJAF2iUHxPJADAC61zUo
   </data>
  </layer>
- <objectgroup id="4" name="object">
+ <objectgroup id="4" name="objects">
   <object id="1" name="Player" gid="6" x="236.5" y="225.5" width="32" height="32"/>
-  <object id="2" gid="4" x="312" y="190" width="32" height="48"/>
+  <object id="2" gid="4" x="370.667" y="232" width="32" height="48"/>
   <object id="3" gid="2" x="153" y="108" width="128" height="112"/>
   <object id="4" gid="3" x="25.3333" y="268.666" width="32" height="48"/>
   <object id="5" gid="4" x="366" y="56.6667" width="32" height="48"/>
@@ -27,6 +28,9 @@
   <object id="7" gid="8" x="74" y="272" width="32" height="48"/>
   <object id="8" gid="8" x="131.333" y="270.667" width="32" height="48"/>
   <object id="10" gid="9" x="38.6667" y="316" width="48" height="64"/>
+  <object id="11" gid="4" x="47.3333" y="59.3333" width="32" height="48"/>
+  <object id="12" gid="4" x="95.3333" y="59.3333" width="32" height="48"/>
+  <object id="13" gid="4" x="319.333" y="58" width="32" height="48"/>
  </objectgroup>
  <layer id="3" name="foreground" width="30" height="20">
   <data encoding="base64" compression="zlib">

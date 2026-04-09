@@ -3,7 +3,7 @@
         "height": 4300,
         "width": 2
     },
-    "activeFile": "tileset.tsx",
+    "activeFile": "main.tmx",
     "expandedProjectPaths": [
         "."
     ],
@@ -16,8 +16,8 @@
             "scale": 1.5,
             "selectedLayer": 2,
             "viewCenter": {
-                "x": 236,
-                "y": 169.99999999999997
+                "x": 153,
+                "y": 218.99999999999997
             }
         },
         "objects.tsx": {
@@ -42,7 +42,7 @@
         },
         "tileset2.tsx": {
             "dynamicWrapping": false,
-            "scaleInDock": 1,
+            "scaleInDock": 2,
             "scaleInEditor": 1
         },
         "tileset3.tsx": {
@@ -87,20 +87,18 @@
         "objects.tsx",
         "tileset_water.tsx",
         "tiles_water.tsx",
-        "tileset.tsx",
-        "waterfall_tile.tsx",
-        "tileset_spring_cliff.tsx"
+        "tileset.tsx"
     ],
     "project": "tiled.tiled-project",
     "recentFiles": [
-        "main.tmx",
-        "tileset2.tsx",
-        "objects.tsx",
-        "tileset_water.tsx",
+        "tileset.tsx",
         "tiles_water.tsx",
+        "tileset_water.tsx",
+        "objects.tsx",
+        "tileset2.tsx",
+        "main.tmx",
         "tileset_spring_cliff.tsx",
         "waterfall_tile.tsx",
-        "tileset.tsx",
         "tileset3.tsx",
         "props_tileset.tsx",
         "Bridge.tsx",
