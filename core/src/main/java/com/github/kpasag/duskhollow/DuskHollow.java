@@ -15,7 +15,6 @@ import com.badlogic.gdx.utils.GdxRuntimeException;
 import com.badlogic.gdx.utils.viewport.FitViewport;
 import com.badlogic.gdx.utils.viewport.Viewport;
 import com.github.kpasag.duskhollow.asset.AssetService;
-import com.github.kpasag.duskhollow.screen.GameScreen;
 import com.github.kpasag.duskhollow.screen.LoadingScreen;
 
 import java.util.HashMap;
@@ -40,6 +39,7 @@ public class DuskHollow extends Game {
 
 
     private final Map<Class<? extends Screen>, Screen> screenCache = new HashMap<>();
+
     public static final float WORLD_WIDTH = 16f;
     public static final float WORLD_HEIGHT = 9f;
     public static final float UNIT_SCALE = 1f / 16f;

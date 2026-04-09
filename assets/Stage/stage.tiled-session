@@ -3,6 +3,7 @@
     "expandedProjectPaths": [
         "."
     ],
+    "file.lastUsedOpenFilter": "All Files (*)",
     "fileStates": {
         "": {
             "scaleInDock": 1
@@ -70,6 +71,7 @@
             "scaleInEditor": 1
         },
         "Water Ground animations tiles.tsx": {
+            "dynamicWrapping": false,
             "scaleInDock": 1,
             "scaleInEditor": 1
         },
@@ -93,6 +95,7 @@
     ],
     "project": "stage.tiled-project",
     "recentFiles": [
+        "Objects.tsx",
         "Spring Waterfall.tsx",
         "Water Ground animations tiles.tsx",
         "C:/Users/cedri/PycharmProjects/COMP-2522-202610-Term-Project-DuskHollow/assets/maps/ced map/Tileset Grass Summer.tsx",
@@ -103,8 +106,7 @@
         "PineTree.tsx",
         "Idle.tsx",
         "Structures.tsx",
-        "Cave Water Ground animations tiles.tsx",
-        "Objects.tsx"
+        "Cave Water Ground animations tiles.tsx"
     ],
     "tileset.lastUsedFormat": "tsx",
     "tileset.tileSize": {
