@@ -14,6 +14,9 @@ import com.badlogic.gdx.utils.viewport.Viewport;
 import com.github.kpasag.duskhollow.asset.AssetService;
 import com.github.kpasag.duskhollow.asset.MapAssets;
 import com.github.kpasag.duskhollow.system.RenderSystem;
+import com.github.kpasag.duskhollow.tiled.TiledService;
+
+import java.util.function.Consumer;
 
 import static com.github.kpasag.duskhollow.DuskHollow.UNIT_SCALE;
 
@@ -24,13 +27,12 @@ public class GameScreen extends ScreenAdapter {
     private final AssetService assetService;
     private final Viewport viewport;
     private final OrthographicCamera camera;
+    private final TiledService tiledService;
 
     /*
     Responsible for keeping track Entities
      */
     private final Engine engine;
-
-    private final OrthogonalTiledMapRenderer mapRenderer;
 
     public GameScreen(DuskHollow game) {
         this.game = game;
@@ -38,17 +40,20 @@ public class GameScreen extends ScreenAdapter {
         this.viewport = game.getViewport();
         this.camera = game.getCamera();
         this.batch = game.getBatch();
-        this.mapRenderer = new OrthogonalTiledMapRenderer(null, UNIT_SCALE, this.batch);
+        this.tiledService = new TiledService(this.assetService);
         this.engine = new Engine();
 
-        this.engine.addSystem(new RenderSystem(this.batch, this.viewport));
+        this.engine.addSystem(new RenderSystem(this.batch, this.viewport, this.camera));
 
     }
 
     @Override
     public void show() {
-        this.assetService.load(MapAssets.MAIN);
-        this.engine.getSystem(RenderSystem.class).setMap(this.assetService.get(MapAssets.MAIN));
+        Consumer<TiledMap> renderConsumer = this.engine.getSystem(RenderSystem.class)::setMap;
+        this.tiledService.setMapChangeConsumer(renderConsumer);
+
+        TiledMap tiledMap = this.tiledService.loadMap(MapAssets.MAIN);
+        this.tiledService.setMap(tiledMap);
     }
 
     /**
@@ -76,7 +81,6 @@ public class GameScreen extends ScreenAdapter {
             }
         }
 
-        this.mapRenderer.dispose();
     }
 
 

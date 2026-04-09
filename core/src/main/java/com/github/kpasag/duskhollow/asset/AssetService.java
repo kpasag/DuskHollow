@@ -59,6 +59,10 @@ public class AssetService implements Disposable {
         return this.assetManager.get(asset.getDescriptor());
     }
 
+    public <T> void unload(Asset<T> asset) {
+        this.assetManager.unload(asset.getDescriptor().fileName);
+    }
+
     /**
      * Updates the AssetManager for a task.
      *
@@ -83,4 +87,5 @@ public class AssetService implements Disposable {
     public void dispose() {
         this.assetManager.dispose();
     }
+
 }
