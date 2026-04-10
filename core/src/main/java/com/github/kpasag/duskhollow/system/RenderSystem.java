@@ -14,8 +14,8 @@ import com.badlogic.gdx.math.Vector2;
 import com.badlogic.gdx.utils.Disposable;
 import com.badlogic.gdx.utils.viewport.Viewport;
 import com.github.kpasag.duskhollow.DuskHollow;
-import com.github.kpasag.duskhollow.components.Graphic;
-import com.github.kpasag.duskhollow.components.Transform;
+import com.github.kpasag.duskhollow.component.Graphic;
+import com.github.kpasag.duskhollow.component.Transform;
 
 import java.util.List;
 import java.util.ArrayList;
