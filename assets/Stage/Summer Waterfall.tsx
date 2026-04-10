@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tileset version="1.10" tiledversion="1.12.1" name="Summer Waterfall" tilewidth="16" tileheight="16" tilecount="256" columns="32">
+<tileset version="1.10" tiledversion="1.12.1" name="SummerWaterfall" tilewidth="16" tileheight="16" tilecount="256" columns="32">
  <image source="../tiles/Summer Waterfall.png" width="512" height="128"/>
  <tile id="0">
   <animation>
