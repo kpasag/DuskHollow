@@ -1,0 +1,237 @@
+
+objects.png
+size: 512, 128
+format: RGBA8888
+filter: Nearest, Nearest
+repeat: none
+objects/house/house
+  rotate: false
+  xy: 2, 6
+  size: 128, 112
+  orig: 128, 112
+  offset: 0, 0
+  index: -1
+objects/player/Walk
+  rotate: false
+  xy: 132, 36
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 0
+objects/player/Walk
+  rotate: false
+  xy: 166, 86
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 1
+objects/player/Walk
+  rotate: false
+  xy: 166, 52
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 2
+objects/player/Walk
+  rotate: false
+  xy: 200, 86
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 3
+objects/player/Walk
+  rotate: false
+  xy: 200, 52
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 4
+objects/player/Walk
+  rotate: false
+  xy: 234, 86
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 5
+objects/player/Walk
+  rotate: false
+  xy: 234, 52
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 6
+objects/player/Walk
+  rotate: false
+  xy: 268, 86
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 7
+objects/player/Walk
+  rotate: false
+  xy: 268, 52
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 8
+objects/player/Walk
+  rotate: false
+  xy: 302, 86
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 9
+objects/player/Walk
+  rotate: false
+  xy: 302, 52
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 10
+objects/player/Walk
+  rotate: false
+  xy: 336, 86
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 11
+objects/player/Walk
+  rotate: false
+  xy: 336, 52
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 12
+objects/player/Walk
+  rotate: false
+  xy: 370, 86
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 13
+objects/player/Walk
+  rotate: false
+  xy: 370, 52
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 14
+objects/player/Walk
+  rotate: false
+  xy: 370, 52
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 17
+objects/player/Walk
+  rotate: false
+  xy: 404, 86
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 15
+objects/player/Walk
+  rotate: false
+  xy: 404, 52
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 16
+objects/player/idle_down
+  rotate: false
+  xy: 438, 86
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 0
+objects/player
+  rotate: false
+  xy: 438, 86
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+objects/player/idle_down
+  rotate: false
+  xy: 438, 52
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 1
+objects/player/idle_down
+  rotate: false
+  xy: 472, 86
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 2
+objects/player/idle_down
+  rotate: false
+  xy: 472, 52
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 3
+objects/player/idle_right
+  rotate: false
+  xy: 132, 2
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 0
+objects/player/idle_right
+  rotate: false
+  xy: 166, 18
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 1
+objects/player/idle_right
+  rotate: false
+  xy: 200, 18
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 2
+objects/player/idle_right
+  rotate: false
+  xy: 234, 18
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 3
+objects/player/idle_up
+  rotate: false
+  xy: 268, 18
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 1
+objects/player/idle_up
+  rotate: false
+  xy: 302, 18
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 2
+objects/player/idle_up
+  rotate: false
+  xy: 336, 18
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 3
+objects/player/idle_up
+  rotate: false
+  xy: 370, 18
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 4
+objects/tree/tree
+  rotate: false
+  xy: 132, 70
+  size: 32, 48
+  orig: 32, 48
+  offset: 0, 0
+  index: -1
