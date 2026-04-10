@@ -8,6 +8,11 @@
         "": {
             "scaleInDock": 1
         },
+        "ALL props seasons.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
         "C:/Users/cedri/PycharmProjects/COMP-2522-202610-Term-Project-DuskHollow/assets/maps/ced map/Tileset Grass Summer.tsx": {
             "dynamicWrapping": false,
             "scaleInDock": 1,
@@ -53,7 +58,8 @@
             "scaleInEditor": 1
         },
         "Summer Waterfall.tsx": {
-            "dynamicWrapping": false
+            "dynamicWrapping": false,
+            "scaleInEditor": 1
         },
         "Temp.tmx": {
             "scale": 1.5,
@@ -64,9 +70,20 @@
             }
         },
         "Tileset Grass Cliff Tileset Summer.tsx": {
-            "dynamicWrapping": false
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
         },
         "Tileset Grass Deep Forest.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "TilesetGrassCliffTilesetSummer (2).tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "TilesetGrassCliffTilesetSummer.tsx": {
             "scaleInDock": 1,
             "scaleInEditor": 1
         },
@@ -82,7 +99,7 @@
             "dynamicWrapping": true
         }
     },
-    "frame.defaultDuration": 180,
+    "frame.defaultDuration": 190,
     "last.imagePath": "C:/Users/cedri/PycharmProjects/COMP-2522-202610-Term-Project-DuskHollow/assets/tiles",
     "map.lastUsedFormat": "tmx",
     "map.tileHeight": 16,
@@ -96,18 +113,18 @@
     "project": "stage.tiled-project",
     "property.type": "float",
     "recentFiles": [
-        "Objects.tsx",
-        "Spring Waterfall.tsx",
+        "TilesetGrassCliffTilesetSummer (2).tsx",
+        "TilesetGrassCliffTilesetSummer.tsx",
+        "ALL props seasons.tsx",
+        "Tileset Grass Cliff Tileset Summer.tsx",
         "Water Ground animations tiles.tsx",
+        "Summer Waterfall.tsx",
+        "Cave Water Ground animations tiles.tsx",
+        "Spring Waterfall.tsx",
         "C:/Users/cedri/PycharmProjects/COMP-2522-202610-Term-Project-DuskHollow/assets/maps/ced map/Tileset Grass Summer.tsx",
+        "Objects.tsx",
         "Map.tmx",
-        "Houses.tsx",
-        "Tileset Grass Deep Forest.tsx",
-        "Temp.tmx",
-        "PineTree.tsx",
-        "Idle.tsx",
-        "Structures.tsx",
-        "Cave Water Ground animations tiles.tsx"
+        "Houses.tsx"
     ],
     "tileset.lastUsedFormat": "tsx",
     "tileset.tileSize": {
