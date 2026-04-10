@@ -48,6 +48,7 @@ public class DuskHollow extends Game {
     @Override
     public void create() {
         Gdx.app.setLogLevel(Application.LOG_DEBUG);
+        this.inputMultiplexer = new InputMultiplexer();
         Gdx.input.setInputProcessor(inputMultiplexer);
 
 
@@ -173,7 +174,7 @@ public class DuskHollow extends Game {
 
     public void setInputProcessors(InputProcessor... processors){
         inputMultiplexer.clear();
-        if(processors == null);
+        if(processors == null) return;
 
         for (InputProcessor processor : processors) {
             inputMultiplexer.addProcessor(processor);

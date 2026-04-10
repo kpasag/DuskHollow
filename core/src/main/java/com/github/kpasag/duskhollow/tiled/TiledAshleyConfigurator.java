@@ -12,7 +12,9 @@ import com.badlogic.gdx.math.Vector2;
 import com.github.kpasag.duskhollow.DuskHollow;
 import com.github.kpasag.duskhollow.asset.AssetService;
 import com.github.kpasag.duskhollow.asset.AtlasAsset;
+import com.github.kpasag.duskhollow.component.Controller;
 import com.github.kpasag.duskhollow.component.Graphic;
+import com.github.kpasag.duskhollow.component.Move;
 import com.github.kpasag.duskhollow.component.Transform;
 
 public class TiledAshleyConfigurator {
@@ -37,8 +39,24 @@ public class TiledAshleyConfigurator {
             tileMapObject.getScaleX(), tileMapObject.getScaleY(),
             entity);
 
+        addEntityController(tileMapObject, entity);
+        addEntityMove(tile, entity);
 
         this.engine.addEntity(entity);
+    }
+
+    private void addEntityMove(TiledMapTile tile, Entity entity) {
+        float speed = tile.getProperties().get("speed", 0f, Float.class);
+        if(speed == 0f) return;
+
+        entity.add(new Move(speed));
+    }
+
+    private void addEntityController(TiledMapTileMapObject tileMapObject, Entity entity) {
+        boolean controller = tileMapObject.getProperties().get("controller", false, Boolean.class);
+        if (!controller) return;
+
+        entity.add(new Controller());
     }
 
     private void addEntityTransform(float x, float y, int z, float w, float h,

@@ -94,6 +94,7 @@
         "Water Ground animations tiles.tsx"
     ],
     "project": "stage.tiled-project",
+    "property.type": "float",
     "recentFiles": [
         "Objects.tsx",
         "Spring Waterfall.tsx",
