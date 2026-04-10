@@ -79,8 +79,8 @@ public class TiledAshleyConfigurator {
         TextureAtlas textureAtlas = this.assetService.get(atlasAsset);
         FileTextureData textureData = (FileTextureData) tile.getTextureRegion().getTexture().getTextureData();
         String atlasKey = textureData.getFileHandle().nameWithoutExtension();
-        TextureAtlas.AtlasRegion region = textureAtlas.findRegion( atlasKey + "/" + atlasKey);
-        if(region != null) {
+        TextureAtlas.AtlasRegion region = textureAtlas.findRegion(atlasKey + "/" + atlasKey);
+        if (region != null) {
             return region;
         }
 

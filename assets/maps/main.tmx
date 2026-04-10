@@ -19,7 +19,11 @@
   </data>
  </layer>
  <objectgroup id="4" name="objects">
-  <object id="1" name="Player" gid="6" x="236.5" y="225.5" width="32" height="32"/>
+  <object id="1" name="Player" gid="6" x="236.5" y="225.5" width="32" height="32">
+   <properties>
+    <property name="controller" type="bool" value="true"/>
+   </properties>
+  </object>
   <object id="2" gid="4" x="370.667" y="232" width="32" height="48"/>
   <object id="3" gid="2" x="153" y="108" width="128" height="112"/>
   <object id="4" gid="3" x="25.3333" y="268.666" width="32" height="48"/>

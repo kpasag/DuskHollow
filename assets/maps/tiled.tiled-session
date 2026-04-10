@@ -3,7 +3,7 @@
         "height": 4300,
         "width": 2
     },
-    "activeFile": "main.tmx",
+    "activeFile": "objects.tsx",
     "expandedProjectPaths": [
         "."
     ],
@@ -90,13 +90,14 @@
         "tileset.tsx"
     ],
     "project": "tiled.tiled-project",
+    "property.type": "float",
     "recentFiles": [
+        "main.tmx",
+        "tileset2.tsx",
         "tileset.tsx",
         "tiles_water.tsx",
         "tileset_water.tsx",
         "objects.tsx",
-        "tileset2.tsx",
-        "main.tmx",
         "tileset_spring_cliff.tsx",
         "waterfall_tile.tsx",
         "tileset3.tsx",

@@ -11,6 +11,10 @@
   <image source="../trees/Trees/Tile_04.png" width="32" height="48"/>
  </tile>
  <tile id="5">
+  <properties>
+   <property name="atlasAsset" value="OBJECTS"/>
+   <property name="speed" type="float" value="4"/>
+  </properties>
   <image source="../character/steve/SteveIdle/Tile_00.png" width="32" height="32"/>
  </tile>
  <tile id="6">
