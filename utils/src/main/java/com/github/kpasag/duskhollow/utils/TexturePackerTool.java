@@ -3,12 +3,11 @@ package com.github.kpasag.duskhollow.utils;
 import com.badlogic.gdx.tools.texturepacker.TexturePacker;
 
 public class TexturePackerTool {
-
     public static void main(String[] args) {
-        String inputDir = "assets_raw/objects";
-        String outputDir = "assets/graphics";
-        String packFileName = "objects";
+        TexturePacker.Settings settings = new TexturePacker.Settings();
+        settings.combineSubdirectories = true;
+        settings.flattenPaths = false;
 
-        TexturePacker.process(inputDir, outputDir, packFileName);
+        TexturePacker.process(settings, "assets_raw", "assets/graphics", "objects");
     }
 }
