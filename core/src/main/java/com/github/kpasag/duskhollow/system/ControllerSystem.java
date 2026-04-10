@@ -22,7 +22,7 @@ public class ControllerSystem extends IteratingSystem {
 
 
         for (Command command : controller.getPressedCommands()) {
-            switch(command) {
+            switch (command) {
                 case UP -> moveEntity(entity, 0f, 1f);
                 case LEFT -> moveEntity(entity, -1f, 0f);
                 case DOWN -> moveEntity(entity, 0f, -1f);
