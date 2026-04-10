@@ -4,7 +4,6 @@ import com.badlogic.ashley.core.Engine;
 import com.badlogic.gdx.Input;
 import com.badlogic.gdx.InputAdapter;
 import com.badlogic.gdx.utils.GdxRuntimeException;
-import com.github.kpasag.duskhollow.component.Controller;
 
 import java.util.HashMap;
 import java.util.Map;
@@ -23,7 +22,7 @@ public class KeyboardController extends InputAdapter {
     private final Map<Class<? extends ControllerState>, ControllerState> stateCache;
     private ControllerState activeState;
 
-    public KeyboardController(Class<? extends ControllerState> initialState, Engine engine, boolean[] commandState) {
+    public KeyboardController(Class<? extends ControllerState> initialState, Engine engine) {
         this.stateCache = new HashMap<>();
         this.activeState = null;
         this.commandState = new boolean[Command.values().length];
@@ -34,7 +33,7 @@ public class KeyboardController extends InputAdapter {
 
     }
 
-    private void setActiveState(Class<? extends ControllerState> stateClass) {
+    public void setActiveState(Class<? extends ControllerState> stateClass) {
         ControllerState controllerState = stateCache.get(stateClass);
         if (controllerState == null) {
             throw new GdxRuntimeException("No state with class" + stateClass + "found in the state cache");

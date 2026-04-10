@@ -11,6 +11,8 @@ import com.badlogic.gdx.utils.viewport.Viewport;
 import com.github.kpasag.duskhollow.DuskHollow;
 import com.github.kpasag.duskhollow.asset.AssetService;
 import com.github.kpasag.duskhollow.asset.MapAssets;
+import com.github.kpasag.duskhollow.input.GameControllerState;
+import com.github.kpasag.duskhollow.input.KeyboardController;
 import com.github.kpasag.duskhollow.system.RenderSystem;
 import com.github.kpasag.duskhollow.tiled.TiledAshleyConfigurator;
 import com.github.kpasag.duskhollow.tiled.TiledService;
@@ -19,8 +21,11 @@ import java.util.function.Consumer;
 
 
 public class GameScreen extends ScreenAdapter {
+
     private final TiledService tiledService;
     private final TiledAshleyConfigurator tiledAshleyConfigurator;
+    private final KeyboardController keyboardController;
+    private final DuskHollow game;
 
     /*
     Responsible for keeping track Entities
@@ -31,6 +36,8 @@ public class GameScreen extends ScreenAdapter {
         this.tiledService = new TiledService(game.getAssetService());
         this.engine = new Engine();
         this.tiledAshleyConfigurator = new TiledAshleyConfigurator(this.engine, game.getAssetService());
+        this.keyboardController = new KeyboardController(GameControllerState.class, engine);
+
 
         this.engine.addSystem(new RenderSystem(game.getBatch(), game.getViewport(), game.getCamera()));
 
@@ -38,6 +45,9 @@ public class GameScreen extends ScreenAdapter {
 
     @Override
     public void show() {
+        game.setInputProcessors(keyboardController);
+        keyboardController.setActiveState(GameControllerState.class);
+
         Consumer<TiledMap> renderConsumer = this.engine.getSystem(RenderSystem.class)::setMap;
         this.tiledService.setMapChangeConsumer(renderConsumer);
         this.tiledService.setLoadObjectConsumer(this.tiledAshleyConfigurator::onLoadObject);
