@@ -23,8 +23,8 @@ public class GameControllerState implements ControllerState{
 
     @Override
     public void keyUp(Command command) {
-        for (Entity entity : controllerEntities) {
-            Controller.MAPPER.get(entity).getPressedCommands().add(command);
-        }
+    for (Entity entity : controllerEntities) {
+        Controller.MAPPER.get(entity).getReleasedCommands().add(command);
     }
+}
 }

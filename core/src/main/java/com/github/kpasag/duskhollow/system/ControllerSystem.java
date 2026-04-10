@@ -39,6 +39,7 @@ public class ControllerSystem extends IteratingSystem {
                 case RIGHT -> moveEntity(entity, -1f, 0f);
             }
         }
+        controller.getReleasedCommands().clear();
     }
 
     private void moveEntity(Entity entity, float directionX, float directionY) {
