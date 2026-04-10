@@ -1,4 +1,4 @@
-package com.github.kpasag.duskhollow.components;
+package com.github.kpasag.duskhollow.component;
 
 import com.badlogic.ashley.core.Component;
 import com.badlogic.ashley.core.ComponentMapper;

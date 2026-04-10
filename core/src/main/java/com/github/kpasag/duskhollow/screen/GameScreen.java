@@ -19,11 +19,6 @@ import java.util.function.Consumer;
 
 
 public class GameScreen extends ScreenAdapter {
-    private final DuskHollow game;
-    private final Batch batch;
-    private final AssetService assetService;
-    private final Viewport viewport;
-    private final OrthographicCamera camera;
     private final TiledService tiledService;
     private final TiledAshleyConfigurator tiledAshleyConfigurator;
 
@@ -33,16 +28,11 @@ public class GameScreen extends ScreenAdapter {
     private final Engine engine;
 
     public GameScreen(DuskHollow game) {
-        this.game = game;
-        this.assetService = game.getAssetService();
-        this.viewport = game.getViewport();
-        this.camera = game.getCamera();
-        this.batch = game.getBatch();
-        this.tiledService = new TiledService(this.assetService);
+        this.tiledService = new TiledService(game.getAssetService());
         this.engine = new Engine();
-        this.tiledAshleyConfigurator = new TiledAshleyConfigurator(this.engine, this.assetService);
+        this.tiledAshleyConfigurator = new TiledAshleyConfigurator(this.engine, game.getAssetService());
 
-        this.engine.addSystem(new RenderSystem(this.batch, this.viewport, this.camera));
+        this.engine.addSystem(new RenderSystem(game.getBatch(), game.getViewport(), game.getCamera()));
 
     }
 

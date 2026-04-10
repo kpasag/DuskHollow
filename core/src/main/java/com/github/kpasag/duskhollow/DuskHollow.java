@@ -1,9 +1,6 @@
 package com.github.kpasag.duskhollow;
 
-import com.badlogic.gdx.Application;
-import com.badlogic.gdx.Game;
-import com.badlogic.gdx.Gdx;
-import com.badlogic.gdx.Screen;
+import com.badlogic.gdx.*;
 import com.badlogic.gdx.assets.loaders.resolvers.InternalFileHandleResolver;
 import com.badlogic.gdx.graphics.FPSLogger;
 import com.badlogic.gdx.graphics.GL20;
@@ -36,6 +33,7 @@ public class DuskHollow extends Game {
     private Viewport viewport;
     private GLProfiler glProfiler;
     private FPSLogger fpsLogger;
+    private InputMultiplexer inputMultiplexer;
 
 
     private final Map<Class<? extends Screen>, Screen> screenCache = new HashMap<>();
@@ -50,6 +48,8 @@ public class DuskHollow extends Game {
     @Override
     public void create() {
         Gdx.app.setLogLevel(Application.LOG_DEBUG);
+        Gdx.input.setInputProcessor(inputMultiplexer);
+
 
         this.batch = new SpriteBatch(); // Graphics
         this.camera = new OrthographicCamera();
@@ -171,4 +171,12 @@ public class DuskHollow extends Game {
         return batch;
     }
 
+    public void setInputProcessors(InputProcessor... processors){
+        inputMultiplexer.clear();
+        if(processors == null);
+
+        for (InputProcessor processor : processors) {
+            inputMultiplexer.addProcessor(processor);
+        }
+    }
 }
