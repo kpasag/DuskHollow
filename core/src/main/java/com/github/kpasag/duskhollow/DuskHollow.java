@@ -121,6 +121,7 @@ public class DuskHollow extends Game {
     public void removeScreen(Screen screen) {
         screenCache.remove(screen.getClass());
     }
+
     /**
      * Sets the current screen of the game.
      *
@@ -172,9 +173,9 @@ public class DuskHollow extends Game {
         return batch;
     }
 
-    public void setInputProcessors(InputProcessor... processors){
+    public void setInputProcessors(InputProcessor... processors) {
         inputMultiplexer.clear();
-        if(processors == null) return;
+        if (processors == null) return;
 
         for (InputProcessor processor : processors) {
             inputMultiplexer.addProcessor(processor);
