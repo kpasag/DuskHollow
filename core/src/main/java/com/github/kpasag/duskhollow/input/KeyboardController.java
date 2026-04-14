@@ -63,7 +63,7 @@ public class KeyboardController extends InputAdapter {
     public boolean keyUp(int keycode) {
         Command command = KEY_MAPPING.get(keycode);
         if (command == null) return false;
-        if(!this.commandState [command.ordinal()]) return false;
+        if (!this.commandState[command.ordinal()]) return false;
 
         this.commandState[command.ordinal()] = false;
         this.activeState.keyUp(command);
