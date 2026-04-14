@@ -7,7 +7,10 @@ public class TexturePackerTool {
         TexturePacker.Settings settings = new TexturePacker.Settings();
         settings.combineSubdirectories = true;
         settings.flattenPaths = false;
+        settings.duplicatePadding = true;
+        settings.filterMin = com.badlogic.gdx.graphics.Texture.TextureFilter.Nearest;
+        settings.filterMag = com.badlogic.gdx.graphics.Texture.TextureFilter.Nearest;
 
-        TexturePacker.process(settings, "assets_raw", "assets/graphics", "objects");
+        TexturePacker.process(settings, "assets_raw/objects", "assets/graphics", "objects");
     }
 }

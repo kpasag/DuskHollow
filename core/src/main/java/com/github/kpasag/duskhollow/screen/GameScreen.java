@@ -13,9 +13,7 @@ import com.github.kpasag.duskhollow.asset.AssetService;
 import com.github.kpasag.duskhollow.asset.MapAssets;
 import com.github.kpasag.duskhollow.input.GameControllerState;
 import com.github.kpasag.duskhollow.input.KeyboardController;
-import com.github.kpasag.duskhollow.system.ControllerSystem;
-import com.github.kpasag.duskhollow.system.MoveSystem;
-import com.github.kpasag.duskhollow.system.RenderSystem;
+import com.github.kpasag.duskhollow.system.*;
 import com.github.kpasag.duskhollow.tiled.TiledAshleyConfigurator;
 import com.github.kpasag.duskhollow.tiled.TiledService;
 
@@ -23,7 +21,6 @@ import java.util.function.Consumer;
 
 
 public class GameScreen extends ScreenAdapter {
-
     private final TiledService tiledService;
     private final TiledAshleyConfigurator tiledAshleyConfigurator;
     private final KeyboardController keyboardController;
@@ -43,6 +40,9 @@ public class GameScreen extends ScreenAdapter {
 
         this.engine.addSystem(new ControllerSystem());
         this.engine.addSystem(new MoveSystem());
+        this.engine.addSystem(new FsmSystem());
+        this.engine.addSystem(new FacingSystem());
+        this.engine.addSystem(new AnimationSystem(game.getAssetService()));
         this.engine.addSystem(new RenderSystem(game.getBatch(), game.getViewport(), game.getCamera()));
 
     }

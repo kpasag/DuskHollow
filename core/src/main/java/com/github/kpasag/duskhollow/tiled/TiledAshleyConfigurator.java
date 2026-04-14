@@ -3,6 +3,7 @@ package com.github.kpasag.duskhollow.tiled;
 import com.badlogic.ashley.core.Engine;
 import com.badlogic.ashley.core.Entity;
 import com.badlogic.gdx.graphics.Color;
+import com.badlogic.gdx.graphics.g2d.Animation;
 import com.badlogic.gdx.graphics.g2d.TextureAtlas;
 import com.badlogic.gdx.graphics.g2d.TextureRegion;
 import com.badlogic.gdx.graphics.glutils.FileTextureData;
@@ -12,10 +13,7 @@ import com.badlogic.gdx.math.Vector2;
 import com.github.kpasag.duskhollow.DuskHollow;
 import com.github.kpasag.duskhollow.asset.AssetService;
 import com.github.kpasag.duskhollow.asset.AtlasAsset;
-import com.github.kpasag.duskhollow.component.Controller;
-import com.github.kpasag.duskhollow.component.Graphic;
-import com.github.kpasag.duskhollow.component.Move;
-import com.github.kpasag.duskhollow.component.Transform;
+import com.github.kpasag.duskhollow.component.*;
 
 public class TiledAshleyConfigurator {
     private final Engine engine;
@@ -41,13 +39,29 @@ public class TiledAshleyConfigurator {
 
         addEntityController(tileMapObject, entity);
         addEntityMove(tile, entity);
+        addEntityAnimation(tile, entity);
+        entity.add(new Facing(Facing.FacingDirection.DOWN));
+        entity.add(new Fsm(entity));
 
         this.engine.addEntity(entity);
     }
 
+    private void addEntityAnimation(TiledMapTile tile, Entity entity) {
+        String animationStr = tile.getProperties().get("animation", "", String.class);
+        if (animationStr.isBlank()) return;
+
+        Animation2D.AnimationType animationType = Animation2D.AnimationType.valueOf(animationStr);
+        String atlasAssetStr = tile.getProperties().get("atlasAsset", "OBJECTS", String.class);
+        AtlasAsset atlasAsset = AtlasAsset.valueOf(atlasAssetStr);
+        FileTextureData textureData = (FileTextureData) tile.getTextureRegion().getTexture().getTextureData();
+        String atlasKey = textureData.getFileHandle().nameWithoutExtension();
+        float speed = tile.getProperties().get("animationSpeed", 0f, Float.class);
+        entity.add(new Animation2D(atlasAsset, atlasKey, animationType, Animation.PlayMode.LOOP, speed));
+    }
+
     private void addEntityMove(TiledMapTile tile, Entity entity) {
         float speed = tile.getProperties().get("speed", 0f, Float.class);
-        if(speed == 0f) return;
+        if (speed == 0f) return;
 
         entity.add(new Move(speed));
     }
