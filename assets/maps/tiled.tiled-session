@@ -5,9 +5,9 @@
     },
     "activeFile": "objects.tsx",
     "expandedProjectPaths": [
+        "cedMap",
         ".",
-        "ced map",
-        "cedMap"
+        "ced map"
     ],
     "file.lastUsedOpenFilter": "All Files (*)",
     "fileStates": {
@@ -27,6 +27,7 @@
             }
         },
         "C:/Users/kyled/Documents/CST_WINTER_2026/COMP-2522-OOP/Project/DuskHollow/assets/Stage/Summer Waterfall.tsx": {
+            "dynamicWrapping": false,
             "scaleInDock": 1
         },
         "C:/Users/kyled/Documents/CST_WINTER_2026/COMP-2522-OOP/Project/DuskHollow/assets/Stage/TilesetGrassCliffTilesetSummer.tsx": {
@@ -51,8 +52,8 @@
             "scale": 1.5,
             "selectedLayer": 1,
             "viewCenter": {
-                "x": 255.66666666666669,
-                "y": 217
+                "x": 180.33333333333334,
+                "y": 184.66666666666666
             }
         },
         "objects.tsx": {
