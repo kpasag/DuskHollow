@@ -11,6 +11,7 @@ import com.badlogic.gdx.utils.viewport.Viewport;
 import com.github.kpasag.duskhollow.DuskHollow;
 import com.github.kpasag.duskhollow.asset.AssetService;
 import com.github.kpasag.duskhollow.asset.MapAssets;
+import com.github.kpasag.duskhollow.audio.AudioService;
 import com.github.kpasag.duskhollow.input.GameControllerState;
 import com.github.kpasag.duskhollow.input.KeyboardController;
 import com.github.kpasag.duskhollow.system.*;
@@ -25,6 +26,7 @@ public class GameScreen extends ScreenAdapter {
     private final TiledAshleyConfigurator tiledAshleyConfigurator;
     private final KeyboardController keyboardController;
     private final DuskHollow game;
+    private final AudioService audioService;
 
     /*
     Responsible for keeping track Entities
@@ -37,6 +39,7 @@ public class GameScreen extends ScreenAdapter {
         this.engine = new Engine();
         this.tiledAshleyConfigurator = new TiledAshleyConfigurator(this.engine, game.getAssetService());
         this.keyboardController = new KeyboardController(GameControllerState.class, engine);
+        this.audioService = game.getAudioService();
 
         this.engine.addSystem(new ControllerSystem());
         this.engine.addSystem(new MoveSystem());
@@ -44,6 +47,7 @@ public class GameScreen extends ScreenAdapter {
         this.engine.addSystem(new FacingSystem());
         this.engine.addSystem(new AnimationSystem(game.getAssetService()));
         this.engine.addSystem(new RenderSystem(game.getBatch(), game.getViewport(), game.getCamera()));
+
 
     }
 
@@ -53,8 +57,11 @@ public class GameScreen extends ScreenAdapter {
         keyboardController.setActiveState(GameControllerState.class);
 
         Consumer<TiledMap> renderConsumer = this.engine.getSystem(RenderSystem.class)::setMap;
-        this.tiledService.setMapChangeConsumer(renderConsumer);
+        Consumer<TiledMap> audioConsumer = this.audioService::setMap;
+
+        this.tiledService.setMapChangeConsumer(renderConsumer.andThen(audioConsumer));
         this.tiledService.setLoadObjectConsumer(this.tiledAshleyConfigurator::onLoadObject);
+
 
         TiledMap tiledMap = this.tiledService.loadMap(MapAssets.MAIN);
         this.tiledService.setMap(tiledMap);

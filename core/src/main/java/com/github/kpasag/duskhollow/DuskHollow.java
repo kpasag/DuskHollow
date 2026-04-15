@@ -12,6 +12,7 @@ import com.badlogic.gdx.utils.GdxRuntimeException;
 import com.badlogic.gdx.utils.viewport.FitViewport;
 import com.badlogic.gdx.utils.viewport.Viewport;
 import com.github.kpasag.duskhollow.asset.AssetService;
+import com.github.kpasag.duskhollow.audio.AudioService;
 import com.github.kpasag.duskhollow.screen.LoadingScreen;
 
 import java.util.HashMap;
@@ -34,6 +35,7 @@ public class DuskHollow extends Game {
     private GLProfiler glProfiler;
     private FPSLogger fpsLogger;
     private InputMultiplexer inputMultiplexer;
+    private AudioService audioService;
 
 
     private final Map<Class<? extends Screen>, Screen> screenCache = new HashMap<>();
@@ -59,6 +61,7 @@ public class DuskHollow extends Game {
         this.glProfiler = new GLProfiler(Gdx.graphics);
         this.glProfiler.enable();
         this.fpsLogger = new FPSLogger();
+        this.audioService = new AudioService(assetService);
 
         addScreen(new LoadingScreen(this, assetService));
         setScreen(LoadingScreen.class);
@@ -180,5 +183,9 @@ public class DuskHollow extends Game {
         for (InputProcessor processor : processors) {
             inputMultiplexer.addProcessor(processor);
         }
+    }
+
+    public AudioService getAudioService() {
+        return audioService;
     }
 }

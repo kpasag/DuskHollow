@@ -1,22 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="30" height="20" tilewidth="16" tileheight="16" infinite="0" nextlayerid="5" nextobjectid="16">
+<map version="1.10" tiledversion="1.12.1" orientation="orthogonal" renderorder="right-down" width="30" height="20" tilewidth="16" tileheight="16" infinite="0" nextlayerid="5" nextobjectid="16">
+ <properties>
+  <property name="music" value="TOWN"/>
+ </properties>
  <tileset firstgid="1" source="objects.tsx"/>
- <tileset firstgid="13" source="tiles_water.tsx"/>
- <tileset firstgid="397" source="tileset_water.tsx"/>
- <tileset firstgid="1165" source="tileset_spring_cliff.tsx"/>
- <tileset firstgid="1405" source="tileset.tsx"/>
- <tileset firstgid="2365" source="waterfall_tile.tsx"/>
- <tileset firstgid="2621" source="props_tileset.tsx"/>
- <tileset firstgid="2885" source="tileset2.tsx"/>
- <tileset firstgid="3269" source="../Stage/Summer Waterfall.tsx"/>
+ <tileset firstgid="9" source="tiles_water.tsx"/>
+ <tileset firstgid="393" source="tileset_water.tsx"/>
+ <tileset firstgid="1161" source="tileset_spring_cliff.tsx"/>
+ <tileset firstgid="1401" source="tileset.tsx"/>
+ <tileset firstgid="2361" source="waterfall_tile.tsx"/>
+ <tileset firstgid="2617" source="props_tileset.tsx"/>
+ <tileset firstgid="2881" source="tileset2.tsx"/>
+ <tileset firstgid="3265" source="../Stage/Summer Waterfall.tsx"/>
  <layer id="1" name="ground" width="30" height="20">
   <data encoding="base64" compression="zlib">
-   eJwzY2VgMKMTLmJEYHrZOWrv4Lf3EBTT095ANgaGY0D8CIiPA3EIG2V+D2YjDqdB7XyEZDexerHhJhLwIyrigbJ31gBhYtNBEgd1MT3tJScfjdo7au9gsBfZDmx4oOwFAHuo5XQ=
+   eJwzYmVgMKITzmNEYHrZOWrv4Ld3HxTT015fNgaGQ0B8D4gPA3EAG2V+92cjDidB7byHZDexerHhOhLwPSrigbJ32gBhYtNBHAd1MT3tJScfjdo7au9gsBfZDmx4oOwFAHRU3BQ=
   </data>
  </layer>
  <layer id="2" name="background" width="30" height="20">
   <data encoding="base64" compression="zlib">
-   eJxjYKAfmMPMwLCPE1M8gYv29iKD2Xjsc6KSW0DmoNtbRgWz8bkP5i+YvfvRwhpZL74wIBeg+5faAJf704H2WkPxKBgFgxm407iso8QN04H55xQU41MXR6IfCPkZVm4c5yHNXFwgBs2+aBz2g+w9hsVOQnXAURzyyP6ciceMFiLLqWISwxmfnSCwlxNS/yLXC27cDAx1UBwAxIegZhyG0o0kusGYlYHBCw3fBdp3D4jvI9lbh2RvBjfl9a4F0J5iNPwXaN8/IP4PxAeh5pch2TuDmzI7YfYigyJGBgZZoF1yQCwPxAB3PSvk
+   eJxjYKAfmMHMwLCLE1M8hov29iKD6Xjss6OSW0DmoNtbRAWz8bkP5i+YvbvRwhpZL74wIBeg+5faAJf7k4H2mkPxKBgFgxk407iso8QNk4H55xgU41MXRaIfCPkZVm4c5iHNXFwgAs2+cBz2g+w9hMVOQnXAQRzyyP6ciseMBiLLqXwSwxmfnSCwkxNS/yLXC07cDAxVUOwDxPugZuyH0rUkukGflYHBDQ3fBNp3C4hvI9lbhWRvCjfl9a4J0J58NPwTaN8vIP4NxHuh5hch2TuFmzI7YfYigzxGBgZJoF1SQCwNxACOcSqY
   </data>
  </layer>
  <objectgroup id="4" name="objects">
