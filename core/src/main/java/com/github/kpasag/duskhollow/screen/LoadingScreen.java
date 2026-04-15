@@ -5,6 +5,8 @@ import com.badlogic.gdx.ScreenAdapter;
 import com.github.kpasag.duskhollow.DuskHollow;
 import com.github.kpasag.duskhollow.asset.AssetService;
 import com.github.kpasag.duskhollow.asset.AtlasAsset;
+import com.github.kpasag.duskhollow.asset.MusicAsset;
+import com.github.kpasag.duskhollow.asset.SoundAsset;
 
 public class LoadingScreen extends ScreenAdapter {
 
@@ -21,12 +23,15 @@ public class LoadingScreen extends ScreenAdapter {
         for (AtlasAsset atlas : AtlasAsset.values()) {
             assetService.queue(atlas);
         }
+        for (SoundAsset sound : SoundAsset.values()) {
+        assetService.queue(sound);
+    }
     }
 
     @Override
     public void render(float delta) {
         if (this.assetService.update()) {
-            Gdx.app.debug("LoadingScreen", "Finshed Loading Assets");
+            Gdx.app.debug("LoadingScreen", "Finished Loading Assets");
             createScreens();
             this.game.removeScreen(this);
             this.dispose();
@@ -37,4 +42,5 @@ public class LoadingScreen extends ScreenAdapter {
     private void createScreens() {
         this.game.addScreen(new GameScreen(this.game));
     }
+
 }
