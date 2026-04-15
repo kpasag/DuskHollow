@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tileset version="1.10" tiledversion="1.11.2" name="waterfall_tile" tilewidth="16" tileheight="16" tilecount="256" columns="32">
+<tileset version="1.10" tiledversion="1.12.1" name="waterfall_tile" tilewidth="16" tileheight="16" tilecount="256" columns="32">
  <image source="../tiles/Spring Waterfall.png" width="512" height="128"/>
  <tile id="128">
   <objectgroup draworder="index" id="2">
@@ -67,9 +67,7 @@
  </tile>
  <tile id="160">
   <objectgroup draworder="index" id="2">
-   <object id="1" x="11.895" y="0.0909091">
-    <polygon points="0,0 -3.13444,5.45455 -12.0768,6.72727 -11.9846,9.54545 0.921895,8.90909 1.01408,0"/>
-   </object>
+   <object id="5" x="0.125" y="7.25" width="15.75" height="3.375"/>
   </objectgroup>
  </tile>
  <tile id="161">
