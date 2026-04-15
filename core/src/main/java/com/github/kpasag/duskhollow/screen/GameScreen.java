@@ -6,6 +6,8 @@ import com.badlogic.gdx.ScreenAdapter;
 import com.badlogic.gdx.graphics.OrthographicCamera;
 import com.badlogic.gdx.graphics.g2d.Batch;
 import com.badlogic.gdx.maps.tiled.TiledMap;
+import com.badlogic.gdx.math.Vector2;
+import com.badlogic.gdx.physics.box2d.World;
 import com.badlogic.gdx.utils.Disposable;
 import com.badlogic.gdx.utils.viewport.Viewport;
 import com.github.kpasag.duskhollow.DuskHollow;
@@ -26,6 +28,7 @@ public class GameScreen extends ScreenAdapter {
     private final TiledAshleyConfigurator tiledAshleyConfigurator;
     private final KeyboardController keyboardController;
     private final DuskHollow game;
+    private final World physicWorld;
     private final AudioService audioService;
 
     /*
@@ -37,7 +40,9 @@ public class GameScreen extends ScreenAdapter {
         this.game = game;
         this.tiledService = new TiledService(game.getAssetService());
         this.engine = new Engine();
-        this.tiledAshleyConfigurator = new TiledAshleyConfigurator(this.engine, game.getAssetService());
+        this.physicWorld = new World(Vector2.Zero, true);
+        this.physicWorld.setAutoClearForces(false);
+        this.tiledAshleyConfigurator = new TiledAshleyConfigurator(this.engine, game.getAssetService(), physicWorld);
         this.keyboardController = new KeyboardController(GameControllerState.class, engine);
         this.audioService = game.getAudioService();
 
@@ -45,9 +50,11 @@ public class GameScreen extends ScreenAdapter {
         this.engine.addSystem(new MoveSystem());
         this.engine.addSystem(new FsmSystem());
         this.engine.addSystem(new FacingSystem());
+        this.engine.addSystem(new PhysicSystem(physicWorld, 1/60f));
         this.engine.addSystem(new AnimationSystem(game.getAssetService()));
         this.engine.addSystem(new CameraSystem(game.getCamera()));
         this.engine.addSystem(new RenderSystem(game.getBatch(), game.getViewport(), game.getCamera()));
+        this.engine.addSystem(new PhysicDebugRenderSystem(physicWorld, game.getCamera()));
 
 
     }
@@ -63,6 +70,7 @@ public class GameScreen extends ScreenAdapter {
 
         this.tiledService.setMapChangeConsumer(renderConsumer.andThen(cameraConsumer).andThen(audioConsumer));
         this.tiledService.setLoadObjectConsumer(this.tiledAshleyConfigurator::onLoadObject);
+        this.tiledService.setLoadTileConsumer(tiledAshleyConfigurator::onLoadTile);
 
 
         TiledMap tiledMap = this.tiledService.loadMap(MapAssets.MAIN);
@@ -93,7 +101,7 @@ public class GameScreen extends ScreenAdapter {
                 disposableSystem.dispose();
             }
         }
-
+        this.physicWorld.dispose();
     }
 
 
