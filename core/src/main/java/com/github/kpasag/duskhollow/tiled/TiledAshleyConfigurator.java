@@ -40,10 +40,18 @@ public class TiledAshleyConfigurator {
         addEntityController(tileMapObject, entity);
         addEntityMove(tile, entity);
         addEntityAnimation(tile, entity);
+        addEntityCameraFollow(tileMapObject, entity);
         entity.add(new Facing(Facing.FacingDirection.DOWN));
         entity.add(new Fsm(entity));
 
         this.engine.addEntity(entity);
+    }
+
+    private void addEntityCameraFollow(TiledMapTileMapObject tileMapObject, Entity entity) {
+        boolean camFollow = tileMapObject.getProperties().get("camFollow", false, Boolean.class);
+        if (!camFollow) return;
+
+        entity.add(new CameraFollow());
     }
 
     private void addEntityAnimation(TiledMapTile tile, Entity entity) {

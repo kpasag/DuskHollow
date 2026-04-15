@@ -40,7 +40,7 @@ public class KeyboardController extends InputAdapter {
         }
 
         for (Command command : Command.values()) {
-            if(this.activeState != null && this.commandState[command.ordinal()]) {
+            if (this.activeState != null && this.commandState[command.ordinal()]) {
                 this.activeState.keyUp(command);
             }
             this.commandState[command.ordinal()] = false;
