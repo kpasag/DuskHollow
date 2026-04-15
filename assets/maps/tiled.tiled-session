@@ -3,11 +3,11 @@
         "height": 4300,
         "width": 2
     },
-    "activeFile": "objects.tsx",
+    "activeFile": "C:/Users/kyled/Documents/CST_WINTER_2026/COMP-2522-OOP/Project/DuskHollow/assets/Stage/Map.tmx",
     "expandedProjectPaths": [
+        "ced map",
         "cedMap",
-        ".",
-        "ced map"
+        "."
     ],
     "file.lastUsedOpenFilter": "All Files (*)",
     "fileStates": {
@@ -16,14 +16,15 @@
             "scaleInEditor": 3
         },
         "C:/Users/kyled/Documents/CST_WINTER_2026/COMP-2522-OOP/Project/DuskHollow/assets/Stage/AllPropsSeasons.tsx": {
+            "dynamicWrapping": false,
             "scaleInDock": 1
         },
         "C:/Users/kyled/Documents/CST_WINTER_2026/COMP-2522-OOP/Project/DuskHollow/assets/Stage/Map.tmx": {
-            "scale": 1.5259375,
+            "scale": 1,
             "selectedLayer": 0,
             "viewCenter": {
-                "x": 240.18021707966415,
-                "y": 160.22936719229983
+                "x": 226.5,
+                "y": 162
             }
         },
         "C:/Users/kyled/Documents/CST_WINTER_2026/COMP-2522-OOP/Project/DuskHollow/assets/Stage/Summer Waterfall.tsx": {
@@ -40,6 +41,7 @@
             "scaleInDock": 1
         },
         "C:/Users/kyled/Documents/CST_WINTER_2026/COMP-2522-OOP/Project/DuskHollow/assets/Stage/newObjects.tsx": {
+            "dynamicWrapping": true,
             "scaleInDock": 1
         },
         "ced map/Tileset Grass Summer.tsx": {
@@ -49,11 +51,11 @@
             "expandedObjectLayers": [
                 4
             ],
-            "scale": 1.5,
+            "scale": 1,
             "selectedLayer": 1,
             "viewCenter": {
-                "x": 180.33333333333334,
-                "y": 184.66666666666666
+                "x": 274.5,
+                "y": 190
             }
         },
         "objects.tsx": {
@@ -127,15 +129,15 @@
         "C:/Users/kyled/Documents/CST_WINTER_2026/COMP-2522-OOP/Project/DuskHollow/assets/Stage/Map.tmx"
     ],
     "project": "tiled.tiled-project",
-    "property.type": "string",
+    "property.type": "bool",
     "recentFiles": [
         "main.tmx",
         "tileset2.tsx",
-        "C:/Users/kyled/Documents/CST_WINTER_2026/COMP-2522-OOP/Project/DuskHollow/assets/Stage/Map.tmx",
-        "tileset.tsx",
-        "tiles_water.tsx",
-        "tileset_water.tsx",
         "objects.tsx",
+        "tileset_water.tsx",
+        "tiles_water.tsx",
+        "tileset.tsx",
+        "C:/Users/kyled/Documents/CST_WINTER_2026/COMP-2522-OOP/Project/DuskHollow/assets/Stage/Map.tmx",
         "tileset_spring_cliff.tsx",
         "waterfall_tile.tsx",
         "tileset3.tsx",
