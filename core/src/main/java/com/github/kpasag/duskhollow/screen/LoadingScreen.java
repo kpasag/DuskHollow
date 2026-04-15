@@ -24,8 +24,8 @@ public class LoadingScreen extends ScreenAdapter {
             assetService.queue(atlas);
         }
         for (SoundAsset sound : SoundAsset.values()) {
-        assetService.queue(sound);
-    }
+            assetService.queue(sound);
+        }
     }
 
     @Override
