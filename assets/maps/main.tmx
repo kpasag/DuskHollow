@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="30" height="20" tilewidth="16" tileheight="16" infinite="0" nextlayerid="5" nextobjectid="16">
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="90" height="60" tilewidth="16" tileheight="16" infinite="0" nextlayerid="5" nextobjectid="16">
  <properties>
   <property name="music" value="TOWN"/>
  </properties>
@@ -12,18 +12,18 @@
  <tileset firstgid="2617" source="props_tileset.tsx"/>
  <tileset firstgid="2881" source="tileset2.tsx"/>
  <tileset firstgid="3265" source="../Stage/Summer Waterfall.tsx"/>
- <layer id="1" name="ground" width="30" height="20">
+ <layer id="1" name="ground" width="90" height="60">
   <data encoding="base64" compression="zlib">
-   eJwzYmVgMKITzmNEYHrZOWrv4Ld3HxTT015fNgaGQ0B8D4gPA3EAG2V+92cjDidB7byHZDexerHhOhLwPSrigbJ32gBhYtNBHAd1MT3tJScfjdo7au9gsBfZDmx4oOwFAHRU3BQ=
+   eJzt1rENwjAURVFTYDFP9kAwAQUDMAJjMA4F7JFZSBGJFCkcCJ/inyO90s2VJbvbltIF7bJ5L5uoxjrrHEHnGDrHWNLpPk7n5Vob7Wspj2H9sOewY/3ubmdzqG07j437SevWs3PL5lrb16+4bHSOcav/WTat79Zpt+6yiezsX6fzr+kcQ+cYOsfQOcavOk+bzi0bnQEAAAAAAAAAAAAAAAAAPvMCw9bcFA==
   </data>
  </layer>
- <layer id="2" name="background" width="30" height="20">
+ <layer id="2" name="background" width="90" height="60">
   <data encoding="base64" compression="zlib">
-   eJxjYKAfmMHMwLCLE1M8hov29iKD6Xjss6OSW0DmoNtbRAWz8bkP5i+YvbvRwhpZL74wIBeg+5faAJf7k4H2mkPxKBgFgxk407iso8QNk4H55xgU41MXRaIfCPkZVm4c5iHNXFwgAs2+cBz2g+w9hMVOQnXAQRzyyP6ciseMBiLLqXwSwxmfnSCwkxNS/yLXC07cDAxVUOwDxPugZuyH0rUkukGflYHBDQ3fBNp3C4hvI9lbhWRvCjfl9a4J0J58NPwTaN8vIP4NxHuh5hch2TuFmzI7YfYigzxGBgZJoF1SQCwNxACOcSqY
+   eJzt2DFKA0EUgOEnYhHXC6iHsBHsLCJY2UfETusEUgYCuUMiehUVDSp4B/UkapM3ZBaGlZllzCaI7//gkSIwC/8Oy+6IrM7Nushda4UX/KPON5e7vuts2XWi72FD7d061jv3G2iZuh/lfSw73xt/doStUnv8t6zv56bF7teFdj7wAwAAkOtoyd+S+CnWfKzvc69+LIp1Ocvco3V7uvxOednKWxdzp5W+nUhv1/mZxrVnRk+R/8N9fJVYY2T0eVGnl/ncSDV2blvz82fL50jtQmTg50Tn0Teb+t9hZvO9DZHjyrxp33edD8OdB0Hny2Lxc+d97dqrzKf2/dL5Ntj5wffsB50nxeLrus6h7prItl5rR2eXd20AAAAAAAAAAAAAAAAAAAAAAAAAAPAPzABzHiqY
   </data>
  </layer>
  <objectgroup id="4" name="objects">
-  <object id="1" name="Player" gid="6" x="378.25" y="250.5" width="32" height="32">
+  <object id="1" name="Player" gid="6" x="172.25" y="235.5" width="32" height="32">
    <properties>
     <property name="camFollow" type="bool" value="true"/>
     <property name="controller" type="bool" value="true"/>
@@ -35,9 +35,9 @@
   <object id="14" gid="8" x="335.333" y="66" width="32" height="48"/>
   <object id="15" gid="8" x="72.6667" y="60" width="32" height="48"/>
  </objectgroup>
- <layer id="3" name="foreground" width="30" height="20">
+ <layer id="3" name="foreground" width="90" height="60">
   <data encoding="base64" compression="zlib">
-   eJztwTEBAAAAwqD1T20JT6AAAHgaCWAAAQ==
+   eJztwQENAAAAwqD3T20ON6AAAAAAAAAAAAAAAAAAAAAAAAAAAIBXA1RgAAE=
   </data>
  </layer>
 </map>
