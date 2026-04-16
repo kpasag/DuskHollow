@@ -8,13 +8,31 @@ import com.badlogic.gdx.physics.box2d.Body;
 import com.github.kpasag.duskhollow.component.Move;
 import com.github.kpasag.duskhollow.component.Physic;
 
+/**
+ * Handles the player movement.
+ *
+ * @author Cedrik Melendez
+ * @author Kyle Pasag
+ *
+ * @version 1.0
+ */
 public class PhysicsMoveSystem extends IteratingSystem {
     private final Vector2 normalizedDirection = new Vector2();
 
+    /**
+     * Creates a system for all objects that contain specific components.
+     * Move and Physic.
+     */
     public PhysicsMoveSystem() {
         super(Family.all(Physic.class, Move.class).get());
     }
 
+    /**
+     * Updates the movement of a single object.
+     *
+     * @param entity the object being updated
+     * @param deltaTime the time between frames
+     */
     @Override
     protected void processEntity(Entity entity, float deltaTime) {
         Move move = Move.MAPPER.get(entity);

@@ -21,6 +21,12 @@ import java.util.List;
 import java.util.ArrayList;
 import java.util.Comparator;
 
+/**
+ * System to render the map and all entity's
+ *
+ * @author Cedrik Melendez
+ * @version Kyle Pasag
+ */
 public class RenderSystem extends SortedIteratingSystem implements Disposable {
     private final OrthogonalTiledMapRenderer mapRenderer;
     private final Batch batch;
@@ -29,6 +35,13 @@ public class RenderSystem extends SortedIteratingSystem implements Disposable {
     private final List<MapLayer> fgdLayers;
     private final List<MapLayer> bgdLayers;
 
+    /**
+     * Initializes the render system
+     *
+     * @param batch all entity's and sprites
+     * @param viewport the visible area in the window you are playing the game on
+     * @param camera the camera following the player around moving the viewport
+     */
     public RenderSystem(Batch batch, Viewport viewport, OrthographicCamera camera) {
         super(Family.all(Transform.class, Graphic.class).get(),
             Comparator.comparing(Transform.MAPPER::get));
@@ -40,6 +53,11 @@ public class RenderSystem extends SortedIteratingSystem implements Disposable {
         this.bgdLayers = new ArrayList<>();
     }
 
+    /**
+     * Updates the map every frame
+     *
+     * @param deltaTime the time passed between frames.
+     */
     @Override
     public void update(float deltaTime) {
         AnimatedTiledMapTile.updateAnimationBaseTime();
@@ -81,6 +99,12 @@ public class RenderSystem extends SortedIteratingSystem implements Disposable {
         );
     }
 
+    /**
+     * Sets the map with all objects and background tiles.
+     * If it is an object it gets placed in the foreground layer.
+     *
+     * @param tiledMap the map to be checked
+     */
     public void setMap(TiledMap tiledMap) {
         this.mapRenderer.setMap(tiledMap);
 
@@ -101,6 +125,9 @@ public class RenderSystem extends SortedIteratingSystem implements Disposable {
 
     }
 
+    /**
+     * Disposes of the map
+     */
     @Override
     public void dispose() {
         this.mapRenderer.dispose();
