@@ -6,7 +6,13 @@ import com.badlogic.gdx.maps.tiled.TiledMap;
 import com.badlogic.gdx.maps.tiled.TiledMapTile;
 import com.badlogic.gdx.maps.tiled.TiledMapTileLayer;
 import com.badlogic.gdx.maps.tiled.objects.TiledMapTileMapObject;
+import com.badlogic.gdx.math.Vector2;
+import com.badlogic.gdx.physics.box2d.Body;
+import com.badlogic.gdx.physics.box2d.BodyDef;
+import com.badlogic.gdx.physics.box2d.PolygonShape;
+import com.badlogic.gdx.physics.box2d.World;
 import com.badlogic.gdx.utils.GdxRuntimeException;
+import com.github.kpasag.duskhollow.DuskHollow;
 import com.github.kpasag.duskhollow.asset.AssetService;
 import com.github.kpasag.duskhollow.asset.MapAssets;
 
@@ -14,6 +20,7 @@ import java.util.function.Consumer;
 
 public class TiledService {
     private final AssetService assetService;
+    private final World physicWorld;
 
     private TiledMap currentMap;
 
@@ -21,12 +28,13 @@ public class TiledService {
     private Consumer<TiledMapTileMapObject> loadObjectConsumer;
     private LoadTileConsumer loadTileConsumer;
 
-    public TiledService(AssetService assetService) {
+    public TiledService(AssetService assetService, World physicWorld) {
         this.assetService = assetService;
         this.mapChangeConsumer = null;
         this.loadObjectConsumer = null;
         this.currentMap = null;
         this.loadTileConsumer = null;
+        this.physicWorld = physicWorld;
     }
 
     public TiledMap loadMap(MapAssets mapAssets) {
@@ -60,7 +68,50 @@ public class TiledService {
                 loadTileLayer(tileLayer);
             }
         }
+
+        spawnMapBoundary(tiledMap);
     }
+
+    private void spawnMapBoundary(TiledMap tiledMap) {
+        Integer width = tiledMap.getProperties().get("width", 0, Integer.class);
+        Integer tileWidth = tiledMap.getProperties().get("tilewidth", 0, Integer.class);
+        Integer height = tiledMap.getProperties().get("height", 0, Integer.class);
+        Integer tileHeight = tiledMap.getProperties().get("tileheight", 0, Integer.class);
+        float mapWidth = width * tileWidth * DuskHollow.UNIT_SCALE;
+        float mapHeight = height * tileHeight * DuskHollow.UNIT_SCALE;
+        float halfWidth = mapWidth * 0.5f;
+        float halfHeight = mapHeight * 0.5f;
+        float boxThickness = 0.5f;
+
+        BodyDef bodyDef = new BodyDef();
+        bodyDef.type = BodyDef.BodyType.StaticBody;
+        bodyDef.position.setZero();
+        bodyDef.fixedRotation = true;
+        Body body = physicWorld.createBody(bodyDef);
+        body.setUserData("environment");
+
+        // left edge
+        PolygonShape shape = new PolygonShape();
+        shape.setAsBox(boxThickness, halfHeight, new Vector2(-boxThickness, halfHeight), 0f);
+        body.createFixture(shape, 0f).setFriction(0f);
+        shape.dispose();
+        // right edge
+        shape = new PolygonShape();
+        shape.setAsBox(boxThickness, halfHeight, new Vector2(mapWidth + boxThickness, halfHeight), 0f);
+        body.createFixture(shape, 0f).setFriction(0f);
+        shape.dispose();
+        // bottom edge
+        shape = new PolygonShape();
+        shape.setAsBox(halfWidth, boxThickness, new Vector2(halfWidth, -boxThickness), 0f);
+        body.createFixture(shape, 0f).setFriction(0f);
+        shape.dispose();
+        // top edge
+        shape = new PolygonShape();
+        shape.setAsBox(halfWidth, boxThickness, new Vector2(halfWidth, mapHeight + boxThickness), 0f);
+        body.createFixture(shape, 0f).setFriction(0f);
+        shape.dispose();
+    }
+
 
     private void loadTileLayer(TiledMapTileLayer tileLayer) {
         if (loadTileConsumer == null) return;
