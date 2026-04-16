@@ -19,6 +19,13 @@ import com.github.kpasag.duskhollow.asset.AtlasAsset;
 import com.github.kpasag.duskhollow.component.*;
 import com.github.kpasag.duskhollow.component.Transform;
 
+/**
+ * The configurator for the usage of the Ashley Framework.
+ *
+ * @author Cedrik Melendez
+ * @author Kyle Pasag
+ * @version 1.0
+ */
 public class TiledAshleyConfigurator {
     private static final Vector2 DEFAULT_PHYSIC_SCALING = new Vector2(1f, 1f);
 
@@ -26,12 +33,24 @@ public class TiledAshleyConfigurator {
     private final AssetService assetService;
     private final World physicWorld;
 
+    /**
+     * Initializes the configurator.
+     *
+     * @param engine the manager of creating and destroying entity's
+     * @param assetService the handler of all the assets
+     * @param physicWorld the handler for the object physics
+     */
     public TiledAshleyConfigurator(Engine engine, AssetService assetService, World physicWorld) {
         this.engine = engine;
         this.assetService = assetService;
         this.physicWorld = physicWorld;
     }
 
+    /**
+     * Creates an entity based on a Tiled map object.
+     *
+     * @param tileMapObject the object from Tiled to be loaded
+     */
     public void onLoadObject(TiledMapTileMapObject tileMapObject) {
         Entity entity = this.engine.createEntity();
         TiledMapTile tile = tileMapObject.getTile();
@@ -135,6 +154,13 @@ public class TiledAshleyConfigurator {
         return tile.getTextureRegion();
     }
 
+    /**
+     * Creates a physic body, if the tile contains a hitbox.
+     *
+     * @param tiledMapTile the tile to check
+     * @param x the tiles x position
+     * @param y the tiles y position
+     */
     public void onLoadTile(TiledMapTile tiledMapTile, float x, float y) {
         createBody(
             tiledMapTile.getObjects(),
