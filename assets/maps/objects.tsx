@@ -41,8 +41,16 @@
    <property name="atlasAsset" value="OBJECTS"/>
   </properties>
   <image source="../trees/Trees/Tile_04.png" width="32" height="48"/>
+  <objectgroup draworder="index" id="2">
+   <object id="1" x="9.78482" y="44.5753">
+    <polygon points="0,0 5.37879,2.74662 11.1009,2.63218 15.0492,-0.572212 7.89653,-9.04095 3.71938,-8.52596"/>
+   </object>
+  </objectgroup>
  </tile>
  <tile id="12">
+  <properties>
+   <property name="atlasAsset" value="OBJECTS"/>
+  </properties>
   <image source="../structures/houses/DarkRedSchool.png" width="224" height="160"/>
   <objectgroup draworder="index" id="3">
    <object id="2" x="1" y="5" width="214" height="154"/>
