@@ -1,306 +1,313 @@
 
 objects.png
-size: 1024, 128
+size: 512, 256
 format: RGBA8888
 filter: Nearest, Nearest
 repeat: none
+house/SchoolHouse
+  rotate: false
+  xy: 1, 89
+  size: 224, 160
+  orig: 224, 160
+  offset: 0, 0
+  index: -1
 house/house
   rotate: false
-  xy: 1, 1
+  xy: 227, 137
   size: 128, 112
   orig: 128, 112
   offset: 0, 0
   index: -1
 player/idle_down
   rotate: false
-  xy: 165, 81
+  xy: 227, 103
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 0
 player/idle_down
   rotate: false
-  xy: 165, 47
+  xy: 1, 5
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 1
 player/idle_down
   rotate: false
-  xy: 199, 81
+  xy: 35, 55
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 2
 player/idle_down
   rotate: false
-  xy: 199, 47
+  xy: 357, 167
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 3
 player/idle_left
   rotate: false
-  xy: 233, 81
+  xy: 391, 217
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 0
 player/idle_left
   rotate: false
-  xy: 233, 47
+  xy: 261, 103
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 1
 player/idle_left
   rotate: false
-  xy: 267, 81
+  xy: 35, 21
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 2
 player/idle_left
   rotate: false
-  xy: 267, 47
+  xy: 69, 55
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 3
 player/idle_right
   rotate: false
-  xy: 301, 81
+  xy: 391, 183
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 0
 player/idle_right
   rotate: false
-  xy: 301, 47
+  xy: 425, 217
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 1
 player/idle_right
   rotate: false
-  xy: 335, 81
+  xy: 295, 103
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 2
 player/idle_right
   rotate: false
-  xy: 335, 47
+  xy: 69, 21
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 3
 player/idle_up
   rotate: false
-  xy: 369, 81
+  xy: 103, 55
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 0
 player/idle_up
   rotate: false
-  xy: 369, 47
+  xy: 425, 183
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 1
 player/idle_up
   rotate: false
-  xy: 403, 81
+  xy: 459, 217
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 2
 player/idle_up
   rotate: false
-  xy: 403, 47
+  xy: 103, 21
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 3
 player/walk_down
   rotate: false
-  xy: 437, 81
+  xy: 137, 55
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 0
 player/walk_down
   rotate: false
-  xy: 437, 47
+  xy: 459, 183
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 1
 player/walk_down
   rotate: false
-  xy: 471, 81
+  xy: 137, 21
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 2
 player/walk_down
   rotate: false
-  xy: 471, 47
+  xy: 171, 55
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 3
 player/walk_down
   rotate: false
-  xy: 505, 81
+  xy: 171, 21
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 4
 player/walk_down
   rotate: false
-  xy: 505, 47
+  xy: 357, 133
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 5
 player/walk_left
   rotate: false
-  xy: 539, 81
+  xy: 391, 149
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 0
 player/walk_left
   rotate: false
-  xy: 539, 47
+  xy: 425, 149
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 1
 player/walk_left
   rotate: false
-  xy: 573, 81
+  xy: 459, 149
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 2
 player/walk_left
   rotate: false
-  xy: 573, 81
+  xy: 459, 149
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 5
 player/walk_left
   rotate: false
-  xy: 573, 47
+  xy: 205, 55
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 3
 player/walk_left
   rotate: false
-  xy: 607, 81
+  xy: 205, 21
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 4
 player/walk_right
   rotate: false
-  xy: 607, 47
+  xy: 239, 69
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 0
 player/walk_right
   rotate: false
-  xy: 641, 81
+  xy: 239, 35
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 1
 player/walk_right
   rotate: false
-  xy: 641, 47
+  xy: 273, 69
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 2
 player/walk_right
   rotate: false
-  xy: 641, 47
+  xy: 273, 69
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 5
 player/walk_right
   rotate: false
-  xy: 675, 81
+  xy: 273, 35
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 3
 player/walk_right
   rotate: false
-  xy: 675, 47
+  xy: 307, 69
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 4
 player/walk_up
   rotate: false
-  xy: 709, 81
+  xy: 307, 35
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 0
 player/walk_up
   rotate: false
-  xy: 709, 47
+  xy: 239, 1
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 1
 player/walk_up
   rotate: false
-  xy: 743, 81
+  xy: 273, 1
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 2
 player/walk_up
   rotate: false
-  xy: 743, 47
+  xy: 307, 1
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 3
 player/walk_up
   rotate: false
-  xy: 777, 81
+  xy: 425, 115
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 4
 player/walk_up
   rotate: false
-  xy: 777, 47
+  xy: 459, 115
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 5
 tree/pineTree
   rotate: false
-  xy: 131, 65
+  xy: 1, 39
   size: 32, 48
   orig: 32, 48
   offset: 0, 0
   index: -1
 tree/tree
   rotate: false
-  xy: 131, 15
+  xy: 357, 201
   size: 32, 48
   orig: 32, 48
   offset: 0, 0
