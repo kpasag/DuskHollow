@@ -1,13 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tileset version="1.10" tiledversion="1.11.2" name="objects" tilewidth="128" tileheight="112" tilecount="3" columns="0">
  <grid orientation="orthogonal" width="1" height="1"/>
- <tile id="1">
+ <tile id="1" type="Prop">
   <properties>
    <property name="atlasAsset" value="OBJECTS"/>
   </properties>
   <image source="objects/house.png" width="128" height="112"/>
+  <objectgroup draworder="index" id="2">
+   <object id="2" x="4.5" y="72.5" width="66.3333" height="31"/>
+   <object id="3" x="55" y="63" width="71" height="30.1667"/>
+  </objectgroup>
  </tile>
- <tile id="5">
+ <tile id="5" type="GameObject">
   <properties>
    <property name="animation" value="IDLE"/>
    <property name="animationSpeed" type="float" value="1"/>
@@ -15,11 +19,21 @@
    <property name="speed" type="float" value="4"/>
   </properties>
   <image source="objects/player.png" width="32" height="32"/>
+  <objectgroup draworder="index" id="2">
+   <object id="1" x="13.0488" y="21.2423" width="6.7773" height="4.34961">
+    <ellipse/>
+   </object>
+  </objectgroup>
  </tile>
- <tile id="7">
+ <tile id="7" type="Prop">
   <properties>
    <property name="atlasAsset" value="OBJECTS"/>
   </properties>
   <image source="objects/tree.png" width="32" height="48"/>
+  <objectgroup draworder="index" id="2">
+   <object id="1" x="11.0909" y="35.6364">
+    <polygon points="0,0 -3.45455,7.45455 2.72727,10.7273 10,10.7273 12.9091,7.81818 8.72727,0.363636"/>
+   </object>
+  </objectgroup>
  </tile>
 </tileset>

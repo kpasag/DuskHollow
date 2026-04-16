@@ -10,7 +10,7 @@ import com.badlogic.gdx.physics.box2d.World;
 import com.github.kpasag.duskhollow.component.Physic;
 import com.github.kpasag.duskhollow.component.Transform;
 
-public class PhysicSystem extends IteratingSystem  implements EntityListener {
+public class PhysicSystem extends IteratingSystem implements EntityListener {
 
     private final World world;
     private final float interval;
@@ -27,10 +27,10 @@ public class PhysicSystem extends IteratingSystem  implements EntityListener {
     public void update(float deltaTime) {
         this.accumulator += deltaTime;
 
-        while(this.accumulator >= this.interval) {
-            this.accumulator -= this.accumulator;
+        while (this.accumulator >= this.interval) {
+            this.accumulator -= this.interval;
             super.update(deltaTime);
-            this.world.step(interval, 6 ,2);
+            this.world.step(interval, 6, 2);
         }
         world.clearForces();
 
@@ -43,7 +43,6 @@ public class PhysicSystem extends IteratingSystem  implements EntityListener {
     private void interpolateEntity(Entity entity, float alpha) {
         Transform transform = Transform.MAPPER.get(entity);
         Physic physic = Physic.MAPPER.get(entity);
-        world.destroyBody(physic.getBody());
 
         transform.getPosition().set(
             MathUtils.lerp(physic.getPrevPosition().x, physic.getBody().getPosition().x, alpha),
@@ -66,7 +65,7 @@ public class PhysicSystem extends IteratingSystem  implements EntityListener {
     @Override
     public void entityRemoved(Entity entity) {
         Physic physic = Physic.MAPPER.get(entity);
-        if(physic != null) {
+        if (physic != null) {
             this.world.destroyBody(physic.getBody());
         }
     }

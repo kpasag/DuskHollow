@@ -48,11 +48,29 @@ public class TiledAshleyConfigurator {
         addEntityController(tileMapObject, entity);
         addEntityMove(tile, entity);
         addEntityAnimation(tile, entity);
+        BodyDef.BodyType bodyType = getObjectBodyType(tile);
+        addEntityPhysics(tile.getObjects(), bodyType, Vector2.Zero, entity);
         addEntityCameraFollow(tileMapObject, entity);
         entity.add(new Facing(Facing.FacingDirection.DOWN));
         entity.add(new Fsm(entity));
 
         this.engine.addEntity(entity);
+    }
+
+    private BodyDef.BodyType getObjectBodyType(TiledMapTile tile) {
+        String classType = tile.getProperties().get("type", "", String.class);
+        if ("Prop".equals(classType)) {
+            return BodyDef.BodyType.StaticBody;
+        }
+        return BodyDef.BodyType.DynamicBody;
+    }
+
+    private void addEntityPhysics(MapObjects objects, BodyDef.BodyType bodyType, Vector2 relativeTo, Entity entity) {
+        if (objects.getCount() == 0) return;
+
+        Transform transform = Transform.MAPPER.get(entity);
+        Body body = createBody(objects, transform.getPosition(), transform.getScaling(), bodyType, relativeTo, entity);
+        entity.add(new Physic(body, transform.getPosition().cpy()));
     }
 
     private void addEntityCameraFollow(TiledMapTileMapObject tileMapObject, Entity entity) {
@@ -133,7 +151,7 @@ public class TiledAshleyConfigurator {
                             Vector2 scaling,
                             BodyDef.BodyType bodyType,
                             Vector2 relativeTo,
-                            String userData) {
+                            Object userData) {
 
         BodyDef bodyDef = new BodyDef();
         bodyDef.type = bodyType;
@@ -143,7 +161,7 @@ public class TiledAshleyConfigurator {
         Body body = physicWorld.createBody(bodyDef);
         body.setUserData(userData);
         for (MapObject object : mapObjects) {
-            FixtureDef fixtureDef = TiledPhysics.fixtureDef(object, scaling, relativeTo);
+            FixtureDef fixtureDef = TiledPhysics.fixtureDefOf(object, scaling, relativeTo);
             Fixture fixture = body.createFixture(fixtureDef);
             fixture.setUserData(object.getName());
             fixtureDef.shape.dispose();
