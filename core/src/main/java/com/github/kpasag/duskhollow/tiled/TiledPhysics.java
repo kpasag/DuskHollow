@@ -19,8 +19,23 @@ import com.badlogic.gdx.physics.box2d.Shape;
 import com.badlogic.gdx.utils.GdxRuntimeException;
 import com.github.kpasag.duskhollow.DuskHollow;
 
+/**
+ * Sets the physics for the bounding boxes of the different objects.
+ *
+ * @author Kyle Pasag
+ * @author Cedrik Melendez
+ * @version 1.0
+ */
 public class TiledPhysics {
 
+    /**
+     * Checks for the object type then calls the appropriate method.
+     *
+     * @param mapObject the object being checked
+     * @param scaling the scaling factor
+     * @param relativeTo the reference to the position
+     * @return a fixtureDef based on which object was passed
+     */
     public static FixtureDef fixtureDefOf(MapObject mapObject, Vector2 scaling, Vector2 relativeTo) {
         if (mapObject instanceof RectangleMapObject rectMapObj) {
             return rectangleFixtureDef(rectMapObj, scaling, relativeTo);

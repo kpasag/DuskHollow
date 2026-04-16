@@ -18,6 +18,13 @@ import com.github.kpasag.duskhollow.asset.MapAssets;
 
 import java.util.function.Consumer;
 
+/**
+ * Provides service over the entire Tiled map.
+ *
+ * @author Cedrik Melendez
+ * @author Kyle Pasag
+ * @version 1.0
+ */
 public class TiledService {
     private final AssetService assetService;
     private final World physicWorld;
@@ -28,6 +35,12 @@ public class TiledService {
     private Consumer<TiledMapTileMapObject> loadObjectConsumer;
     private LoadTileConsumer loadTileConsumer;
 
+    /**
+     * Constructs the tiled service.
+     *
+     * @param assetService the asset handler
+     * @param physicWorld the box2D world
+     */
     public TiledService(AssetService assetService, World physicWorld) {
         this.assetService = assetService;
         this.mapChangeConsumer = null;
@@ -37,12 +50,23 @@ public class TiledService {
         this.physicWorld = physicWorld;
     }
 
+    /**
+     * Loads the map.
+     *
+     * @param mapAssets the assets within the map file
+     * @return the tiled map
+     */
     public TiledMap loadMap(MapAssets mapAssets) {
         TiledMap tiledMap = this.assetService.load(mapAssets);
         tiledMap.getProperties().put("mapAsset", mapAssets);
         return tiledMap;
     }
 
+    /**
+     * Sets the map.
+     *
+     * @param map the map to be set
+     */
     public void setMap(TiledMap map) {
         if (this.currentMap != null) {
             this.assetService.unload(this.currentMap.getProperties().get("mapAsset", MapAssets.class));
@@ -144,18 +168,36 @@ public class TiledService {
         }
     }
 
+    /**
+     * Sets the mapChangeConsumer.
+     *
+     * @param mapChangeConsumer the map change consumer
+     */
     public void setMapChangeConsumer(Consumer<TiledMap> mapChangeConsumer) {
         this.mapChangeConsumer = mapChangeConsumer;
     }
 
+    /**
+     * Sets the loadObjectConsumer.
+     *
+     * @param loadObjectConsumer the load object consumer
+     */
     public void setLoadObjectConsumer(Consumer<TiledMapTileMapObject> loadObjectConsumer) {
         this.loadObjectConsumer = loadObjectConsumer;
     }
 
+    /**
+     * Sets the loadTileConsumer
+     *
+     * @param loadTileConsumer the load tile consumer
+     */
     public void setLoadTileConsumer(LoadTileConsumer loadTileConsumer) {
         this.loadTileConsumer = loadTileConsumer;
     }
 
+    /**
+     * Blueprint/ lambda for the accept() method.
+     */
     @FunctionalInterface
     public interface LoadTileConsumer {
         void accept(TiledMapTile tile, float x , float y);
