@@ -1,0 +1,201 @@
+{
+    "activeFile": "bonfire.tsx",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "file.lastUsedOpenFilter": "All Files (*)",
+    "fileStates": {
+        "": {
+            "scaleInDock": 1
+        },
+        "ALL props seasons.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "AllPropsSeasons.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "C:/Users/cedri/Downloads/Map/Map.tmx": {
+            "scale": 1.5,
+            "selectedLayer": 3,
+            "viewCenter": {
+                "x": 146.33333333333331,
+                "y": 54.333333333333314
+            }
+        },
+        "C:/Users/cedri/PycharmProjects/COMP-2522-202610-Term-Project-DuskHollow/assets/maps/ced map/Tileset Grass Summer.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Cave Water Ground animations tiles.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Current/AllPropsSeasons.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Current/Map.tmx": {
+            "scale": 1.14890625,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 240.66367469060248,
+                "y": 261.5531075751394
+            }
+        },
+        "Current/Summer Waterfall.tsx": {
+            "scaleInDock": 1
+        },
+        "Current/SummerWaterfall.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Current/TilesetGrassCliffTilesetSummer.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Current/TilesetGrassSummer.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Current/Water Ground animations tiles.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Current/bonfire.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Current/newObjects.tsx": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Houses.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Idle.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Map.tmx": {
+            "scale": 2,
+            "selectedLayer": 3,
+            "viewCenter": {
+                "x": 232,
+                "y": 157.5
+            }
+        },
+        "Objects.tsx": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "PineTree.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Spring Waterfall.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Structures.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Summer Waterfall.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Temp.tmx": {
+            "scale": 1.5,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 467.99999999999994,
+                "y": 93.66666666666666
+            }
+        },
+        "Tileset Grass Cliff Tileset Summer.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Tileset Grass Deep Forest.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "TilesetGrassCliffTilesetSummer (2).tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "TilesetGrassCliffTilesetSummer.tsx": {
+            "scaleInDock": 2,
+            "scaleInEditor": 1
+        },
+        "Water Ground animations tiles.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "bonfire.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "maps/ced map/Tileset Grass Summer.tsx": {
+            "scaleInDock": 1
+        },
+        "newObjects.tsx": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        }
+    },
+    "frame.defaultDuration": 190,
+    "last.externalTilesetPath": "C:/Users/cedri/PycharmProjects/COMP-2522-202610-Term-Project-DuskHollow/assets/Stage/Current",
+    "last.imagePath": "C:/Users/cedri/PycharmProjects/COMP-2522-202610-Term-Project-DuskHollow/assets/tiles",
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "openFiles": [
+        "Map.tmx",
+        "C:/Users/cedri/PycharmProjects/COMP-2522-202610-Term-Project-DuskHollow/assets/maps/ced map/Tileset Grass Summer.tsx",
+        "Spring Waterfall.tsx",
+        "Water Ground animations tiles.tsx",
+        "TilesetGrassCliffTilesetSummer.tsx",
+        "AllPropsSeasons.tsx",
+        "bonfire.tsx"
+    ],
+    "project": "stage.tiled-project",
+    "property.type": "float",
+    "recentFiles": [
+        "Current/Water Ground animations tiles.tsx",
+        "Current/TilesetGrassSummer.tsx",
+        "Current/SummerWaterfall.tsx",
+        "Current/Map.tmx",
+        "Current/bonfire.tsx",
+        "Current/AllPropsSeasons.tsx",
+        "Current/newObjects.tsx",
+        "Current/TilesetGrassCliffTilesetSummer.tsx",
+        "C:/Users/cedri/Downloads/Map/Map.tmx",
+        "bonfire.tsx",
+        "AllPropsSeasons.tsx",
+        "TilesetGrassCliffTilesetSummer.tsx"
+    ],
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 16,
+        "width": 16
+    },
+    "tileset.type": 0
+}

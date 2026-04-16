@@ -16,6 +16,13 @@
    <object id="9" x="-0.125" y="7" width="16.25" height="5.375"/>
   </objectgroup>
  </tile>
+ <tile id="191">
+  <objectgroup draworder="index" id="2">
+   <object id="2" x="10.9091" y="0.727273">
+    <polygon points="0,0 -0.181818,7.09091 -10.5455,7.09091 -10.5455,11.2727 3.09091,10.5455 2.72727,0"/>
+   </object>
+  </objectgroup>
+ </tile>
  <wangsets>
   <wangset name="Unnamed Set" type="corner" tile="-1">
    <wangcolor name="cliff" color="#ff0000" tile="-1" probability="1"/>

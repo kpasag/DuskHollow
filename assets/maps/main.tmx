@@ -1,29 +1,142 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="90" height="60" tilewidth="16" tileheight="16" infinite="0" nextlayerid="5" nextobjectid="16">
+<map version="1.10" tiledversion="1.12.1" orientation="orthogonal" renderorder="right-down" width="90" height="60" tilewidth="16" tileheight="16" infinite="0" nextlayerid="7" nextobjectid="37">
  <properties>
   <property name="music" value="TOWN"/>
  </properties>
  <tileset firstgid="1" source="objects.tsx"/>
- <tileset firstgid="9" source="tiles_water.tsx"/>
- <tileset firstgid="393" source="tileset_water.tsx"/>
- <tileset firstgid="1161" source="tileset_spring_cliff.tsx"/>
- <tileset firstgid="1401" source="tileset.tsx"/>
- <tileset firstgid="2361" source="waterfall_tile.tsx"/>
- <tileset firstgid="2617" source="props_tileset.tsx"/>
- <tileset firstgid="2881" source="tileset2.tsx"/>
- <tileset firstgid="3265" source="../Stage/Summer Waterfall.tsx"/>
+ <tileset firstgid="14" source="tiles_water.tsx"/>
+ <tileset firstgid="398" source="tileset_water.tsx"/>
+ <tileset firstgid="1166" source="tileset_spring_cliff.tsx"/>
+ <tileset firstgid="1406" name="tileset" tilewidth="16" tileheight="16" tilecount="960" columns="24">
+  <image source="../tiles/Tileset Grass Spring.png" width="384" height="640"/>
+  <tile id="406">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="1" width="16" height="15"/>
+   </objectgroup>
+  </tile>
+  <tile id="407">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="1" width="15" height="15"/>
+   </objectgroup>
+  </tile>
+  <tile id="428">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="1" y="0" width="15" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="476">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="1" y="0" width="15" height="15"/>
+   </objectgroup>
+  </tile>
+  <tile id="477">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="16" height="15"/>
+   </objectgroup>
+  </tile>
+  <tile id="503">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="524">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="7" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="551">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="9" y="0" width="7" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="716">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="1" y="0" width="15" height="16"/>
+    <object id="2" x="1" y="0" width="15" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="743">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="9" y="0" width="6" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="764">
+   <objectgroup draworder="index" id="2">
+    <object id="3" x="5.27273" y="0.909091">
+     <polygon points="0,0 -0.181818,7.63636 10.7273,7.63636 10.5455,14.9091 -4.54545,14.7273 -4.36364,-0.181818"/>
+    </object>
+   </objectgroup>
+  </tile>
+  <tile id="765">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="8.54545" width="16" height="6.45455"/>
+   </objectgroup>
+  </tile>
+  <tile id="767">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="15" height="15"/>
+   </objectgroup>
+  </tile>
+  <wangsets>
+   <wangset name="Paths" type="corner" tile="-1">
+    <wangcolor name="Dirt" color="#ff0000" tile="-1" probability="1"/>
+    <wangcolor name="Grass" color="#00ff00" tile="-1" probability="1"/>
+    <wangtile tileid="212" wangid="0,2,0,1,0,2,0,2"/>
+    <wangtile tileid="214" wangid="0,2,0,1,0,1,0,2"/>
+    <wangtile tileid="215" wangid="0,2,0,2,0,1,0,2"/>
+    <wangtile tileid="236" wangid="0,1,0,1,0,2,0,2"/>
+    <wangtile tileid="237" wangid="0,1,0,2,0,1,0,2"/>
+    <wangtile tileid="261" wangid="0,1,0,1,0,1,0,1"/>
+    <wangtile tileid="262" wangid="0,2,0,1,0,2,0,1"/>
+    <wangtile tileid="263" wangid="0,2,0,2,0,1,0,1"/>
+    <wangtile tileid="284" wangid="0,1,0,2,0,2,0,2"/>
+    <wangtile tileid="285" wangid="0,1,0,2,0,2,0,1"/>
+    <wangtile tileid="287" wangid="0,2,0,2,0,2,0,1"/>
+   </wangset>
+  </wangsets>
+ </tileset>
+ <tileset firstgid="2366" source="waterfall_tile.tsx"/>
+ <tileset firstgid="2622" source="props_tileset.tsx"/>
+ <tileset firstgid="2886" source="tileset2.tsx"/>
+ <tileset firstgid="3270" source="../Stage/Summer Waterfall.tsx"/>
+ <tileset firstgid="3526" source="Tileset_Grass_Deep_Forest.tsx"/>
+ <tileset firstgid="4486" source="Bridge.tsx"/>
+ <tileset firstgid="4550" source="TilesetGrassSpring.tsx"/>
+ <tileset firstgid="5510" source="Beachanimationstiles.tsx"/>
+ <tileset firstgid="5894" source="Road.tsx"/>
+ <tileset firstgid="6002" source="PathTiles.tsx"/>
+ <tileset firstgid="6386" source="tileset.tsx"/>
+ <tileset firstgid="7346" source="WizardHouse.tsx"/>
+ <tileset firstgid="7606" source="WaterFountain.tsx"/>
+ <tileset firstgid="7702" source="School.tsx"/>
+ <tileset firstgid="7982" source="BaseHouses.tsx"/>
+ <layer id="6" name="Under'" width="90" height="60">
+  <data encoding="base64" compression="zlib">
+   eJzt2j9OwzAUBnBPBTFStSeAiWMwsiFxAkYGJO7AxA1YuQE5ATOXQm4wvDqO/7zazov9fdIn1BY58Q/LTSKUqpuBUYnR5/W5HytxDi0Y60h2bmUt6xjjVpylWsO5TiQ7m8C5TuBcJwP56TofCecYylqcsZ7Lx3X80NqWllac535PSqQ7+/ZmSecZyhqcuZUUONcJnOukZWdJ3pKdc/lK8G7V2TdeTO43Sn1f/lfnYcOaxiE9Odtj1owkZ/s4Jffkmt7UWJpzzsYcs2SG/dhY4xad7eOWCJzdxy+RFOPWq6zX7+T64pVxrWHWcepabr0mj+fT9+j7KmY84pvy/ddDb89GS10T6m0+o38HV792U+el5yattjP1Dvn+1ewXv6/hPO9sWyeNE3D+2C0/z6U75xzr/eYwxnrO73wonKOdXYnen0nhPO3L9tj5ZntsnOoM43hnUzjn6/PWbayTdE0HZ2/n1nKSM4wnvbuYOpvAuVxda5k6PyUaw9ldE5ezCZz9tfeIOWfbmOu89HwlN2Qc49zrOs7lrJ9bXCl/r+F8snPUGHiuX80Zz/YrOCs4c5xp4FzOmTUOnKOdTbjOOf6PQGq488iyV1jNcc2xhrjuL+zPc9yT9Ow8ZxgqDZ2vvj9JLXV2jdmTsy+nOuu07pwjOZ25+0cPyeFMY5v3mNC64jhz23LgzAv3OgrOaVmj8xoj3RTOcE5JK84/bJyRYQ==
+  </data>
+ </layer>
  <layer id="1" name="ground" width="90" height="60">
   <data encoding="base64" compression="zlib">
-   eJzt1rENwjAURVFTYDFP9kAwAQUDMAJjMA4F7JFZSBGJFCkcCJ/inyO90s2VJbvbltIF7bJ5L5uoxjrrHEHnGDrHWNLpPk7n5Vob7Wspj2H9sOewY/3ubmdzqG07j437SevWs3PL5lrb16+4bHSOcav/WTat79Zpt+6yiezsX6fzr+kcQ+cYOsfQOcavOk+bzi0bnQEAAAAAAAAAAAAAAAAAPvMCw9bcFA==
+   eJzt2ktrE1EUB/AR6jRgm2BbUyyCuFLwAwRx4c6FC9FWN6Io+EQXii4Eq1SRbixKqQvx0Y2FIoggVXChICqi4CcQdwbUpeBK3XgPmUtuTu7j3MfkzrQe+JO0yTzym5szN5k0VidJo0e5sCoh14eB1u2uSpIc1aSXhbf9ZCRJluqtLK7TL9srY5Mzd8U1N1IcZ6iyO6uqqM6P2H69X0bOl9hrOlzA3iGO5bI4456B/y7SmObbPF7Jz/ldlpDOqr4sVlGcxW2KzlChnMdTZsLSZPnIsj/1G9s2VQZnU+1LaTmZGTcFa+qystgUOJuse+Ht43w9pacZMBOer/O/8/Jx1m3L1vl+Gie2zpS+0UtrW2fqeYvyGm1iWzGcQ47nXjrDvM7lswoU1TmUtWkbRXc2leozi62zqzd1GyZn/DpiO1M+p0DZOPuM61DOuGI7q8r2s7evt+06y+YMnpT4OKu8fdZVdGds/X1Anx9ZfJ3he4M1o0nyaaidnaP5Oovvybycuakq/YOt7cOtLpUsvs6n005jyHRa/vFs6sWbBzvvq7IlSwjniyiuzkcq7e/4Y9WEkJD1dqR1G8oajNeOua1H/I6fWt/79KE+T7dsqAo5pn+vd1+PizPUrz55ZI9T1/VM8Th1viwrGNOma1gU5+lAzpTyeb0xy8caasqxN0NPnswSuzf7luzYy/4H1pOVzujsjyt6x/lh+/OemJVYlyrd9jxXWObSbmfdMmJsjV17RcgeE2Jd1HXAb5lejLVyO21ffxP7RoP16Rv9+vW8ya6xxh7LoY7DAfY+PqjIoWH79YnOEDyvC+W8YLjWXZTivmdZHo/Ic07jrTrOPs58nTP1bmd8vyx1XuOLc1MzrrG3yRmMTeP5FTP+vK67PxfJmdpPbJzPWfQQ0Xlc6M1XWeaJzm8cjIs6Z5Y53xtKkgcs8ywzw52hWsN6xbH8eqh7LOfhnFf5Hj/sDJZLzGQru32qsTadH2XOr4f8nJ97Gpus8nwvyMbzV+bRZPmQecPYht+aUbz5eRX3DOz8jT32g+XvmHrfQjvHLF1/5uMaciqbA+u8Dwr/A2PwhLG8cbgd7myaz0EtJ+eH7LXv6Jc7/2Emf7Ngb5W56MzHcihnqLI6Q4H1ghCZu2jO3UVz3Md5XxaNsfOZRB88p4Nycd5T68zeGm25vOcuujGO3fk4h3Mm/l3q9rFuZ3juR+b8ZX17WVn49a0Qc42pWmeO1brtXUM9Zj7WsnEu2suMuaHsvswa24ZwDplrBmfKewL3E0rg2Mj6Bc+rKusbbN9eVleGc151gm13sSo33sAe22axf7hvQG0lfEbClaezrAeZekmIeTw4pzW586Zs3y6z3DXsy7N6KzbO4v6J9/N0jjXGKc6U/VA5u1RRnanXsGSVh7Nv9dpZNZ/xnZuIperPtr2ZOz8voXPe/WQ3W89RyVgWjV2cfa1j+4Z05sa3qmpjOP/dqenPgWJ/CjWmY/vq+gm1dmfPNxm7HE8f55jzDV97WZqDLd9ZgzFlLierJaF3iN4285DYlqaA18+qPuC74NErTPMYbin2atU1FpV5bEeKs22wsWkMU51drPn92I6m4O8adH+Db6Pm149NztTgZWM7UtIgBvcJ07ziv7N7XM91rs6qx8vkLI5LakIby2oW/c5Ldx4sg3Os71UpNVVvRVay8R3bsqzOUNxa9r3eSnLWzddMc7mZeud9HGzNo+rVsS2LMp6xn8xWZS2WqlfHtoztrPKjOFOsef0Dz70Hyg==
+  </data>
+ </layer>
+ <layer id="5" name="LayerForBeach" width="90" height="60">
+  <data encoding="base64" compression="zlib">
+   eJzt2UFKw0AUxvEsBZWubBdeqNCVJ/AoPUDBhRuXLgQriBu7FFy0egWPIXgD82gemaaTaTN5b5LmfX8YCl2I+fUxmbRZdtrdT7LsNdF6m3R9td0F5zTBOU3r/NqXcE5SqpmGM5xTlGrvsO5MaVu/5Ou7xvl9vF1W0to/QsYUnPWNKUvGlPTecYwxZc2ZkprpY40pi84SM93EmLLoTMVak++moTFFzs9XOtfS95pYx/pylp2pdeG3UfLlrDu7sflXsSR8OTiXXRWms/z1fLJ9lYifUeBcxr6X+bqAs1qjwnmGeQ52e9b+b7jWYwFrMr7LjZ8G5CyRpDHFszw3+qwSSmPPgHPZ1DlzSARnnVYVSzjv9ne9/x7N9q/n/VCuMxvDOcs+GzqGImM4+0vhTGe6pfEznc95GnkPxCzXJznPbu4s4/lE35ln2fo8awVn/Xx7M5zls3APjD0rSFa9Bw7ROTbJz8fintHFfFt0jqnNc8oK90Cx6j4Hdl55nGHdLte86vyTO39gpsWrOmPv0AnO6YKzfpjn+iTP14ecF8atJQud7RawFuvQ2e5UrW9GXf8Hu7nOvpmmTtU6Jq3vPQ45D+l+2IfvRkPOQ7LuQ74zx9Cs+zDT7Fy9Fw7JuS+FZhrJZWHv6DL3t1jeOx7G5YK1XFVrd1XPfyg+ny8H23D8LHfsCs0xKmOvxxYurvsczntpfAexCDj/Ayj4DSY=
   </data>
  </layer>
  <layer id="2" name="background" width="90" height="60">
   <data encoding="base64" compression="zlib">
-   eJzt2DFKA0EUgOEnYhHXC6iHsBHsLCJY2UfETusEUgYCuUMiehUVDSp4B/UkapM3ZBaGlZllzCaI7//gkSIwC/8Oy+6IrM7Nushda4UX/KPON5e7vuts2XWi72FD7d061jv3G2iZuh/lfSw73xt/doStUnv8t6zv56bF7teFdj7wAwAAkOtoyd+S+CnWfKzvc69+LIp1Ocvco3V7uvxOednKWxdzp5W+nUhv1/mZxrVnRk+R/8N9fJVYY2T0eVGnl/ncSDV2blvz82fL50jtQmTg50Tn0Teb+t9hZvO9DZHjyrxp33edD8OdB0Hny2Lxc+d97dqrzKf2/dL5Ntj5wffsB50nxeLrus6h7prItl5rR2eXd20AAAAAAAAAAAAAAAAAAAAAAAAAAPAPzABzHiqY
+   eJzt3FlsVFUcx/ED7WgwVE3sFHBpO3eEsrmjxsS4RIEisuMGLaWs1Rc3IuKTorixtWUrCLKUqOiTuLN0py0gKFtwSdS44cbasm9+b+5tWiedKXd654yd+f+ST85D23tyfnN6OnMnU6X0ZVmCUqUdnP1MYXL48yUZSl2Ky3A5kuFFCjqhsxH+tVuT3Esie32zZ525ix7vxj24F33RD/2RiQGae14aot/7XOrevI7unp+kx6fwNJ7Bc5iK5zENL2jueaoLXYZ6PBoex4aeyxycHRWtODdW0ONKrEIx3sV7WIP38UGUzo2mXYXa4+FG937eQY87sQu78Q2+xXf4HkkuzbM2Ral3vC5dzEGCPV559Hwnumjqu71fqQQkwuOP3DzR6rmlTNO8ryOd/2vPsRjpWU+kZz2RnvVEV8+ZDp4HxtrfQTPR2M/BOi+i361YE6c9B+slx+FrlZb2dMPrlNqOzq4rsZId0G9WkL7Nnmuk4xbvGVUH+XrTfbwkxDVmxOB54UamODw3QnVspqSDdf/ZyX2kWE+l3VmVPU532Hkfj1IDA/xAvz/iJ+zr2Cie09r7znfQ65QA5+j3vLmX7WtfnNQo1lMRofdQzJ6b5tl2SqUyVxrS7TkzkhrFegJ/t90yyNPy3PGUHE9kSP6busTIqE+M9sokEolEIpHoSLG8lyKRSCQSiUQiCZJRPqVGIwvZGIMcjEUuxmE8JmAiJmEy8vA4nvBFewXRy1usfSmW4W0sxwqsxCoUY7Xdz0zGWZiNOZiLfBSgEPMwHwuwEItQhMVY4rPmitd8ydq3YTu+wtfYgZ3Yhd3YY/ezgXEjSlCKMpSjApWowiZUowa12Iwt2Oqz5orXnGXt53De7MBQqh3aIwGJ8OAi+zMG+/meAziIQziMI6hDPY7iGI7jBE7iFE7jjM+aK15zPR3egBtxE27GLeiDW3Ebbrd7TmVMQzp8MODHteiKbshAd/RAT/RCb1xnWHPFa3JY+1jkYhzGYwImYhImI8/uZwjjUAzDcIzASDyEh/EIHsVjGIXRyEI2xhjWXPGafNZegELMw3wswEIsQhEW2/28yPgSpuNlvIIZeBWv4XW8gTcxE7MwG3Mw17Dmaispd/k+XDlrr0AlqrAJ1ahBLTZji93Ph4xr8RE+xif4FJ/hc3yBdViPDdiIEpSizLDmaitxu+cjrL0O9TiKYziOEziJUzht9/Mz4y/4Fb/hd+zDH/gTf+Fv/IP9OICDOITDhjVXW4nbPfv9/B1DV3RDBrqjB3qiF3rbnwu7gjEZXqSgEzqjC67EVbga1yAVaUiHD4bfmqutxO2eneR+euqLfuiPTAzAAxiIBzEIgzEEQzEMwzECI6VnSTMpkK61RPa0nqz2yp7WFdnTehJOz6XeRpILS2t7lq4vLNKznoR7PkvPzmI+58hvornnH3u9oUmcx8n+Nv8HikniPPKcWl+c7mlJeAk8s4Od23JuuJ/m9nhDz/8CwMBZyQ==
+  </data>
+ </layer>
+ <layer id="3" name="foreground" width="90" height="60">
+  <data encoding="base64" compression="zlib">
+   eJztmTdOA0EYRkekgs4NSeYCpCOQGpDckTquA0gUQEMQh0AiGGpApAKobUMJVKQT8CHZYuWA8XrHg3fek57c2btvZ/9ZrY0BKGWv0/URxJvpor6LDnu7/G2IB8yL5iLd7/oIIE4sJYxZlishXE2Ufl/x/gg/rKnXegiDhN3zv+fGsTzxYH7U2nkjbxScqu+ZPI9550312pLbcif/+Vd3y7Su9TnkVn3v5H3MO7smo75ZmaOzVZ7U91m+0PlXeL5wi83+XNvGwzuk+mHdVsbm+vJ57dZy7qzP5oH3sdFT7V7x9f7w9bz/E/XsYcHr5/NeWI7CHI1ijTOTIUr2k8YcyEN5JNNJ10cUTy7U9VJeyWt5Q2crZNQ1K3PyQT7S2Qqv6vom3+WH/Kyjc7U9zcc9L5U/55Z+Y1plm2yXHXLKwx626VLXbtkje2Uf/31YYUBdB+WQHJYjdI6UwmwYVdcxOS4n5GSgcyrC+eHjbA4yo66zck7Oy4UK65mZHQ7WauMJs1ajvE4A0PwE5wjzAQAAAAAAAAAAAAAAAAAAvgC2VmAi
   </data>
  </layer>
  <objectgroup id="4" name="objects">
-  <object id="1" name="Player" gid="6" x="172.25" y="235.5" width="32" height="32">
+  <object id="1" name="Player" gid="6" x="329.917" y="820.5" width="32" height="32">
    <properties>
     <property name="camFollow" type="bool" value="true"/>
     <property name="controller" type="bool" value="true"/>
@@ -34,10 +147,10 @@
   <object id="8" gid="8" x="131.333" y="270.667" width="32" height="48"/>
   <object id="14" gid="8" x="335.333" y="66" width="32" height="48"/>
   <object id="15" gid="8" x="72.6667" y="60" width="32" height="48"/>
+  <object id="29" gid="12" x="27" y="780.5" width="32" height="48"/>
+  <object id="30" gid="12" x="225" y="879" width="32" height="48"/>
+  <object id="31" gid="12" x="399" y="817.5" width="32" height="48"/>
+  <object id="32" gid="12" x="475" y="941.5" width="32" height="48"/>
+  <object id="33" gid="12" x="24" y="947" width="32" height="48"/>
  </objectgroup>
- <layer id="3" name="foreground" width="90" height="60">
-  <data encoding="base64" compression="zlib">
-   eJztwQENAAAAwqD3T20ON6AAAAAAAAAAAAAAAAAAAAAAAAAAAIBXA1RgAAE=
-  </data>
- </layer>
 </map>
