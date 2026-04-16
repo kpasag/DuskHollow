@@ -3,6 +3,7 @@ package com.github.kpasag.duskhollow.asset;
 import com.badlogic.gdx.assets.AssetDescriptor;
 import com.badlogic.gdx.graphics.g2d.TextureAtlas;
 
+
 public enum AtlasAsset implements Asset<TextureAtlas> {
     OBJECTS("objects.atlas");
 
