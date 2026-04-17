@@ -1,313 +1,593 @@
 
 objects.png
-size: 512, 256
+size: 1024, 256
 format: RGBA8888
 filter: Nearest, Nearest
 repeat: none
 house/SchoolHouse
   rotate: false
-  xy: 1, 89
+  xy: 1, 85
   size: 224, 160
   orig: 224, 160
   offset: 0, 0
   index: -1
 house/house
   rotate: false
-  xy: 227, 137
+  xy: 227, 133
   size: 128, 112
   orig: 128, 112
   offset: 0, 0
   index: -1
+player/attack_down
+  rotate: false
+  xy: 227, 99
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 0
+player/attack_down
+  rotate: false
+  xy: 1, 1
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 1
+player/attack_down
+  rotate: false
+  xy: 35, 51
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 2
+player/attack_down
+  rotate: false
+  xy: 357, 163
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 3
+player/attack_down
+  rotate: false
+  xy: 391, 213
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 4
+player/attack_down
+  rotate: false
+  xy: 261, 99
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 5
+player/attack_down
+  rotate: false
+  xy: 35, 17
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 6
+player/attack_down
+  rotate: false
+  xy: 69, 51
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 7
+player/attack_down
+  rotate: false
+  xy: 391, 179
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 8
+player/attack_down
+  rotate: false
+  xy: 425, 213
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 9
+player/attack_left
+  rotate: false
+  xy: 295, 99
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 0
+player/attack_left
+  rotate: false
+  xy: 69, 17
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 1
+player/attack_left
+  rotate: false
+  xy: 103, 51
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 2
+player/attack_left
+  rotate: false
+  xy: 425, 179
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 3
+player/attack_left
+  rotate: false
+  xy: 459, 213
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 4
+player/attack_left
+  rotate: false
+  xy: 103, 17
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 5
+player/attack_left
+  rotate: false
+  xy: 137, 51
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 6
+player/attack_left
+  rotate: false
+  xy: 459, 179
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 7
+player/attack_left
+  rotate: false
+  xy: 493, 213
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 8
+player/attack_left
+  rotate: false
+  xy: 137, 17
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 9
+player/attack_right
+  rotate: false
+  xy: 171, 51
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 0
+player/attack_right
+  rotate: false
+  xy: 493, 179
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 1
+player/attack_right
+  rotate: false
+  xy: 527, 213
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 2
+player/attack_right
+  rotate: false
+  xy: 171, 17
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 3
+player/attack_right
+  rotate: false
+  xy: 527, 179
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 4
+player/attack_right
+  rotate: false
+  xy: 561, 213
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 5
+player/attack_right
+  rotate: false
+  xy: 561, 179
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 6
+player/attack_right
+  rotate: false
+  xy: 595, 213
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 7
+player/attack_right
+  rotate: false
+  xy: 595, 179
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 8
+player/attack_right
+  rotate: false
+  xy: 629, 213
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 9
+player/attack_up
+  rotate: false
+  xy: 629, 179
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 0
+player/attack_up
+  rotate: false
+  xy: 663, 213
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 1
+player/attack_up
+  rotate: false
+  xy: 663, 179
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 2
+player/attack_up
+  rotate: false
+  xy: 697, 213
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 3
+player/attack_up
+  rotate: false
+  xy: 697, 179
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 4
+player/attack_up
+  rotate: false
+  xy: 731, 213
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 5
+player/attack_up
+  rotate: false
+  xy: 731, 179
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 6
+player/attack_up
+  rotate: false
+  xy: 765, 213
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 7
+player/attack_up
+  rotate: false
+  xy: 765, 179
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 8
+player/attack_up
+  rotate: false
+  xy: 799, 213
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 9
 player/idle_down
   rotate: false
-  xy: 227, 103
+  xy: 799, 179
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 0
 player/idle_down
   rotate: false
-  xy: 1, 5
+  xy: 833, 213
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 1
 player/idle_down
   rotate: false
-  xy: 35, 55
+  xy: 833, 179
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 2
 player/idle_down
   rotate: false
-  xy: 357, 167
+  xy: 867, 213
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 3
 player/idle_left
   rotate: false
-  xy: 391, 217
+  xy: 867, 179
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 0
 player/idle_left
   rotate: false
-  xy: 261, 103
+  xy: 901, 213
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 1
 player/idle_left
   rotate: false
-  xy: 35, 21
+  xy: 901, 179
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 2
 player/idle_left
   rotate: false
-  xy: 69, 55
+  xy: 935, 213
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 3
 player/idle_right
   rotate: false
-  xy: 391, 183
+  xy: 935, 179
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 0
 player/idle_right
   rotate: false
-  xy: 425, 217
+  xy: 969, 213
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 1
 player/idle_right
   rotate: false
-  xy: 295, 103
+  xy: 969, 179
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 2
 player/idle_right
   rotate: false
-  xy: 69, 21
+  xy: 357, 129
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 3
 player/idle_up
   rotate: false
-  xy: 103, 55
+  xy: 391, 145
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 0
 player/idle_up
   rotate: false
-  xy: 425, 183
+  xy: 425, 145
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 1
 player/idle_up
   rotate: false
-  xy: 459, 217
+  xy: 459, 145
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 2
 player/idle_up
   rotate: false
-  xy: 103, 21
+  xy: 493, 145
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 3
 player/walk_down
   rotate: false
-  xy: 137, 55
+  xy: 527, 145
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 0
 player/walk_down
   rotate: false
-  xy: 459, 183
+  xy: 561, 145
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 1
 player/walk_down
   rotate: false
-  xy: 137, 21
+  xy: 595, 145
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 2
 player/walk_down
   rotate: false
-  xy: 171, 55
+  xy: 629, 145
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 3
 player/walk_down
   rotate: false
-  xy: 171, 21
+  xy: 663, 145
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 4
 player/walk_down
   rotate: false
-  xy: 357, 133
+  xy: 697, 145
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 5
 player/walk_left
   rotate: false
-  xy: 391, 149
+  xy: 731, 145
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 0
 player/walk_left
   rotate: false
-  xy: 425, 149
+  xy: 765, 145
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 1
 player/walk_left
   rotate: false
-  xy: 459, 149
+  xy: 799, 145
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 2
 player/walk_left
   rotate: false
-  xy: 459, 149
+  xy: 799, 145
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 5
 player/walk_left
   rotate: false
-  xy: 205, 55
+  xy: 833, 145
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 3
 player/walk_left
   rotate: false
-  xy: 205, 21
+  xy: 867, 145
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 4
 player/walk_right
   rotate: false
-  xy: 239, 69
+  xy: 901, 145
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 0
 player/walk_right
   rotate: false
-  xy: 239, 35
+  xy: 935, 145
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 1
 player/walk_right
   rotate: false
-  xy: 273, 69
+  xy: 969, 145
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 2
 player/walk_right
   rotate: false
-  xy: 273, 69
+  xy: 969, 145
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 5
 player/walk_right
   rotate: false
-  xy: 273, 35
+  xy: 205, 51
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 3
 player/walk_right
   rotate: false
-  xy: 307, 69
+  xy: 205, 17
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 4
 player/walk_up
   rotate: false
-  xy: 307, 35
+  xy: 239, 65
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 0
 player/walk_up
   rotate: false
-  xy: 239, 1
+  xy: 239, 31
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 1
 player/walk_up
   rotate: false
-  xy: 273, 1
+  xy: 273, 65
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 2
 player/walk_up
   rotate: false
-  xy: 307, 1
+  xy: 273, 31
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 3
 player/walk_up
   rotate: false
-  xy: 425, 115
+  xy: 307, 65
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 4
 player/walk_up
   rotate: false
-  xy: 459, 115
+  xy: 307, 31
   size: 32, 32
   orig: 32, 32
   offset: 0, 0
   index: 5
 tree/pineTree
   rotate: false
-  xy: 1, 39
+  xy: 1, 35
   size: 32, 48
   orig: 32, 48
   offset: 0, 0
   index: -1
 tree/tree
   rotate: false
-  xy: 357, 201
+  xy: 357, 197
   size: 32, 48
   orig: 32, 48
   offset: 0, 0

@@ -31,6 +31,7 @@ public class AttackSystem extends IteratingSystem {
     private final AudioService audioService;
     private final World world;
     private final Vector2 tmpVertex;
+    private Body attackerBody;
 
     /**
      * Constructs an AttackSystem with the given audioService and world.
@@ -38,7 +39,7 @@ public class AttackSystem extends IteratingSystem {
      * @param audioService the audio service to use
      * @param world        the world to use
      */
-    public AttackSystem(AudioService audioService, World world) {
+    public AttackSystem(final World world, final AudioService audioService) {
         /*
          * Iterates over any entity with the Attack, Facing, and Physic components.
          */
@@ -46,6 +47,7 @@ public class AttackSystem extends IteratingSystem {
         this.audioService = audioService;
         this.world = world;
         this.tmpVertex = new Vector2();
+        this.attackerBody = null;
     }
 
     /**
@@ -60,7 +62,8 @@ public class AttackSystem extends IteratingSystem {
 
         if (attack.canAttack()) return;
 
-        if (attack.hasAttackStarted()) {
+        if (attack.hasAttackStarted() && attack.getSfx() != null) {
+            audioService.playSound(attack.getSfx());
             Move move = Move.MAPPER.get(entity);
             // Roots the entity if they're attacking to prevent issue
             // with walk animation and attack animation
@@ -72,14 +75,18 @@ public class AttackSystem extends IteratingSystem {
         attack.decAttackTimer(deltaTime);
         if (attack.canAttack()) {
             Facing.FacingDirection facingDirection = Facing.MAPPER.get(entity).getDirection();
-            Body body = Physic.MAPPER.get(entity).getBody();
-            PolygonShape attackShape = getAttackFixture(body, facingDirection);
-            updateAttackAABB(body.getPosition(), attackShape);
+            attackerBody = Physic.MAPPER.get(entity).getBody();
+            PolygonShape attackShape = getAttackFixture(attackerBody, facingDirection);
+            updateAttackAABB(attackerBody.getPosition(), attackShape);
 
             // axis aligned bounding box
             // asks physics world to get all bodies that are
             // in axis aligned bounding box
             world.QueryAABB(this::attackCallback, attackAABB.x, attackAABB.y, attackAABB.width, attackAABB.height);
+            Move move = Move.MAPPER.get(entity);
+            if (move != null) {
+                move.setRooted(false);
+            }
         }
     }
 
@@ -93,8 +100,15 @@ public class AttackSystem extends IteratingSystem {
         attackAABB.setPosition(tmpVertex.x, tmpVertex.y);
     }
 
+    /**
+     * Checks if player is attacked or the fixture is attacked.
+     *
+     * @param fixture the fixture to check
+     * @return true if player or fixture is attacked, otherwise false
+     */
     private boolean attackCallback(Fixture fixture) {
         Body body = fixture.getBody();
+        if (body.equals(attackerBody)) return true;
         if (!(body.getUserData() instanceof Entity entity)) return true;
         System.out.println(entity);
         return false;

@@ -25,7 +25,7 @@ public class AnimationSystem extends IteratingSystem {
     private final AssetService assetService;
     private final Map<CacheKey, Animation<TextureRegion>> animationCache;
 
-    public AnimationSystem(AssetService assetService) {
+    public AnimationSystem(final AssetService assetService) {
         super(Family.all(Animation2D.class, Graphic.class, Facing.class).get());
         this.assetService = assetService;
         this.animationCache = new HashMap<>();
