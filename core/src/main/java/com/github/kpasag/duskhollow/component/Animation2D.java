@@ -131,7 +131,7 @@ public class Animation2D implements Component {
      * Represents the animation types for the player such as idle, walk, or attack.
      */
     public enum AnimationType {
-        IDLE, WALK;
+        IDLE, WALK, ATTACK;
 
         private final String atlasKey;
 
