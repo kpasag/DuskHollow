@@ -54,6 +54,9 @@ public class GameScreen extends ScreenAdapter {
 
     }
 
+    /**
+     * Displays and loads all services for both visual and audio.
+     */
     @Override
     public void show() {
         game.setInputProcessors(keyboardController);
