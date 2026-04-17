@@ -5,9 +5,9 @@
     },
     "activeFile": "main.tmx",
     "expandedProjectPaths": [
-        ".",
+        "ced map",
         "cedMap",
-        "ced map"
+        "."
     ],
     "file.lastUsedOpenFilter": "All Files (*)",
     "fileStates": {
@@ -82,11 +82,14 @@
                 4
             ],
             "scale": 1,
-            "selectedLayer": 2,
+            "selectedLayer": 5,
             "viewCenter": {
-                "x": 304,
-                "y": 258.5
+                "x": 414,
+                "y": 155.5
             }
+        },
+        "main.tmx#tileset": {
+            "scaleInDock": 1
         },
         "objects.tsx": {
             "dynamicWrapping": true,
