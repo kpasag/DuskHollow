@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tileset version="1.10" tiledversion="1.12.1" name="objects" tilewidth="224" tileheight="160" tilecount="5" columns="0">
+<tileset version="1.10" tiledversion="1.12.1" name="objects" tilewidth="224" tileheight="176" tilecount="6" columns="0">
  <grid orientation="orthogonal" width="1" height="1"/>
  <tile id="1" type="Prop">
   <properties>
@@ -54,6 +54,16 @@
   <image source="../structures/houses/DarkRedSchool.png" width="224" height="160"/>
   <objectgroup draworder="index" id="3">
    <object id="2" x="1" y="5" width="214" height="154"/>
+  </objectgroup>
+ </tile>
+ <tile id="13">
+  <properties>
+   <property name="atlasAsset" value="OBJECT"/>
+  </properties>
+  <image source="../structures/npc_structures/Blue House.png" width="196" height="176"/>
+  <objectgroup draworder="index" id="2">
+   <object id="1" x="20" y="129" width="102" height="40.6667"/>
+   <object id="2" x="122.667" y="118.333" width="65.3333" height="36"/>
   </objectgroup>
  </tile>
 </tileset>
