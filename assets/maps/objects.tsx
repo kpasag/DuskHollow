@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tileset version="1.10" tiledversion="1.12.1" name="objects" tilewidth="224" tileheight="176" tilecount="6" columns="0">
+<tileset version="1.10" tiledversion="1.11.2" name="objects" tilewidth="224" tileheight="176" tilecount="7" columns="0">
  <grid orientation="orthogonal" width="1" height="1"/>
  <tile id="1" type="Prop">
   <properties>
@@ -81,7 +81,7 @@
    <object id="2" x="1" y="5" width="214" height="154"/>
   </objectgroup>
  </tile>
- <tile id="13">
+ <tile id="13" type="Prop">
   <properties>
    <property name="atlasAsset" value="OBJECTS"/>
   </properties>
@@ -92,6 +92,22 @@
    <object id="3" x="18.5" y="48" width="55" height="122"/>
    <object id="5" x="167.5" y="79.25" width="22.5" height="39"/>
    <object id="6" x="167.5" y="79.25" width="22.5" height="39"/>
+  </objectgroup>
+ </tile>
+ <tile id="14" type="GameObject">
+  <properties>
+   <property name="aggroRange" type="float" value="100"/>
+   <property name="atlasAsset" value="OBJECTS"/>
+   <property name="damage" type="float" value="5"/>
+   <property name="damageDelay" type="float" value="0.8"/>
+   <property name="speed" type="float" value="2"/>
+   <property name="type" value="Enemy"/>
+  </properties>
+  <image source="objects/goblin.png" width="32" height="32"/>
+  <objectgroup draworder="index" id="2">
+   <object id="1" x="13.2727" y="19.4545" width="6.63636" height="4">
+    <ellipse/>
+   </object>
   </objectgroup>
  </tile>
 </tileset>
