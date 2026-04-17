@@ -101,6 +101,11 @@ public class GameScreen extends ScreenAdapter {
         this.engine.removeAllEntities();
     }
 
+    /**
+     * Renders the entity's
+     *
+     * @param delta The time in seconds since the last render.
+     */
     @Override
     public void render(float delta) {
         delta = Math.min(delta, 1 / 30f);
