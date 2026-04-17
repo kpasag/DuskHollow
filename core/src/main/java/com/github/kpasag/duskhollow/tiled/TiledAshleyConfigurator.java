@@ -16,6 +16,7 @@ import com.badlogic.gdx.physics.box2d.*;
 import com.github.kpasag.duskhollow.DuskHollow;
 import com.github.kpasag.duskhollow.asset.AssetService;
 import com.github.kpasag.duskhollow.asset.AtlasAsset;
+import com.github.kpasag.duskhollow.asset.SoundAsset;
 import com.github.kpasag.duskhollow.component.*;
 import com.github.kpasag.duskhollow.component.Transform;
 
@@ -70,10 +71,25 @@ public class TiledAshleyConfigurator {
         BodyDef.BodyType bodyType = getObjectBodyType(tile);
         addEntityPhysics(tile.getObjects(), bodyType, Vector2.Zero, entity);
         addEntityCameraFollow(tileMapObject, entity);
+        addEntityAttack(tile, entity);
         entity.add(new Facing(Facing.FacingDirection.DOWN));
         entity.add(new Fsm(entity));
 
         this.engine.addEntity(entity);
+    }
+
+    private void addEntityAttack(TiledMapTile tile, Entity entity) {
+        float damage = tile.getProperties().get("damage", 0f, Float.class);
+        if (damage == 0f) return;
+
+        float damageDelay = tile.getProperties().get("damageDelay", 0f, Float.class);
+        String soundAssetStr = tile.getProperties().get("attackSound", "", String.class);
+        SoundAsset soundAsset = null;
+        if (!soundAssetStr.isBlank()) {
+            soundAsset = SoundAsset.valueOf(soundAssetStr);
+        }
+
+        entity.add(new Attack(damage, damageDelay, soundAsset));
     }
 
     private BodyDef.BodyType getObjectBodyType(TiledMapTile tile) {

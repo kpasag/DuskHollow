@@ -4,7 +4,7 @@ import com.badlogic.gdx.assets.AssetDescriptor;
 import com.badlogic.gdx.audio.Sound;
 
 public enum SoundAsset implements Asset<Sound> {
-    SWORD_HIT( "Sword.mp3");
+    SWING("Sword.mp3");
 
     private final AssetDescriptor<Sound> descriptor;
 

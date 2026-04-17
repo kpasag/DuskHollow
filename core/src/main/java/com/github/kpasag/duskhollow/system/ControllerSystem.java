@@ -3,6 +3,7 @@ package com.github.kpasag.duskhollow.system;
 import com.badlogic.ashley.core.Entity;
 import com.badlogic.ashley.core.Family;
 import com.badlogic.ashley.systems.IteratingSystem;
+import com.github.kpasag.duskhollow.component.Attack;
 import com.github.kpasag.duskhollow.component.Controller;
 import com.github.kpasag.duskhollow.component.Move;
 import com.github.kpasag.duskhollow.input.Command;
@@ -27,12 +28,13 @@ public class ControllerSystem extends IteratingSystem {
                 case LEFT -> moveEntity(entity, -1f, 0f);
                 case DOWN -> moveEntity(entity, 0f, -1f);
                 case RIGHT -> moveEntity(entity, 1f, 0f);
+                case SELECT -> startEntityAttack(entity);
             }
         }
         controller.getPressedCommands().clear();
 
         for (Command command : controller.getReleasedCommands()) {
-            switch(command) {
+            switch (command) {
                 case UP -> moveEntity(entity, 0f, -1f);
                 case LEFT -> moveEntity(entity, 1f, 0f);
                 case DOWN -> moveEntity(entity, 0f, 1f);
@@ -42,9 +44,16 @@ public class ControllerSystem extends IteratingSystem {
         controller.getReleasedCommands().clear();
     }
 
+    private void startEntityAttack(Entity entity) {
+        Attack attack = Attack.MAPPER.get(entity);
+        if (attack != null && attack.canAttack()) {
+            attack.startAttack();
+        }
+    }
+
     private void moveEntity(Entity entity, float directionX, float directionY) {
         Move move = Move.MAPPER.get(entity);
-        if(move == null) return;
+        if (move == null) return;
 
         move.getDirection().x += directionX;
         move.getDirection().y += directionY;
