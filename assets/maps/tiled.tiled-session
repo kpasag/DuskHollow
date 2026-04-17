@@ -5,9 +5,9 @@
     },
     "activeFile": "main.tmx",
     "expandedProjectPaths": [
-        "ced map",
         ".",
-        "cedMap"
+        "cedMap",
+        "ced map"
     ],
     "file.lastUsedOpenFilter": "All Files (*)",
     "fileStates": {
@@ -51,11 +51,11 @@
             "expandedObjectLayers": [
                 4
             ],
-            "scale": 0.33,
+            "scale": 1,
             "selectedLayer": 2,
             "viewCenter": {
-                "x": 699.9999999999999,
-                "y": 534.8484848484849
+                "x": 304,
+                "y": 258.5
             }
         },
         "objects.tsx": {
@@ -115,7 +115,7 @@
         }
     },
     "frame.defaultDuration": 150,
-    "last.imagePath": "C:/Users/kyled/Documents/CST_WINTER_2026/COMP-2522-OOP/Project/DuskHollow/assets/structures/misc/fountain",
+    "last.imagePath": "C:/Users/kyled/Documents/CST_WINTER_2026/COMP-2522-OOP/Project/DuskHollow/assets/character/steve/attack_down",
     "map.lastUsedFormat": "tmx",
     "map.layerDataFormat": "3",
     "map.tileHeight": 16,
@@ -130,9 +130,8 @@
         "waterfall_tile.tsx"
     ],
     "project": "tiled.tiled-project",
-    "property.type": "string",
+    "property.type": "float",
     "recentFiles": [
-        "C:/Users/kyled/Documents/CST_WINTER_2026/COMP-2522-OOP/Project/DuskHollow/assets/Stage/Map.tmx",
         "waterfall_tile.tsx",
         "tileset.tsx",
         "tiles_water.tsx",
@@ -140,6 +139,7 @@
         "objects.tsx",
         "tileset2.tsx",
         "main.tmx",
+        "C:/Users/kyled/Documents/CST_WINTER_2026/COMP-2522-OOP/Project/DuskHollow/assets/Stage/Map.tmx",
         "tileset_spring_cliff.tsx",
         "tileset3.tsx",
         "props_tileset.tsx",
