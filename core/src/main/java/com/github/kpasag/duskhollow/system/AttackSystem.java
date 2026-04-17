@@ -14,6 +14,7 @@ import com.github.kpasag.duskhollow.component.Attack;
 import com.github.kpasag.duskhollow.component.Facing;
 import com.github.kpasag.duskhollow.component.Move;
 import com.github.kpasag.duskhollow.component.Physic;
+import com.github.kpasag.duskhollow.ui.model.GameViewModel;
 
 
 /**
@@ -32,14 +33,16 @@ public class AttackSystem extends IteratingSystem {
     private final World world;
     private final Vector2 tmpVertex;
     private Body attackerBody;
+    private GameViewModel gameViewModel;
 
     /**
      * Constructs an AttackSystem with the given audioService and world.
      *
-     * @param audioService the audio service to use
      * @param world        the world to use
+     * @param audioService the audio service to use
+     * @param viewModel
      */
-    public AttackSystem(final World world, final AudioService audioService) {
+    public AttackSystem(final World world, final AudioService audioService, GameViewModel viewModel) {
         /*
          * Iterates over any entity with the Attack, Facing, and Physic components.
          */
@@ -48,6 +51,7 @@ public class AttackSystem extends IteratingSystem {
         this.world = world;
         this.tmpVertex = new Vector2();
         this.attackerBody = null;
+        this.gameViewModel = viewModel;
     }
 
     /**
@@ -110,7 +114,8 @@ public class AttackSystem extends IteratingSystem {
         Body body = fixture.getBody();
         if (body.equals(attackerBody)) return true;
         if (!(body.getUserData() instanceof Entity entity)) return true;
-        System.out.println(entity);
+
+        gameViewModel.playerDamage(10, body.getPosition().x, body.getPosition().y);
         return false;
     }
 
