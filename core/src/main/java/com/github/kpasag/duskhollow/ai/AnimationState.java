@@ -5,6 +5,7 @@ import com.badlogic.gdx.ai.fsm.State;
 import com.badlogic.gdx.ai.msg.Telegram;
 import com.github.kpasag.duskhollow.component.Animation2D;
 import com.github.kpasag.duskhollow.component.Animation2D.AnimationType;
+import com.github.kpasag.duskhollow.component.Attack;
 import com.github.kpasag.duskhollow.component.Fsm;
 import com.github.kpasag.duskhollow.component.Move;
 
@@ -23,11 +24,11 @@ public enum AnimationState implements State<Entity> {
                 return;
             }
 
-//            Attack attack = Attack.MAPPER.get(entity);
-//            if (attack != null && attack.isAttacking()) {
-//                Fsm.MAPPER.get(entity).getAnimationFsm().changeState(ATTACK);
-//                return;
-//            }
+            Attack attack = Attack.MAPPER.get(entity);
+            if (attack != null && attack.isAttacking()) {
+                Fsm.MAPPER.get(entity).getAnimationFsm().changeState(ATTACK);
+                return;
+            }
 //
 //            Damaged damaged = Damaged.MAPPER.get(entity);
 //            if (damaged != null) {
@@ -68,6 +69,31 @@ public enum AnimationState implements State<Entity> {
         public boolean onMessage(Entity entity, Telegram telegram) {
             return false;
         }
-    }
+    },
+
+    ATTACK {
+        @Override
+        public void enter(Entity entity) {
+            Animation2D.MAPPER.get(entity).setType(AnimationType.ATTACK);
+        }
+
+        @Override
+        public void update(Entity entity) {
+            Attack attack = Attack.MAPPER.get(entity);
+            if (attack.canAttack()) {
+                Fsm.MAPPER.get(entity).getAnimationFsm().changeState(IDLE);
+            }
+        }
+
+        @Override
+        public void exit(Entity entity) {
+        }
+
+        @Override
+        public boolean onMessage(Entity entity, Telegram telegram) {
+            return false;
+        }
+    },
+
 
 }
