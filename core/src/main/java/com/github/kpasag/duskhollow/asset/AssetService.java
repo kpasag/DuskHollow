@@ -5,7 +5,10 @@ import com.badlogic.gdx.assets.AssetManager;
 import com.badlogic.gdx.assets.loaders.FileHandleResolver;
 import com.badlogic.gdx.maps.tiled.TiledMap;
 import com.badlogic.gdx.maps.tiled.TmxMapLoader;
+import com.badlogic.gdx.scenes.scene2d.ui.Skin;
 import com.badlogic.gdx.utils.Disposable;
+import com.github.tommyettinger.freetypist.FreeTypistSkinLoader;
+import com.ray3k.stripe.FreeTypeSkinLoader;
 
 /**
  * Handles all the assets for the game.
@@ -24,7 +27,9 @@ public class AssetService implements Disposable {
      */
     public AssetService(FileHandleResolver fileHandleResolver) {
         this.assetManager = new AssetManager(fileHandleResolver);
+        this.assetManager.setLoader(Skin.class, new FreeTypeSkinLoader(fileHandleResolver));
         this.assetManager.setLoader(TiledMap.class, new TmxMapLoader());
+        this.assetManager.setLoader(Skin.class, new FreeTypistSkinLoader(fileHandleResolver));
 
     }
 

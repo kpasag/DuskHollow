@@ -6,15 +6,20 @@ import com.badlogic.gdx.ScreenAdapter;
 import com.badlogic.gdx.maps.tiled.TiledMap;
 import com.badlogic.gdx.math.Vector2;
 import com.badlogic.gdx.physics.box2d.World;
+import com.badlogic.gdx.scenes.scene2d.Stage;
+import com.badlogic.gdx.scenes.scene2d.ui.Skin;
 import com.badlogic.gdx.utils.Disposable;
 import com.github.kpasag.duskhollow.DuskHollow;
 import com.github.kpasag.duskhollow.asset.MapAssets;
+import com.github.kpasag.duskhollow.asset.SkinAsset;
 import com.github.kpasag.duskhollow.audio.AudioService;
 import com.github.kpasag.duskhollow.input.GameControllerState;
 import com.github.kpasag.duskhollow.input.KeyboardController;
 import com.github.kpasag.duskhollow.system.*;
 import com.github.kpasag.duskhollow.tiled.TiledAshleyConfigurator;
 import com.github.kpasag.duskhollow.tiled.TiledService;
+import com.github.kpasag.duskhollow.ui.model.GameViewModel;
+import com.github.kpasag.duskhollow.ui.view.GameView;
 
 import java.util.function.Consumer;
 
@@ -26,6 +31,9 @@ public class GameScreen extends ScreenAdapter {
     private final DuskHollow game;
     private final World physicWorld;
     private final AudioService audioService;
+    private final GameViewModel viewModel;
+    private final Stage stage;
+    private final Skin skin;
 
     /*
     Responsible for keeping track Entities
@@ -41,13 +49,16 @@ public class GameScreen extends ScreenAdapter {
         this.tiledAshleyConfigurator = new TiledAshleyConfigurator(this.engine, game.getAssetService(), physicWorld);
         this.keyboardController = new KeyboardController(GameControllerState.class, engine);
         this.audioService = game.getAudioService();
+        this.viewModel = new GameViewModel(game);
+        this.stage = new Stage();
+        this.skin = game.getAssetService().get(SkinAsset.DEFAULT);
 
         this.engine.addSystem(new ControllerSystem());
         this.engine.addSystem(new PhysicsMoveSystem());
         this.engine.addSystem(new FsmSystem());
         this.engine.addSystem(new FacingSystem());
         this.engine.addSystem(new PhysicSystem(physicWorld, 1 / 60f));
-        this.engine.addSystem(new AttackSystem(physicWorld, game.getAudioService()));
+        this.engine.addSystem(new AttackSystem(physicWorld, game.getAudioService(), viewModel));
         this.engine.addSystem(new AnimationSystem(game.getAssetService()));
         this.engine.addSystem(new CameraSystem(game.getCamera()));
         this.engine.addSystem(new RenderSystem(game.getBatch(), game.getViewport(), game.getCamera()));
@@ -62,6 +73,8 @@ public class GameScreen extends ScreenAdapter {
     public void show() {
         game.setInputProcessors(keyboardController);
         keyboardController.setActiveState(GameControllerState.class);
+
+        this.stage.addActor(new GameView(stage, skin, this.viewModel));
 
         Consumer<TiledMap> renderConsumer = this.engine.getSystem(RenderSystem.class)::setMap;
         Consumer<TiledMap> cameraConsumer = this.engine.getSystem(CameraSystem.class)::setMap;
