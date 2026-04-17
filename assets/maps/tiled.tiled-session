@@ -5,9 +5,9 @@
     },
     "activeFile": "main.tmx",
     "expandedProjectPaths": [
+        ".",
         "ced map",
-        "cedMap",
-        "."
+        "cedMap"
     ],
     "file.lastUsedOpenFilter": "All Files (*)",
     "fileStates": {
@@ -53,6 +53,12 @@
             "dynamicWrapping": true,
             "scaleInDock": 1
         },
+        "FireLight.tsx": {
+            "scaleInDock": 1
+        },
+        "Moai.tsx": {
+            "scaleInDock": 1
+        },
         "PathTiles.tsx": {
             "scaleInDock": 1
         },
@@ -60,6 +66,9 @@
             "scaleInDock": 1
         },
         "School.tsx": {
+            "scaleInDock": 1
+        },
+        "Table.tsx": {
             "scaleInDock": 1
         },
         "TilesetGrassSpring.tsx": {
@@ -74,18 +83,24 @@
         "WizardHouse.tsx": {
             "scaleInDock": 1
         },
+        "bonfire.tsx": {
+            "scaleInDock": 1
+        },
         "ced map/Tileset Grass Summer.tsx": {
+            "scaleInDock": 1
+        },
+        "dogHouse.tsx": {
             "scaleInDock": 1
         },
         "main.tmx": {
             "expandedObjectLayers": [
                 4
             ],
-            "scale": 1,
+            "scale": 0.5,
             "selectedLayer": 5,
             "viewCenter": {
-                "x": 414,
-                "y": 155.5
+                "x": 634,
+                "y": 449
             }
         },
         "main.tmx#tileset": {
@@ -148,7 +163,7 @@
         }
     },
     "frame.defaultDuration": 150,
-    "last.imagePath": "C:/Users/kyled/Documents/CST_WINTER_2026/COMP-2522-OOP/Project/DuskHollow/assets/character/steve/attack_down",
+    "last.imagePath": "C:/Users/kyled/Documents/CST_WINTER_2026/COMP-2522-OOP/Project/DuskHollow/assets/maps/objects",
     "map.lastUsedFormat": "tmx",
     "map.layerDataFormat": "3",
     "map.tileHeight": 16,

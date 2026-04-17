@@ -38,9 +38,9 @@ public class RenderSystem extends SortedIteratingSystem implements Disposable {
     /**
      * Initializes the render system
      *
-     * @param batch all entity's and sprites
+     * @param batch    all entity's and sprites
      * @param viewport the visible area in the window you are playing the game on
-     * @param camera the camera following the player around moving the viewport
+     * @param camera   the camera following the player around moving the viewport
      */
     public RenderSystem(Batch batch, Viewport viewport, OrthographicCamera camera) {
         super(Family.all(Transform.class, Graphic.class).get(),
@@ -111,12 +111,12 @@ public class RenderSystem extends SortedIteratingSystem implements Disposable {
         this.fgdLayers.clear();
         this.bgdLayers.clear();
         List<MapLayer> currentLayers = bgdLayers;
-        for(MapLayer layer : tiledMap.getLayers()) {
-            if("objects".equals(layer.getName())) {
+        for (MapLayer layer : tiledMap.getLayers()) {
+            if ("objects".equals(layer.getName())) {
                 currentLayers = fgdLayers;
                 continue;
             }
-            if(layer.getClass().equals(MapLayer.class)) {
+            if (layer.getClass().equals(MapLayer.class)) {
                 continue;
             }
 
