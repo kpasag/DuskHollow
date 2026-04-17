@@ -9,6 +9,8 @@ import com.badlogic.gdx.physics.box2d.World;
 import com.badlogic.gdx.scenes.scene2d.Stage;
 import com.badlogic.gdx.scenes.scene2d.ui.Skin;
 import com.badlogic.gdx.utils.Disposable;
+import com.badlogic.gdx.utils.viewport.FitViewport;
+import com.badlogic.gdx.utils.viewport.Viewport;
 import com.github.kpasag.duskhollow.DuskHollow;
 import com.github.kpasag.duskhollow.asset.MapAssets;
 import com.github.kpasag.duskhollow.asset.SkinAsset;
@@ -32,6 +34,7 @@ public class GameScreen extends ScreenAdapter {
     private final World physicWorld;
     private final AudioService audioService;
     private final GameViewModel viewModel;
+    private final Viewport uiViewport;
     private final Stage stage;
     private final Skin skin;
 
@@ -42,6 +45,7 @@ public class GameScreen extends ScreenAdapter {
 
     public GameScreen(DuskHollow game) {
         this.game = game;
+        this.uiViewport = new FitViewport(320f, 180f);
         this.physicWorld = new World(Vector2.Zero, true);
         this.physicWorld.setAutoClearForces(false);
         this.tiledService = new TiledService(game.getAssetService(), this.physicWorld);
@@ -49,8 +53,8 @@ public class GameScreen extends ScreenAdapter {
         this.tiledAshleyConfigurator = new TiledAshleyConfigurator(this.engine, game.getAssetService(), physicWorld);
         this.keyboardController = new KeyboardController(GameControllerState.class, engine);
         this.audioService = game.getAudioService();
+        this.stage = new Stage(uiViewport, game.getBatch());
         this.viewModel = new GameViewModel(game);
-        this.stage = new Stage();
         this.skin = game.getAssetService().get(SkinAsset.DEFAULT);
 
         this.engine.addSystem(new ControllerSystem());
@@ -97,6 +101,11 @@ public class GameScreen extends ScreenAdapter {
         this.engine.removeAllEntities();
     }
 
+    /**
+     * Renders the entity's
+     *
+     * @param delta The time in seconds since the last render.
+     */
     @Override
     public void render(float delta) {
         delta = Math.min(delta, 1 / 30f);

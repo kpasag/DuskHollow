@@ -27,7 +27,6 @@ public class AssetService implements Disposable {
      */
     public AssetService(FileHandleResolver fileHandleResolver) {
         this.assetManager = new AssetManager(fileHandleResolver);
-        this.assetManager.setLoader(Skin.class, new FreeTypeSkinLoader(fileHandleResolver));
         this.assetManager.setLoader(TiledMap.class, new TmxMapLoader());
         this.assetManager.setLoader(Skin.class, new FreeTypistSkinLoader(fileHandleResolver));
 
