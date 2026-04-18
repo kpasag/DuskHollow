@@ -13,7 +13,10 @@ public enum AnimationState implements State<Entity> {
     IDLE {
         @Override
         public void enter(Entity entity) {
-            Animation2D.MAPPER.get(entity).setType(AnimationType.IDLE);
+            Animation2D animation = Animation2D.MAPPER.get(entity);
+            if (animation != null) {
+                animation.setType(AnimationType.IDLE);
+            }
         }
 
         @Override
@@ -49,7 +52,12 @@ public enum AnimationState implements State<Entity> {
     WALK {
         @Override
         public void enter(Entity entity) {
-            Animation2D.MAPPER.get(entity).setType(AnimationType.WALK);
+            Animation2D animation = Animation2D.MAPPER.get(entity);
+            if (animation != null) {
+                animation.setType(AnimationType.WALK);
+            }
+
+
         }
 
         @Override
