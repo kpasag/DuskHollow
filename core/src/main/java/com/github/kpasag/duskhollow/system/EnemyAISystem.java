@@ -36,7 +36,7 @@ public class EnemyAISystem extends IteratingSystem {
     /**
      * Runs once per frame for each enemy entity.
      *
-     * @param entity The enemy entity being processed
+     * @param entity    The enemy entity being processed
      * @param deltaTime The delta time between the last and current frame
      */
     @Override
@@ -63,6 +63,12 @@ public class EnemyAISystem extends IteratingSystem {
                 Attack enemyAttack = Attack.MAPPER.get(entity);
                 if (playerLife != null && enemyAttack != null) {
                     playerLife.addLife(-enemyAttack.getDamage());
+                    System.out.println("Enemy dealt " + enemyAttack.getDamage() +
+                        " damage. Player HP: " + playerLife.getLife());
+                } else {
+                    System.out.println("Missing component - Life: " + playerLife +
+                        " Attack: " + enemyAttack);
+
                 }
             }
             return;
