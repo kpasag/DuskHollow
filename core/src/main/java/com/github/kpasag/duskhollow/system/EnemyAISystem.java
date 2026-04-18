@@ -63,12 +63,6 @@ public class EnemyAISystem extends IteratingSystem {
                 Attack enemyAttack = Attack.MAPPER.get(entity);
                 if (playerLife != null && enemyAttack != null) {
                     playerLife.addLife(-enemyAttack.getDamage());
-                    System.out.println("Enemy dealt " + enemyAttack.getDamage() +
-                        " damage. Player HP: " + playerLife.getLife());
-                } else {
-                    System.out.println("Missing component - Life: " + playerLife +
-                        " Attack: " + enemyAttack);
-
                 }
             }
             return;

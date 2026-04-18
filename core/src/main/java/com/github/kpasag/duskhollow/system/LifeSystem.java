@@ -25,10 +25,6 @@ public class LifeSystem extends IteratingSystem {
     @Override
     protected void processEntity(Entity entity, float deltaTime) {
         Life life = Life.MAPPER.get(entity);
-        if (life.getLife() < life.getMaxLife()) {
-            life.addLife(life.getLifePerSec() * deltaTime);
-        }
-        // Check for death
         if (life.isDead()) {
             // If it's an enemy, add score
             if (EnemyAI.MAPPER.get(entity) != null) {
@@ -40,6 +36,11 @@ public class LifeSystem extends IteratingSystem {
             getEngine().removeEntity(entity);
             return;
         }
+
+        if (life.getLife() < life.getMaxLife()) {
+            life.addLife(life.getLifePerSec() * deltaTime);
+        }
+        // Check for death
 
         if (Controller.MAPPER.get(entity) != null) {
             playerLife = life.getLife();
