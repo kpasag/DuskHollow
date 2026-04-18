@@ -9,8 +9,23 @@ import com.github.tommyettinger.textra.TypingLabel;
 
 import java.util.Map;
 
+/**
+ * View the displays game hud elements.
+ *
+ * @author Cedrik Melendez
+ * @author Kyle Pasag
+ *
+ * @version 1.0
+ */
 public class GameView extends View<GameViewModel>{
 
+    /**
+     * Constructs the game view.
+     *
+     * @param stage the stage to add actors to
+     * @param skin the skin used for ui
+     * @param viewModel the view model providing game state
+     */
     public GameView(Stage stage, Skin skin, GameViewModel viewModel) {
         super(stage, skin, viewModel);
     }
@@ -20,7 +35,9 @@ public class GameView extends View<GameViewModel>{
 
     }
 
-
+    /**
+     * Checks for player damage events.
+     */
     @Override
     protected void setupPropertyChanges() {
         viewModel.onPropertyChange(GameViewModel.PLAYER_DAMAGE, Map.Entry.class, this::showDamage);
