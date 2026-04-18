@@ -19,12 +19,24 @@ import com.github.kpasag.duskhollow.component.Graphic;
 import java.util.HashMap;
 import java.util.Map;
 
+/**
+ * Handles entity animations.
+ *
+ * @author Kyle Pasag
+ * @author Cedrik Melendez
+ * @version 1.0
+ */
 public class AnimationSystem extends IteratingSystem {
     private static final float FRAME_DURATION = 1 / 8f;
 
     private final AssetService assetService;
     private final Map<CacheKey, Animation<TextureRegion>> animationCache;
 
+    /**
+     * Constructs the AnimationSystem with the given assetService.
+     *
+     * @param assetService the assetService
+     */
     public AnimationSystem(final AssetService assetService) {
         super(Family.all(Animation2D.class, Graphic.class, Facing.class).get());
         this.assetService = assetService;
@@ -67,6 +79,14 @@ public class AnimationSystem extends IteratingSystem {
         animation2D.setAnimation(animation, facingDirection);
     }
 
+    /**
+     * Caches and retrieves the animation frames from atlas.
+     *
+     * @param atlasAsset the atlas asset containing the textures
+     * @param atlasKey  the specific name in atlas
+     * @param type the type of animation like WALK, IDLE, or ATTACK
+     * @param direction the direction where the character is facing
+     */
     public record CacheKey(
         AtlasAsset atlasAsset,
         String atlasKey,
