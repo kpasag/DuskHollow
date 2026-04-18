@@ -4,10 +4,12 @@ import com.badlogic.gdx.assets.AssetDescriptor;
 import com.badlogic.gdx.audio.Music;
 
 /**
- *  Grabs the music file from the audio folder
+ *  Grabs the music file from the audio folder.
  *
  * @author Cedrik Melendez
  * @author Kyle Pasag
+ *
+ * @version 1.0
  */
 public enum MusicAsset implements Asset<Music> {
     TOWN("Town.mp3");

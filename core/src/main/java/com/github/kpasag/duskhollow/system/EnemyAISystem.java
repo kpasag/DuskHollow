@@ -11,6 +11,14 @@ import com.github.kpasag.duskhollow.component.EnemyAI;
 import com.github.kpasag.duskhollow.component.Move;
 import com.github.kpasag.duskhollow.component.Transform;
 
+/**
+ * Serves as the AI system that determines enemy actions
+ *
+ * @author Kyle Pasag
+ * @author Cedrik Melendez
+ *
+ * @version 1.0
+ */
 public class EnemyAISystem extends IteratingSystem {
     private static final float ATTACK_RANGE = 1.0f;
 

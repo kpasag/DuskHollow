@@ -10,6 +10,7 @@ import com.github.kpasag.duskhollow.asset.SoundAsset;
  *
  * @author Kyle Pasag
  * @author Cedrik Melendez
+ *
  * @version 1.0
  */
 public class Attack implements Component {

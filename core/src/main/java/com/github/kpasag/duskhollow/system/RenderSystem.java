@@ -25,7 +25,9 @@ import java.util.Comparator;
  * System to render the map and all entity's
  *
  * @author Cedrik Melendez
- * @version Kyle Pasag
+ * @author Kyle Pasag
+ *
+ * @version 1.0
  */
 public class RenderSystem extends SortedIteratingSystem implements Disposable {
     private final OrthogonalTiledMapRenderer mapRenderer;

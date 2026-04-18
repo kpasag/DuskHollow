@@ -8,12 +8,29 @@ import com.github.kpasag.duskhollow.component.Controller;
 import com.github.kpasag.duskhollow.component.Move;
 import com.github.kpasag.duskhollow.input.Command;
 
+/**
+ * System that translates player input into movement and attacks.
+ *
+ * @author Kyle Pasag
+ * @author Cedrik Melendez
+ *
+ * @version 1.0
+ */
 public class ControllerSystem extends IteratingSystem {
 
+    /**
+     * Constructs the controller system.
+     */
     public ControllerSystem() {
         super(Family.all(Controller.class).get());
     }
 
+    /**
+     * Processes pressed and unpressed commands for the entity.
+     *
+     * @param entity the object to check
+     * @param deltaTime the time between each frame
+     */
     @Override
     protected void processEntity(Entity entity, float deltaTime) {
         Controller controller = Controller.MAPPER.get(entity);
