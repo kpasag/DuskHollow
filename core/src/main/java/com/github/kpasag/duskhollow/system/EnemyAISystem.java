@@ -9,7 +9,7 @@ import com.badlogic.gdx.math.Vector2;
 import com.github.kpasag.duskhollow.component.*;
 
 public class EnemyAISystem extends IteratingSystem {
-    private static final float ATTACK_RANGE = 1.0f;
+    private static final float ATTACK_RANGE = 0.7f;
 
     private ImmutableArray<Entity> playerEntity;
 

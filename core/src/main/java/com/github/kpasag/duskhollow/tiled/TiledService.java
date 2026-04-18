@@ -145,7 +145,7 @@ public class TiledService {
                 TiledMapTileLayer.Cell cell = tileLayer.getCell(x, y);
                 if (cell == null) continue;
 
-                loadTileConsumer.accept(cell.getTile(), x , y);
+                loadTileConsumer.accept(cell.getTile(), x, y);
             }
         }
     }
