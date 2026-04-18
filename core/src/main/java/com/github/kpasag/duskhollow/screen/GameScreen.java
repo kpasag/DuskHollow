@@ -27,7 +27,13 @@ import com.github.kpasag.duskhollow.ui.view.GameView;
 
 import java.util.function.Consumer;
 
-
+/**
+ * The main screen for the game.
+ *
+ * @author Kyle Pasag
+ * @author Cedrik Melendez
+ * @version 1.0
+ */
 public class GameScreen extends ScreenAdapter {
     private final TiledService tiledService;
     private final TiledAshleyConfigurator tiledAshleyConfigurator;
@@ -47,6 +53,11 @@ public class GameScreen extends ScreenAdapter {
      */
     private final Engine engine;
 
+    /**
+     * Construct a GameScreen with the given game.
+     *
+     * @param game the game to render
+     */
     public GameScreen(DuskHollow game) {
         this.game = game;
         this.uiViewport = new FitViewport(320f, 180f);
@@ -79,6 +90,13 @@ public class GameScreen extends ScreenAdapter {
 
     }
 
+    /**
+     * Resizes the width and the height of the uiViewport, hudViewport,
+     * and main viewport.
+     *
+     * @param width the width to resize to as an int
+     * @param height the height to resize to as an int
+     */
     @Override
     public void resize(int width, int height) {
         super.resize(width, height);
