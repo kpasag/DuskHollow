@@ -70,6 +70,7 @@ public class TiledAshleyConfigurator {
         addEntityAnimation(tile, entity);
         BodyDef.BodyType bodyType = getObjectBodyType(tile);
         addEntityEnemyAI(tile, entity);
+        addEntityLife(tile, entity);
         addEntityPhysics(tile.getObjects(), bodyType, Vector2.Zero, entity);
         addEntityCameraFollow(tileMapObject, entity);
         addEntityAttack(tile, entity);
@@ -77,6 +78,14 @@ public class TiledAshleyConfigurator {
         entity.add(new Fsm(entity));
 
         this.engine.addEntity(entity);
+    }
+
+    private void addEntityLife(TiledMapTile tile, Entity entity) {
+        float life = tile.getProperties().get("life", 0f, Float.class);
+        if (life == 0f) return;
+
+        float lifeReg = tile.getProperties().get("lifeReg", 0f, Float.class);
+        entity.add(new Life(life, lifeReg));
     }
 
     private void addEntityEnemyAI(TiledMapTile tile, Entity entity) {
