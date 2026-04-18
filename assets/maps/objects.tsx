@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tileset version="1.10" tiledversion="1.11.2" name="objects" tilewidth="224" tileheight="176" tilecount="11" columns="0">
+<tileset version="1.10" tiledversion="1.11.2" name="objects" tilewidth="224" tileheight="176" tilecount="12" columns="0">
  <grid orientation="orthogonal" width="1" height="1"/>
  <tile id="1" type="Prop">
   <properties>
@@ -18,8 +18,8 @@
    <property name="atlasAsset" value="OBJECTS"/>
    <property name="attackSound" value="SWING"/>
    <property name="damage" type="float" value="7"/>
-   <property name="damageDelay" type="float" value="0.6"/>
-   <property name="life" type="float" value="12"/>
+   <property name="damageDelay" type="float" value="0.5"/>
+   <property name="life" type="float" value="20"/>
    <property name="lifeReg" type="float" value="0.25"/>
    <property name="speed" type="float" value="4"/>
   </properties>
@@ -28,22 +28,22 @@
    <object id="1" x="13.0488" y="21.2423" width="6.7773" height="4.34961">
     <ellipse/>
    </object>
-   <object id="2" name="attack_sensor_down" x="0.0909" y="11.8636" width="31.8182" height="20.2727">
+   <object id="2" name="attack_sensor_down" x="0.0909" y="11.8636" width="31.8182" height="23.9394">
     <properties>
      <property name="sensor" type="bool" value="true"/>
     </properties>
    </object>
-   <object id="3" name="attack_sensor_left" x="0.0909318" y="0.136368" width="19.4545" height="32.0909">
+   <object id="3" name="attack_sensor_left" x="-3.57573" y="0.136368" width="23.1212" height="32.0909">
     <properties>
      <property name="sensor" type="bool" value="true"/>
     </properties>
    </object>
-   <object id="4" name="attack_sensor_right" x="12.3636" y="0.22725" width="19.6364" height="31.5455">
+   <object id="4" name="attack_sensor_right" x="12.3636" y="0.22725" width="22.9697" height="31.5455">
     <properties>
      <property name="sensor" type="bool" value="true"/>
     </properties>
    </object>
-   <object id="5" name="attack_sensor_up" x="0.409068" y="0.545477" width="31.5455" height="21.4545">
+   <object id="5" name="attack_sensor_up" x="0.409068" y="-2.78786" width="31.5455" height="24.7878">
     <properties>
      <property name="sensor" type="bool" value="true"/>
     </properties>
@@ -98,14 +98,16 @@
   <properties>
    <property name="aggroRange" type="float" value="100"/>
    <property name="atlasAsset" value="OBJECTS"/>
-   <property name="damage" type="float" value="5"/>
-   <property name="damageDelay" type="float" value="0.8"/>
-   <property name="speed" type="float" value="2"/>
+   <property name="damage" type="float" value="4"/>
+   <property name="damageDelay" type="float" value="1.5"/>
+   <property name="life" type="float" value="8"/>
+   <property name="lifeReg" type="float" value="0"/>
+   <property name="speed" type="float" value="1.7"/>
    <property name="type" value="Enemy"/>
   </properties>
   <image source="objects/goblin.png" width="32" height="32"/>
   <objectgroup draworder="index" id="2">
-   <object id="1" x="13.2727" y="19.4545" width="6.63636" height="4">
+   <object id="1" x="12" y="17.2727" width="8.09091" height="6.18182">
     <ellipse/>
    </object>
   </objectgroup>
@@ -115,13 +117,15 @@
    <property name="aggroRange" type="float" value="60"/>
    <property name="atlasAsset" value="OBJECTS"/>
    <property name="damage" type="float" value="7"/>
-   <property name="damageDelay" type="float" value="1.2"/>
-   <property name="speed" type="float" value="1.3"/>
+   <property name="damageDelay" type="float" value="3"/>
+   <property name="life" type="float" value="6"/>
+   <property name="lifeReg" type="float" value="0"/>
+   <property name="speed" type="float" value="1.2"/>
    <property name="type" value="Enemy"/>
   </properties>
   <image source="objects/myconid.png" width="32" height="32"/>
   <objectgroup draworder="index" id="2">
-   <object id="1" x="13.75" y="19.875" width="5.75" height="4.375">
+   <object id="1" x="13.75" y="18.0568" width="5.75" height="6.19318">
     <ellipse/>
    </object>
   </objectgroup>
@@ -130,14 +134,16 @@
   <properties>
    <property name="aggroRange" type="float" value="80"/>
    <property name="atlasAsset" value="OBJECTS"/>
-   <property name="damage" type="float" value="3"/>
-   <property name="damageDelay" type="float" value="0.8"/>
+   <property name="damage" type="float" value="2"/>
+   <property name="damageDelay" type="float" value="1"/>
+   <property name="life" type="float" value="5"/>
+   <property name="lifeReg" type="float" value="0"/>
    <property name="speed" type="float" value="1.5"/>
    <property name="type" value="Enemy"/>
   </properties>
   <image source="objects/goldenSlime.png" width="32" height="32"/>
   <objectgroup draworder="index" id="2">
-   <object id="1" x="13.875" y="16" width="4.25" height="3.625">
+   <object id="1" x="12.4205" y="14" width="7.70455" height="5.625">
     <ellipse/>
    </object>
   </objectgroup>
@@ -146,14 +152,16 @@
   <properties>
    <property name="aggroRange" type="float" value="80"/>
    <property name="atlasAsset" value="OBJECTS"/>
-   <property name="damage" type="float" value="3"/>
-   <property name="damageDelay" type="float" value="0.8"/>
+   <property name="damage" type="float" value="2"/>
+   <property name="damageDelay" type="float" value="1"/>
+   <property name="life" type="float" value="5"/>
+   <property name="lifeReg" type="float" value="0"/>
    <property name="speed" type="float" value="1.5"/>
    <property name="type" value="Enemy"/>
   </properties>
   <image source="objects/blueSlime.png" width="32" height="32"/>
   <objectgroup draworder="index" id="2">
-   <object id="1" x="14.125" y="15.625" width="3.75" height="3.5">
+   <object id="1" x="13.3977" y="13.625" width="5.02273" height="5.68182">
     <ellipse/>
    </object>
   </objectgroup>
@@ -162,14 +170,27 @@
   <properties>
    <property name="aggroRange" type="float" value="80"/>
    <property name="atlasAsset" value="OBJECTS"/>
-   <property name="damage" type="float" value="3"/>
-   <property name="damageDelay" type="float" value="0.8"/>
+   <property name="damage" type="float" value="2"/>
+   <property name="damageDelay" type="float" value="1"/>
+   <property name="life" type="float" value="5"/>
+   <property name="lifeReg" type="float" value="0"/>
    <property name="speed" type="float" value="1.5"/>
    <property name="type" value="Enemy"/>
   </properties>
   <image source="objects/greenSlime.png" width="32" height="32"/>
   <objectgroup draworder="index" id="2">
-   <object id="1" x="13.625" y="14.75" width="5" height="4.375">
+   <object id="1" x="13.0795" y="13.6591" width="5.90909" height="5.46591">
+    <ellipse/>
+   </object>
+  </objectgroup>
+ </tile>
+ <tile id="19" type="Prop">
+  <properties>
+   <property name="atlasAsset" value="OBJECTS"/>
+  </properties>
+  <image source="objects/portal.png" width="32" height="32"/>
+  <objectgroup draworder="index" id="2">
+   <object id="1" x="-4.39773" y="-3.72727" width="39.9659" height="39.0568">
     <ellipse/>
    </object>
   </objectgroup>

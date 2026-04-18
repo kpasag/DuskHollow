@@ -6,10 +6,7 @@ import com.badlogic.ashley.core.Family;
 import com.badlogic.ashley.systems.IteratingSystem;
 import com.badlogic.ashley.utils.ImmutableArray;
 import com.badlogic.gdx.math.Vector2;
-import com.github.kpasag.duskhollow.component.Controller;
-import com.github.kpasag.duskhollow.component.EnemyAI;
-import com.github.kpasag.duskhollow.component.Move;
-import com.github.kpasag.duskhollow.component.Transform;
+import com.github.kpasag.duskhollow.component.*;
 
 /**
  * Serves as the AI system that determines enemy actions
@@ -20,7 +17,7 @@ import com.github.kpasag.duskhollow.component.Transform;
  * @version 1.0
  */
 public class EnemyAISystem extends IteratingSystem {
-    private static final float ATTACK_RANGE = 1.0f;
+    private static final float ATTACK_RANGE = 0.7f;
 
     private ImmutableArray<Entity> playerEntity;
 
@@ -47,7 +44,7 @@ public class EnemyAISystem extends IteratingSystem {
     /**
      * Runs once per frame for each enemy entity.
      *
-     * @param entity The enemy entity being processed
+     * @param entity    The enemy entity being processed
      * @param deltaTime The delta time between the last and current frame
      */
     @Override
@@ -70,6 +67,11 @@ public class EnemyAISystem extends IteratingSystem {
             move.getDirection().setZero();
             if (enemyAI.canAttack()) {
                 enemyAI.resetAttackTimer();
+                Life playerLife = Life.MAPPER.get(player);
+                Attack enemyAttack = Attack.MAPPER.get(entity);
+                if (playerLife != null && enemyAttack != null) {
+                    playerLife.addLife(-enemyAttack.getDamage());
+                }
             }
             return;
         }

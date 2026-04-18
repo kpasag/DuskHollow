@@ -37,22 +37,26 @@ public class TiledPhysics {
      * @return a fixtureDef based on which object was passed
      */
     public static FixtureDef fixtureDefOf(MapObject mapObject, Vector2 scaling, Vector2 relativeTo) {
-        if (mapObject instanceof RectangleMapObject rectMapObj) {
-            return rectangleFixtureDef(rectMapObj, scaling, relativeTo);
-        } else if (mapObject instanceof EllipseMapObject ellipseMapObj) {
-            return ellipseFixtureDef(ellipseMapObj, scaling, relativeTo);
-        } else if (mapObject instanceof PolygonMapObject polygonMapObj) {
-            Polygon polygon = polygonMapObj.getPolygon();
-            float offsetX = polygon.getX() * DuskHollow.UNIT_SCALE;
-            float offsetY = polygon.getY() * DuskHollow.UNIT_SCALE;
-            return polygonFixtureDef(polygonMapObj, polygon.getVertices(), offsetX, offsetY, scaling, relativeTo);
-        } else if (mapObject instanceof PolylineMapObject polylineMapObj) {
-            Polyline polyline = polylineMapObj.getPolyline();
-            float offsetX = polyline.getX() * DuskHollow.UNIT_SCALE;
-            float offsetY = polyline.getY() * DuskHollow.UNIT_SCALE;
-            return polygonFixtureDef(polylineMapObj, polyline.getVertices(), offsetX, offsetY, scaling, relativeTo);
-        } else {
-            throw new GdxRuntimeException("Unsupported MapObject: " + mapObject);
+        switch (mapObject) {
+            case RectangleMapObject rectMapObj -> {
+                return rectangleFixtureDef(rectMapObj, scaling, relativeTo);
+            }
+            case EllipseMapObject ellipseMapObj -> {
+                return ellipseFixtureDef(ellipseMapObj, scaling, relativeTo);
+            }
+            case PolygonMapObject polygonMapObj -> {
+                Polygon polygon = polygonMapObj.getPolygon();
+                float offsetX = polygon.getX() * DuskHollow.UNIT_SCALE;
+                float offsetY = polygon.getY() * DuskHollow.UNIT_SCALE;
+                return polygonFixtureDef(polygonMapObj, polygon.getVertices(), offsetX, offsetY, scaling, relativeTo);
+            }
+            case PolylineMapObject polylineMapObj -> {
+                Polyline polyline = polylineMapObj.getPolyline();
+                float offsetX = polyline.getX() * DuskHollow.UNIT_SCALE;
+                float offsetY = polyline.getY() * DuskHollow.UNIT_SCALE;
+                return polygonFixtureDef(polylineMapObj, polyline.getVertices(), offsetX, offsetY, scaling, relativeTo);
+            }
+            case null, default -> throw new GdxRuntimeException("Unsupported MapObject: " + mapObject);
         }
     }
 
