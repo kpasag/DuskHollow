@@ -31,6 +31,7 @@ public class AttackSystem extends IteratingSystem {
     private final Vector2 tmpVertex;
     private Body attackerBody;
     private GameViewModel gameViewModel;
+    private float attackDamage;
 
     /**
      * Constructs an AttackSystem with the given audioService and world.
@@ -79,7 +80,7 @@ public class AttackSystem extends IteratingSystem {
             attackerBody = Physic.MAPPER.get(entity).getBody();
             PolygonShape attackShape = getAttackFixture(attackerBody, facingDirection);
             updateAttackAABB(attackerBody.getPosition(), attackShape);
-
+            this.attackDamage = attack.getDamage();
             // axis aligned bounding box
             // asks physics world to get all bodies that are
             // in axis aligned bounding box
@@ -111,11 +112,11 @@ public class AttackSystem extends IteratingSystem {
         Body body = fixture.getBody();
         if (body.equals(attackerBody)) return true;
         if (!(body.getUserData() instanceof Entity entity)) return true;
-        EnemyAI enemyAI = EnemyAI.MAPPER.get(entity);
-        if (enemyAI != null) {
-            getEngine().removeEntity(entity);
+
+        Life life = Life.MAPPER.get(entity);
+        if (life != null) {
+            life.addLife(-attackDamage);
         }
-//        gameViewModel.playerDamage(10, body.getPosition().x, body.getPosition().y);
         return true;
     }
 
