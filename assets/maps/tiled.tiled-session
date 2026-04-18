@@ -3,11 +3,11 @@
         "height": 4300,
         "width": 2
     },
-    "activeFile": "objects.tsx",
+    "activeFile": "main.tmx",
     "expandedProjectPaths": [
-        "ced map",
         ".",
-        "cedMap"
+        "cedMap",
+        "ced map"
     ],
     "file.lastUsedOpenFilter": "All Files (*)",
     "fileStates": {
@@ -97,11 +97,11 @@
             "expandedObjectLayers": [
                 4
             ],
-            "scale": 0.5,
+            "scale": 0.75,
             "selectedLayer": 5,
             "viewCenter": {
-                "x": 646,
-                "y": 277
+                "x": 586.6666666666666,
+                "y": 828
             }
         },
         "main.tmx#tileset": {
@@ -181,13 +181,13 @@
     "project": "tiled.tiled-project",
     "property.type": "float",
     "recentFiles": [
-        "main.tmx",
-        "tileset2.tsx",
         "waterfall_tile.tsx",
         "tileset.tsx",
         "tiles_water.tsx",
         "tileset_water.tsx",
         "objects.tsx",
+        "tileset2.tsx",
+        "main.tmx",
         "C:/Users/kyled/Documents/CST_WINTER_2026/COMP-2522-OOP/Project/DuskHollow/assets/Stage/Map.tmx",
         "tileset_spring_cliff.tsx",
         "tileset3.tsx",

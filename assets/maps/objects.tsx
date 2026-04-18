@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tileset version="1.10" tiledversion="1.11.2" name="objects" tilewidth="224" tileheight="176" tilecount="7" columns="0">
+<tileset version="1.10" tiledversion="1.11.2" name="objects" tilewidth="224" tileheight="176" tilecount="11" columns="0">
  <grid orientation="orthogonal" width="1" height="1"/>
  <tile id="1" type="Prop">
   <properties>
@@ -106,6 +106,70 @@
   <image source="objects/goblin.png" width="32" height="32"/>
   <objectgroup draworder="index" id="2">
    <object id="1" x="13.2727" y="19.4545" width="6.63636" height="4">
+    <ellipse/>
+   </object>
+  </objectgroup>
+ </tile>
+ <tile id="15" type="GameObject">
+  <properties>
+   <property name="aggroRange" type="float" value="60"/>
+   <property name="atlasAsset" value="OBJECTS"/>
+   <property name="damage" type="float" value="7"/>
+   <property name="damageDelay" type="float" value="1.2"/>
+   <property name="speed" type="float" value="1.3"/>
+   <property name="type" value="Enemy"/>
+  </properties>
+  <image source="objects/myconid.png" width="32" height="32"/>
+  <objectgroup draworder="index" id="2">
+   <object id="1" x="13.75" y="19.875" width="5.75" height="4.375">
+    <ellipse/>
+   </object>
+  </objectgroup>
+ </tile>
+ <tile id="16" type="GameObject">
+  <properties>
+   <property name="aggroRange" type="float" value="80"/>
+   <property name="atlasAsset" value="OBJECTS"/>
+   <property name="damage" type="float" value="3"/>
+   <property name="damageDelay" type="float" value="0.8"/>
+   <property name="speed" type="float" value="1.5"/>
+   <property name="type" value="Enemy"/>
+  </properties>
+  <image source="objects/goldenSlime.png" width="32" height="32"/>
+  <objectgroup draworder="index" id="2">
+   <object id="1" x="13.875" y="16" width="4.25" height="3.625">
+    <ellipse/>
+   </object>
+  </objectgroup>
+ </tile>
+ <tile id="17" type="GameObject">
+  <properties>
+   <property name="aggroRange" type="float" value="80"/>
+   <property name="atlasAsset" value="OBJECTS"/>
+   <property name="damage" type="float" value="3"/>
+   <property name="damageDelay" type="float" value="0.8"/>
+   <property name="speed" type="float" value="1.5"/>
+   <property name="type" value="Enemy"/>
+  </properties>
+  <image source="objects/blueSlime.png" width="32" height="32"/>
+  <objectgroup draworder="index" id="2">
+   <object id="1" x="14.125" y="15.625" width="3.75" height="3.5">
+    <ellipse/>
+   </object>
+  </objectgroup>
+ </tile>
+ <tile id="18" type="GameObject">
+  <properties>
+   <property name="aggroRange" type="float" value="80"/>
+   <property name="atlasAsset" value="OBJECTS"/>
+   <property name="damage" type="float" value="3"/>
+   <property name="damageDelay" type="float" value="0.8"/>
+   <property name="speed" type="float" value="1.5"/>
+   <property name="type" value="Enemy"/>
+  </properties>
+  <image source="objects/greenSlime.png" width="32" height="32"/>
+  <objectgroup draworder="index" id="2">
+   <object id="1" x="13.625" y="14.75" width="5" height="4.375">
     <ellipse/>
    </object>
   </objectgroup>

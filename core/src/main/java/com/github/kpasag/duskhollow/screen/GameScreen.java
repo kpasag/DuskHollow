@@ -58,6 +58,7 @@ public class GameScreen extends ScreenAdapter {
         this.skin = game.getAssetService().get(SkinAsset.DEFAULT);
 
         this.engine.addSystem(new ControllerSystem());
+        this.engine.addSystem(new EnemyAISystem());
         this.engine.addSystem(new PhysicsMoveSystem());
         this.engine.addSystem(new FsmSystem());
         this.engine.addSystem(new FacingSystem());

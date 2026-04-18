@@ -69,6 +69,7 @@ public class TiledAshleyConfigurator {
         addEntityMove(tile, entity);
         addEntityAnimation(tile, entity);
         BodyDef.BodyType bodyType = getObjectBodyType(tile);
+        addEntityEnemyAI(tile, entity);
         addEntityPhysics(tile.getObjects(), bodyType, Vector2.Zero, entity);
         addEntityCameraFollow(tileMapObject, entity);
         addEntityAttack(tile, entity);
@@ -78,12 +79,22 @@ public class TiledAshleyConfigurator {
         this.engine.addEntity(entity);
     }
 
+    private void addEntityEnemyAI(TiledMapTile tile, Entity entity) {
+        String type = tile.getProperties().get("type", "", String.class);
+        if (!"Enemy".equals(type)) return;
+
+        float aggroRange = tile.getProperties().get("aggroRange", 80f, Float.class);
+        entity.add(new EnemyAI(aggroRange * DuskHollow.UNIT_SCALE));
+    }
+
     private void addEntityAttack(TiledMapTile tile, Entity entity) {
         float damage = tile.getProperties().get("damage", 0f, Float.class);
         if (damage == 0f) return;
 
-        float damageDelay = tile.getProperties().get("damageDelay", 0f, Float.class);
-        String soundAssetStr = tile.getProperties().get("attackSound", "", String.class);
+        float damageDelay = tile.getProperties().get("damageDelay",
+            0f, Float.class);
+        String soundAssetStr = tile.getProperties().get("attackSound",
+            "", String.class);
         SoundAsset soundAsset = null;
         if (!soundAssetStr.isBlank()) {
             soundAsset = SoundAsset.valueOf(soundAssetStr);
@@ -100,16 +111,21 @@ public class TiledAshleyConfigurator {
         return BodyDef.BodyType.DynamicBody;
     }
 
-    private void addEntityPhysics(MapObjects objects, BodyDef.BodyType bodyType, Vector2 relativeTo, Entity entity) {
+    private void addEntityPhysics(MapObjects objects,
+                                  BodyDef.BodyType bodyType,
+                                  Vector2 relativeTo,
+                                  Entity entity) {
         if (objects.getCount() == 0) return;
 
         Transform transform = Transform.MAPPER.get(entity);
-        Body body = createBody(objects, transform.getPosition(), transform.getScaling(), bodyType, relativeTo, entity);
+        Body body = createBody(objects, transform.getPosition(),
+            transform.getScaling(), bodyType, relativeTo, entity);
         entity.add(new Physic(body, transform.getPosition().cpy()));
     }
 
     private void addEntityCameraFollow(TiledMapTileMapObject tileMapObject, Entity entity) {
-        boolean camFollow = tileMapObject.getProperties().get("camFollow", false, Boolean.class);
+        boolean camFollow = tileMapObject.getProperties().get("camFollow",
+            false, Boolean.class);
         if (!camFollow) return;
 
         entity.add(new CameraFollow());
@@ -136,7 +152,8 @@ public class TiledAshleyConfigurator {
     }
 
     private void addEntityController(TiledMapTileMapObject tileMapObject, Entity entity) {
-        boolean controller = tileMapObject.getProperties().get("controller", false, Boolean.class);
+        boolean controller = tileMapObject.getProperties().get("controller",
+            false, Boolean.class);
         if (!controller) return;
 
         entity.add(new Controller());
@@ -157,10 +174,12 @@ public class TiledAshleyConfigurator {
     }
 
     private TextureRegion getTextureRegion(TiledMapTile tile) {
-        String atlasAssetStr = tile.getProperties().get("atlasAsset", AtlasAsset.OBJECTS.name(), String.class);
+        String atlasAssetStr = tile.getProperties().get("atlasAsset",
+            AtlasAsset.OBJECTS.name(), String.class);
         AtlasAsset atlasAsset = AtlasAsset.valueOf(atlasAssetStr);
         TextureAtlas textureAtlas = this.assetService.get(atlasAsset);
-        FileTextureData textureData = (FileTextureData) tile.getTextureRegion().getTexture().getTextureData();
+        FileTextureData textureData = (FileTextureData) tile.getTextureRegion().
+            getTexture().getTextureData();
         String atlasKey = textureData.getFileHandle().nameWithoutExtension();
         TextureAtlas.AtlasRegion region = textureAtlas.findRegion(atlasKey + "/" + atlasKey);
         if (region != null) {
