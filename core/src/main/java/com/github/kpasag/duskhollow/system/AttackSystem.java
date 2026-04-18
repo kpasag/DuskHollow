@@ -10,10 +10,7 @@ import com.badlogic.gdx.physics.box2d.Shape;
 import com.badlogic.gdx.utils.Array;
 import com.badlogic.gdx.utils.GdxRuntimeException;
 import com.github.kpasag.duskhollow.audio.AudioService;
-import com.github.kpasag.duskhollow.component.Attack;
-import com.github.kpasag.duskhollow.component.Facing;
-import com.github.kpasag.duskhollow.component.Move;
-import com.github.kpasag.duskhollow.component.Physic;
+import com.github.kpasag.duskhollow.component.*;
 import com.github.kpasag.duskhollow.ui.model.GameViewModel;
 
 
@@ -101,10 +98,10 @@ public class AttackSystem extends IteratingSystem {
 
         attackShape.getVertex(TOP_RIGHT_VERTEX, tmpVertex);
         tmpVertex.add(bodyPosition);
-        attackAABB.setPosition(tmpVertex.x, tmpVertex.y);
+        attackAABB.setSize(tmpVertex.x, tmpVertex.y);
     }
 
-    /**
+    /*
      * Checks if player is attacked or the fixture is attacked.
      *
      * @param fixture the fixture to check
@@ -114,9 +111,12 @@ public class AttackSystem extends IteratingSystem {
         Body body = fixture.getBody();
         if (body.equals(attackerBody)) return true;
         if (!(body.getUserData() instanceof Entity entity)) return true;
-
-        gameViewModel.playerDamage(10, body.getPosition().x, body.getPosition().y);
-        return false;
+        EnemyAI enemyAI = EnemyAI.MAPPER.get(entity);
+        if (enemyAI != null) {
+            getEngine().removeEntity(entity);
+        }
+//        gameViewModel.playerDamage(10, body.getPosition().x, body.getPosition().y);
+        return true;
     }
 
     private PolygonShape getAttackFixture(Body body, Facing.FacingDirection facingDirection) {
