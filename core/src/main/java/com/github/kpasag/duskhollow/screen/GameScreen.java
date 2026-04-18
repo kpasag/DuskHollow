@@ -94,7 +94,7 @@ public class GameScreen extends ScreenAdapter {
      * Resizes the width and the height of the uiViewport, hudViewport,
      * and main viewport.
      *
-     * @param width the width to resize to as an int
+     * @param width  the width to resize to as an int
      * @param height the height to resize to as an int
      */
     @Override
@@ -143,12 +143,14 @@ public class GameScreen extends ScreenAdapter {
     @Override
     public void render(float delta) {
         delta = Math.min(delta, 1 / 30f);
-        this.engine.update(delta);
 
         LifeSystem lifeSystem = this.engine.getSystem(LifeSystem.class);
         if (!lifeSystem.isPlayerDead()) {
             this.engine.update(delta);
+        } else {
+            this.engine.getSystem(RenderSystem.class).update(0f);
         }
+
 
         hudViewport.apply();
         game.getBatch().setProjectionMatrix(hudViewport.getCamera().combined);
