@@ -15,6 +15,7 @@ import com.ray3k.stripe.FreeTypeSkinLoader;
  *
  * @author Kyle Pasag
  * @author Cedrik Melendez
+ *
  * @version 1.0
  */
 public class AssetService implements Disposable {

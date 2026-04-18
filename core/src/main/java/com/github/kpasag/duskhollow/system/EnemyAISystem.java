@@ -8,6 +8,14 @@ import com.badlogic.ashley.utils.ImmutableArray;
 import com.badlogic.gdx.math.Vector2;
 import com.github.kpasag.duskhollow.component.*;
 
+/**
+ * Serves as the AI system that determines enemy actions
+ *
+ * @author Kyle Pasag
+ * @author Cedrik Melendez
+ *
+ * @version 1.0
+ */
 public class EnemyAISystem extends IteratingSystem {
     private static final float ATTACK_RANGE = 0.7f;
 

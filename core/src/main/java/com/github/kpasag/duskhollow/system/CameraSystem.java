@@ -11,6 +11,14 @@ import com.github.kpasag.duskhollow.DuskHollow;
 import com.github.kpasag.duskhollow.component.CameraFollow;
 import com.github.kpasag.duskhollow.component.Transform;
 
+/**
+ * System that allows the camera to follow specific entity(player).
+ *
+ * @author Kyle Pasag
+ * @author Cedrik Melendez
+ *
+ * @version 1.0
+ */
 public class CameraSystem extends IteratingSystem {
     public static final float CAM_OFFSET_Y = 1f;
     public static final float CAM_OFFSET_X = 1f;
@@ -21,6 +29,11 @@ public class CameraSystem extends IteratingSystem {
     private float mapWidth;
     private float mapHeight;
 
+    /**
+     * Constructs the camera system.
+     *
+     * @param camera the camera to move
+     */
     public CameraSystem(Camera camera) {
         super(Family.all(CameraFollow.class, Transform.class).get());
         this.camera = camera;
@@ -66,6 +79,12 @@ public class CameraSystem extends IteratingSystem {
         this.targetPosition.set(targetX, targetY);
     }
 
+    /**
+     * Updates the boundaries and moves the camera to the correct position.
+     * Updates when the map changes.
+     *
+     * @param tiledMap the tiled map
+     */
     public void setMap(TiledMap tiledMap) {
         Integer width = tiledMap.getProperties().get("width", 0, Integer.class);
         Integer tileWidth = tiledMap.getProperties().get("tilewidth", 0, Integer.class);

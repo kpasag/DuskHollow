@@ -4,6 +4,14 @@ import com.badlogic.gdx.assets.AssetDescriptor;
 import com.badlogic.gdx.maps.tiled.TiledMap;
 import com.badlogic.gdx.maps.tiled.TmxMapLoader;
 
+/**
+ * Grabs the map from the maps folder.
+ *
+ * @author Cedrik Melendez
+ * @author Kyle Pasag
+ *
+ * @version 1.0
+ */
 public enum MapAssets implements Asset<TiledMap> {
     MAIN("main.tmx");
 
@@ -16,6 +24,11 @@ public enum MapAssets implements Asset<TiledMap> {
     }
 
 
+    /**
+     * Returns a descriptor of the map that's loaded.
+     *
+     * @return a descriptor of the map
+     */
     @Override
     public AssetDescriptor<TiledMap> getDescriptor() {
         return this.descriptor;

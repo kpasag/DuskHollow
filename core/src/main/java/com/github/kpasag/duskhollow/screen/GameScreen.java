@@ -28,10 +28,11 @@ import com.github.kpasag.duskhollow.ui.view.GameView;
 import java.util.function.Consumer;
 
 /**
- * The main screen for the game.
+ * Loads everything the player needs to be able to experience the game.
  *
  * @author Kyle Pasag
  * @author Cedrik Melendez
+ *
  * @version 1.0
  */
 public class GameScreen extends ScreenAdapter {
