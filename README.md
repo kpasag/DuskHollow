@@ -30,7 +30,6 @@ On Windows, use `gradlew.bat lwjgl3:run` instead.
 - S: Move down
 - D: Move right
 - Space: Attack
-- ESC: Return to menu
 
 ### Gameplay
 
