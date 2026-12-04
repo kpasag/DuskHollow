@@ -10,13 +10,17 @@ Dusk Hollow is a 2D action game where the player navigates through a map filled 
 
 ## Screenshots
 
-![In-game view](docs/screenshots/gameplay.png)
+![Exploring the forest path](docs/screenshots/gameplay.png)
 
-*In-game view rendered by libGDX.*
+*Exploring the forest path. The camera follows the player across the map.*
+
+![Fighting a slime near the bridge](docs/screenshots/combat.png)
+
+*Fighting a slime while a goblin guards the bridge.*
 
 ![Starting area map](docs/screenshots/map-overview.png)
 
-*Full starting area, built in Tiled.*
+*The full map, built in Tiled.*
 
 ## About
 
