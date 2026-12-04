@@ -1,9 +1,6 @@
 package com.github.kpasag.duskhollow;
 
-import com.badlogic.gdx.Application;
-import com.badlogic.gdx.Game;
-import com.badlogic.gdx.Gdx;
-import com.badlogic.gdx.Screen;
+import com.badlogic.gdx.*;
 import com.badlogic.gdx.assets.loaders.resolvers.InternalFileHandleResolver;
 import com.badlogic.gdx.graphics.FPSLogger;
 import com.badlogic.gdx.graphics.GL20;
@@ -15,7 +12,7 @@ import com.badlogic.gdx.utils.GdxRuntimeException;
 import com.badlogic.gdx.utils.viewport.FitViewport;
 import com.badlogic.gdx.utils.viewport.Viewport;
 import com.github.kpasag.duskhollow.asset.AssetService;
-import com.github.kpasag.duskhollow.screen.GameScreen;
+import com.github.kpasag.duskhollow.audio.AudioService;
 import com.github.kpasag.duskhollow.screen.LoadingScreen;
 
 import java.util.HashMap;
@@ -37,9 +34,12 @@ public class DuskHollow extends Game {
     private Viewport viewport;
     private GLProfiler glProfiler;
     private FPSLogger fpsLogger;
+    private InputMultiplexer inputMultiplexer;
+    private AudioService audioService;
 
 
     private final Map<Class<? extends Screen>, Screen> screenCache = new HashMap<>();
+
     public static final float WORLD_WIDTH = 16f;
     public static final float WORLD_HEIGHT = 9f;
     public static final float UNIT_SCALE = 1f / 16f;
@@ -50,6 +50,9 @@ public class DuskHollow extends Game {
     @Override
     public void create() {
         Gdx.app.setLogLevel(Application.LOG_DEBUG);
+        this.inputMultiplexer = new InputMultiplexer();
+        Gdx.input.setInputProcessor(inputMultiplexer);
+
 
         this.batch = new SpriteBatch(); // Graphics
         this.camera = new OrthographicCamera();
@@ -58,6 +61,7 @@ public class DuskHollow extends Game {
         this.glProfiler = new GLProfiler(Gdx.graphics);
         this.glProfiler.enable();
         this.fpsLogger = new FPSLogger();
+        this.audioService = new AudioService(assetService);
 
         addScreen(new LoadingScreen(this, assetService));
         setScreen(LoadingScreen.class);
@@ -120,6 +124,7 @@ public class DuskHollow extends Game {
     public void removeScreen(Screen screen) {
         screenCache.remove(screen.getClass());
     }
+
     /**
      * Sets the current screen of the game.
      *
@@ -171,4 +176,16 @@ public class DuskHollow extends Game {
         return batch;
     }
 
+    public void setInputProcessors(InputProcessor... processors) {
+        inputMultiplexer.clear();
+        if (processors == null) return;
+
+        for (InputProcessor processor : processors) {
+            inputMultiplexer.addProcessor(processor);
+        }
+    }
+
+    public AudioService getAudioService() {
+        return audioService;
+    }
 }

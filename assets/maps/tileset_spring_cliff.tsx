@@ -1,14 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tileset version="1.10" tiledversion="1.11.2" name="tileset_spring_cliff" tilewidth="16" tileheight="16" tilecount="240" columns="20">
+<tileset version="1.10" tiledversion="1.12.1" name="tileset_spring_cliff" tilewidth="16" tileheight="16" tilecount="240" columns="20">
  <image source="../tiles/Tileset Grass Cliff Tileset Spring.png" width="320" height="192"/>
  <tile id="171">
   <objectgroup draworder="index" id="2">
    <object id="1" x="8.54545" y="0" width="7.45455" height="16"/>
   </objectgroup>
  </tile>
+ <tile id="185">
+  <objectgroup draworder="index" id="3">
+   <object id="7" x="0" y="7" width="16" height="2"/>
+  </objectgroup>
+ </tile>
  <tile id="189">
   <objectgroup draworder="index" id="2">
-   <object id="1" x="0" y="5.09091" width="16" height="10.9091"/>
+   <object id="9" x="-0.125" y="7" width="16.25" height="5.375"/>
+  </objectgroup>
+ </tile>
+ <tile id="191">
+  <objectgroup draworder="index" id="2">
+   <object id="2" x="10.9091" y="0.727273">
+    <polygon points="0,0 -0.181818,7.09091 -10.5455,7.09091 -10.5455,11.2727 3.09091,10.5455 2.72727,0"/>
+   </object>
   </objectgroup>
  </tile>
  <wangsets>

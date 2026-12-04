@@ -1,40 +1,237 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="30" height="20" tilewidth="16" tileheight="16" infinite="0" nextlayerid="5" nextobjectid="14">
+<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="90" height="60" tilewidth="16" tileheight="16" infinite="0" nextlayerid="8" nextobjectid="110">
+ <properties>
+  <property name="music" value="TOWN"/>
+ </properties>
  <tileset firstgid="1" source="objects.tsx"/>
- <tileset firstgid="13" source="tiles_water.tsx"/>
- <tileset firstgid="397" source="tileset_water.tsx"/>
- <tileset firstgid="1165" source="tileset_spring_cliff.tsx"/>
- <tileset firstgid="1405" source="tileset.tsx"/>
- <tileset firstgid="2365" source="waterfall_tile.tsx"/>
- <tileset firstgid="2621" source="props_tileset.tsx"/>
- <tileset firstgid="2885" source="tileset2.tsx"/>
- <layer id="1" name="ground" width="30" height="20">
+ <tileset firstgid="21" source="tiles_water.tsx"/>
+ <tileset firstgid="405" source="tileset_water.tsx"/>
+ <tileset firstgid="1173" source="tileset_spring_cliff.tsx"/>
+ <tileset firstgid="1413" name="tileset" tilewidth="16" tileheight="16" tilecount="960" columns="24">
+  <image source="../tiles/Tileset Grass Spring.png" width="384" height="640"/>
+  <tile id="406">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="1" width="16" height="15"/>
+   </objectgroup>
+  </tile>
+  <tile id="407">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="1" width="15" height="15"/>
+   </objectgroup>
+  </tile>
+  <tile id="428">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="1" y="0" width="15" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="476">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="1" y="0" width="15" height="15"/>
+   </objectgroup>
+  </tile>
+  <tile id="477">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="16" height="15"/>
+   </objectgroup>
+  </tile>
+  <tile id="503">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="16" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="524">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="7" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="551">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="9" y="0" width="7" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="716">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="1" y="0" width="15" height="16"/>
+    <object id="2" x="1" y="0" width="15" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="743">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="9" y="0" width="6" height="16"/>
+   </objectgroup>
+  </tile>
+  <tile id="764">
+   <objectgroup draworder="index" id="2">
+    <object id="3" x="5.27273" y="0.909091">
+     <polygon points="0,0 -0.181818,7.63636 10.7273,7.63636 10.5455,14.9091 -4.54545,14.7273 -4.36364,-0.181818"/>
+    </object>
+   </objectgroup>
+  </tile>
+  <tile id="765">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="8.54545" width="16" height="6.45455"/>
+   </objectgroup>
+  </tile>
+  <tile id="767">
+   <objectgroup draworder="index" id="2">
+    <object id="1" x="0" y="0" width="15" height="15"/>
+   </objectgroup>
+  </tile>
+  <wangsets>
+   <wangset name="Paths" type="corner" tile="-1">
+    <wangcolor name="Dirt" color="#ff0000" tile="-1" probability="1"/>
+    <wangcolor name="Grass" color="#00ff00" tile="-1" probability="1"/>
+    <wangtile tileid="212" wangid="0,2,0,1,0,2,0,2"/>
+    <wangtile tileid="214" wangid="0,2,0,1,0,1,0,2"/>
+    <wangtile tileid="215" wangid="0,2,0,2,0,1,0,2"/>
+    <wangtile tileid="236" wangid="0,1,0,1,0,2,0,2"/>
+    <wangtile tileid="237" wangid="0,1,0,2,0,1,0,2"/>
+    <wangtile tileid="261" wangid="0,1,0,1,0,1,0,1"/>
+    <wangtile tileid="262" wangid="0,2,0,1,0,2,0,1"/>
+    <wangtile tileid="263" wangid="0,2,0,2,0,1,0,1"/>
+    <wangtile tileid="284" wangid="0,1,0,2,0,2,0,2"/>
+    <wangtile tileid="285" wangid="0,1,0,2,0,2,0,1"/>
+    <wangtile tileid="287" wangid="0,2,0,2,0,2,0,1"/>
+   </wangset>
+  </wangsets>
+ </tileset>
+ <tileset firstgid="2373" source="waterfall_tile.tsx"/>
+ <tileset firstgid="2629" source="props_tileset.tsx"/>
+ <tileset firstgid="2893" source="tileset2.tsx"/>
+ <tileset firstgid="3277" source="../Stage/Summer Waterfall.tsx"/>
+ <tileset firstgid="3533" source="Tileset_Grass_Deep_Forest.tsx"/>
+ <tileset firstgid="4493" source="Bridge.tsx"/>
+ <tileset firstgid="4557" source="TilesetGrassSpring.tsx"/>
+ <tileset firstgid="5517" source="Beachanimationstiles.tsx"/>
+ <tileset firstgid="5901" source="Road.tsx"/>
+ <tileset firstgid="6009" source="PathTiles.tsx"/>
+ <tileset firstgid="6393" source="tileset.tsx"/>
+ <tileset firstgid="7353" source="WizardHouse.tsx"/>
+ <tileset firstgid="7613" source="WaterFountain.tsx"/>
+ <tileset firstgid="7709" source="School.tsx"/>
+ <tileset firstgid="7989" source="BaseHouses.tsx"/>
+ <tileset firstgid="9067" source="Table.tsx"/>
+ <tileset firstgid="9079" source="bonfire.tsx"/>
+ <tileset firstgid="9091" source="FireLight.tsx"/>
+ <tileset firstgid="9118" source="Moai.tsx"/>
+ <tileset firstgid="9124" source="dogHouse.tsx"/>
+ <layer id="6" name="Under'" width="90" height="60">
   <data encoding="base64" compression="zlib">
-   eJwzY2VgMKMTLmJEYHrZOWrv4Lf3EBTT095ANgaGY0D8CIiPA3EIG2V+D2YjDqdB7XyEZDexerHhJhLwIyrigbJ31gBhYtNBEgd1MT3tJScfjdo7au9gsBfZDmx4oOwFAHuo5XQ=
+   eJzt2j1OAzEQBWBXAVGCkktAxTEo6ZA4ASXnoMoNaLkBOQE1J0ImcTBe73rGfzs7+570iqSYXX+ynE0UY/rmkFGJsff1uTtW4ho0GNtIdtayl22csRZnqd5w7hM494lkZxc494mGPQ3nPtHsLMkazn0i3bnEGM70wLlP4NwnGoxtNDtL8pbsXMtXgvcanMN5lDxtjPm+/qvN8yZ3JetyDmf2jCTn8Dotz+We3r6xNOeapVyzZQ67Y6nGGp3D67YInOPXbxGOsfaa4PW793zxlvGs4fYxdy9rr8vL5fA9/31Dmef5cj7/1tCHi6OlrYvv7ftP9Ws7dJ57bdIaOvveVOfzeXF6Dedx59CaNSfh/LGdf51zd8yZ6r2PGGM/13f+LZzJzrGQz2evcE4739/8N+Y6w5ju7Arn+s6hsTHMZzo4J42LnWE86OPV0NkFzu0a28u+8yvTGM7xusScXeA83fCMGHMOjXOd516v5KaMKc5r3ce1nPcnu9uJ3sG52Jk0A7/rd3PGb/t5zuw5cGY5Z8+BM9m5aA6cSc7Fcyr9jyDM3DY1bKucF15rPHPUiiTbmsbSnHNSYpjq2Dz7/YRb35lz7xKcp+4lxzo1u8TZZonOra/d0jn3/NAUynpznf2E5msId1/lOOd2KanxrADndODcJ0t1XlqWYApnOFOjyfkHPhloSg==
   </data>
  </layer>
- <layer id="2" name="background" width="30" height="20">
+ <layer id="1" name="ground" width="90" height="60">
   <data encoding="base64" compression="zlib">
-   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
+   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
+  </data>
+ </layer>
+ <layer id="5" name="LayerForBeach" width="90" height="60">
+  <data encoding="base64" compression="zlib">
+   eJzt2c9Kw0AQx/EcPfunPajPVOhD+Cg+QMGDF48eBCuIF3sUPLT6Cj6G4NEMzZB1u9k2m5lNzPy+sBR6EPLpsNnEovjf3U6L4jnTepn2fbX9Bec8wTlP6/Lal3DOUq6ZhjOcc5Rr77DuTGlbP5Xrs8H5dbJdVtLaP2LGFJz1jSlLxpT03nGIMWXNmZKa6UONKYvOEjPdxpiy6EylWpPvpqUxRc6PZzrXMvTaWKf6cpadqXXlt1Hy5aw7u7H5R7UkfDk4111UpvPy83i6/ZSIn1HgXMe+p+U6gbNak8p5jnmOdnXU/W+41pcC1mR8Uxo/jMhZIkljimf52uizSiyNPQPOdTPnzCERnHVaeZZw/tvP+e53NNvfge9juc5sDOeieG/pGIuM4RwuhzOd6ZbGz3Qh51niPRCz3JzkPLu5s4znE31nnmXr86wVnPUL7c1wls/CPTD1rCCZfw8co3Nqkr+PxT2jj/m26JxSl+eUFe6BYjX9Duy8CjjDuluuue/8VTq/YabF852xd+gE53zBWT/Mc3OS5+t9zgvj1pLFznYLWIu172wHa5lc59BMU5astd577HMe0/1wCO9GY85jsh5CoTPH2KyHMNPs7N8Lx+Q8lGIzjeSysHf0mfu/WN477ib1grVcvrW7/PMfSi/ky8E2Hj/LHbpic4zq2Ou+g4vrfg3nnTTeQSwizr8Y/CCg
+  </data>
+ </layer>
+ <layer id="2" name="background" width="90" height="60">
+  <data encoding="base64" compression="zlib">
+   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
+  </data>
+ </layer>
+ <layer id="3" name="foreground" width="90" height="60">
+  <data encoding="base64" compression="zlib">
+   eJzt2c2OAUEUhuFa29m3WxqJnb3bMZNYYDOIi5iExMwasbBg1jPWuAXHhOg0+qdUq+mq90lORCJ0f3X6VKcpBVz7KNk+ArdVI/k2LOZt87fhBuZFsUwqto8ALmmWlXqVetOoVvn6+6L7Iy7akldHo8J09/zj3PiU+vJgfmTNuXsqE6aS70xq7njO75JXT6ovNTi9pq3hjayz3oesJN+11LfjOdv2I/n+Sm3IOVdbyXcntSfnWNxf2JVn/qzt8/EM6XH07X159pfPvZvl3OnP4uB5rHlJ14qv14ev5/2fPLKHhdfP573wlvMcNdHjzGSYNAqUGgeX95Pg/mehbxHJdUnOwJ+kPc3HPa8Wc84vHuYBIFma2RA3W7LycTaH1VP+R8rM1kOvPp9Or5pcJwDFF54jzAcAAAAAAAAAAAAAwAFtMU5s
   </data>
  </layer>
  <objectgroup id="4" name="objects">
-  <object id="1" name="Player" gid="6" x="236.5" y="225.5" width="32" height="32"/>
-  <object id="2" gid="4" x="370.667" y="232" width="32" height="48"/>
+  <object id="1" name="Player" gid="6" x="364.917" y="69.5" width="32" height="32">
+   <properties>
+    <property name="camFollow" type="bool" value="true"/>
+    <property name="controller" type="bool" value="true"/>
+   </properties>
+  </object>
   <object id="3" gid="2" x="153" y="108" width="128" height="112"/>
-  <object id="4" gid="3" x="25.3333" y="268.666" width="32" height="48"/>
-  <object id="5" gid="4" x="366" y="56.6667" width="32" height="48"/>
-  <object id="6" gid="4" x="237.333" y="287.333" width="32" height="48"/>
   <object id="7" gid="8" x="74" y="272" width="32" height="48"/>
   <object id="8" gid="8" x="131.333" y="270.667" width="32" height="48"/>
-  <object id="10" gid="9" x="38.6667" y="316" width="48" height="64"/>
-  <object id="11" gid="4" x="47.3333" y="59.3333" width="32" height="48"/>
-  <object id="12" gid="4" x="95.3333" y="59.3333" width="32" height="48"/>
-  <object id="13" gid="4" x="319.333" y="58" width="32" height="48"/>
+  <object id="14" gid="8" x="335.333" y="66" width="32" height="48"/>
+  <object id="15" gid="8" x="72.6667" y="60" width="32" height="48"/>
+  <object id="29" gid="12" x="27" y="780.5" width="32" height="48"/>
+  <object id="30" gid="12" x="225" y="879" width="32" height="48"/>
+  <object id="31" gid="12" x="399" y="817.5" width="32" height="48"/>
+  <object id="32" gid="12" x="475" y="941.5" width="32" height="48"/>
+  <object id="33" gid="12" x="24" y="947" width="32" height="48"/>
+  <object id="39" gid="13" x="1008" y="81" width="224" height="160"/>
+  <object id="40" gid="8" x="688" y="80" width="32" height="48"/>
+  <object id="41" gid="8" x="736" y="224" width="32" height="48"/>
+  <object id="42" gid="8" x="832" y="368" width="32" height="48"/>
+  <object id="43" gid="12" x="475" y="941" width="32" height="48"/>
+  <object id="44" gid="12" x="224.5" y="878.5" width="32" height="48"/>
+  <object id="45" gid="12" x="26" y="780" width="32" height="48"/>
+  <object id="46" gid="12" x="24" y="947" width="32" height="48"/>
+  <object id="47" gid="12" x="656" y="863" width="32" height="48"/>
+  <object id="48" gid="12" x="816" y="863.5" width="32" height="48"/>
+  <object id="49" gid="12" x="928" y="767.5" width="32" height="48"/>
+  <object id="50" gid="12" x="976" y="671.5" width="32" height="48"/>
+  <object id="51" gid="8" x="784" y="558.667" width="32" height="48"/>
+  <object id="52" gid="8" x="639.333" y="607.333" width="32" height="48"/>
+  <object id="53" gid="8" x="896" y="464" width="32" height="48"/>
+  <object id="54" gid="8" x="1152" y="319.333" width="32" height="48"/>
+  <object id="55" gid="8" x="1152" y="319.333" width="32" height="48"/>
+  <object id="56" gid="14" x="802" y="86" width="196" height="176"/>
+  <object id="57" gid="8" x="372" y="245" width="32" height="48"/>
+  <object id="58" gid="8" x="279" y="299" width="32" height="48"/>
+  <object id="59" gid="18" x="418.667" y="869.333" width="32" height="32"/>
+  <object id="60" gid="18" x="504" y="894.667" width="32" height="32"/>
+  <object id="61" gid="18" x="505.333" y="778.667" width="32" height="32"/>
+  <object id="62" gid="18" x="436" y="802.667" width="32" height="32"/>
+  <object id="63" gid="18" x="328" y="944" width="32" height="32"/>
+  <object id="64" gid="18" x="514.667" y="960" width="32" height="32"/>
+  <object id="65" gid="18" x="753.333" y="873.333" width="32" height="32"/>
+  <object id="66" gid="18" x="725.333" y="794.667" width="32" height="32"/>
+  <object id="67" gid="17" x="1156" y="728" width="32" height="32"/>
+  <object id="68" gid="17" x="1204" y="565.333" width="32" height="32"/>
+  <object id="69" gid="17" x="1213.33" y="744" width="32" height="32"/>
+  <object id="70" gid="17" x="1258.67" y="881.333" width="32" height="32"/>
+  <object id="71" gid="17" x="1218.67" y="458.667" width="32" height="32"/>
+  <object id="72" gid="17" x="1052" y="629.333" width="32" height="32"/>
+  <object id="73" gid="17" x="1116" y="632" width="32" height="32"/>
+  <object id="74" gid="17" x="688" y="581.333" width="32" height="32"/>
+  <object id="75" gid="17" x="654.667" y="562.667" width="32" height="32"/>
+  <object id="76" gid="19" x="589.333" y="564" width="32" height="32"/>
+  <object id="77" gid="19" x="666.667" y="514.667" width="32" height="32"/>
+  <object id="78" gid="19" x="722.667" y="534.667" width="32" height="32"/>
+  <object id="79" gid="19" x="717.333" y="618.667" width="32" height="32"/>
+  <object id="80" gid="16" x="872" y="593.333" width="32" height="32"/>
+  <object id="81" gid="16" x="714.667" y="869.333" width="32" height="32"/>
+  <object id="82" gid="16" x="528" y="853.333" width="32" height="32"/>
+  <object id="83" gid="16" x="557.333" y="897.333" width="32" height="32"/>
+  <object id="84" gid="16" x="468" y="800" width="32" height="32"/>
+  <object id="85" gid="15" x="1005.33" y="384" width="32" height="32"/>
+  <object id="86" gid="15" x="998.667" y="458.667" width="32" height="32"/>
+  <object id="87" gid="15" x="920" y="458.667" width="32" height="32"/>
+  <object id="88" gid="15" x="894.667" y="337.333" width="32" height="32"/>
+  <object id="89" gid="15" x="806.667" y="209.333" width="32" height="32"/>
+  <object id="90" gid="15" x="730.667" y="112" width="32" height="32"/>
+  <object id="91" gid="15" x="701.333" y="202.667" width="32" height="32"/>
+  <object id="92" gid="19" x="408" y="208" width="32" height="32"/>
+  <object id="93" gid="19" x="346.667" y="266.667" width="32" height="32"/>
+  <object id="94" gid="19" x="677.333" y="262.667" width="32" height="32"/>
+  <object id="95" gid="19" x="773.333" y="246.667" width="32" height="32"/>
+  <object id="96" gid="19" x="709.333" y="60" width="32" height="32"/>
+  <object id="97" gid="19" x="1170.67" y="176" width="32" height="32"/>
+  <object id="98" gid="19" x="1106.67" y="246.667" width="32" height="32"/>
+  <object id="99" gid="19" x="802.667" y="278.667" width="32" height="32"/>
+  <object id="100" gid="18" x="909.333" y="789.333" width="32" height="32"/>
+  <object id="101" gid="18" x="962.667" y="694.667" width="32" height="32"/>
+  <object id="102" gid="17" x="882.667" y="636" width="32" height="32"/>
+  <object id="103" gid="17" x="885.333" y="702.667" width="32" height="32"/>
+  <object id="104" gid="17" x="742.667" y="824" width="32" height="32"/>
+  <object id="105" gid="19" x="1036" y="366.667" width="32" height="32"/>
+  <object id="106" gid="19" x="1033.33" y="304" width="32" height="32"/>
+  <object id="107" gid="19" x="690.667" y="149.333" width="32" height="32"/>
+  <object id="108" gid="15" x="540" y="152" width="32" height="32"/>
+  <object id="109" gid="20" x="313.333" y="844" width="32" height="32"/>
  </objectgroup>
- <layer id="3" name="foreground" width="30" height="20">
+ <layer id="7" name="Wizard" width="90" height="60">
   <data encoding="base64" compression="zlib">
-   eJztwTEBAAAAwqD1T20JT6AAAHgaCWAAAQ==
+   eJzt0NlNQlEARdH7i2IHPJFQgVMJKpYgamuOVTiVAEoJOJQg6J+nietLXtZK9v/JKQUAAAAAAAAAAGjDw6CUx/SUntPLoO1F3TTLr/P0mt7Sws9VLPPre/pIn+nLz1V859dVWqef9OvnKnpNKRtpM/XTVtP2om5q8ut2GqadNPJzFbv5dS/tp4N06OcqjvLrcTpJk3Tq5yrO8us0naeLdOlnAAAAAAAAAKBDrsalXI/bXtF9N/n41s/V3eXjez//uz9QSB+K
   </data>
  </layer>
 </map>
